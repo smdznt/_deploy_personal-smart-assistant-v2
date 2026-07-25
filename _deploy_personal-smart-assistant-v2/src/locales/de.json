@@ -1,0 +1,1159 @@
+{
+  "common": {
+    "buttons": {
+      "save": "Speichern",
+      "cancel": "Abbrechen",
+      "delete": "Löschen",
+      "edit": "Bearbeiten",
+      "confirm": "Bestätigen",
+      "search": "Suchen",
+      "upload": "Hochladen",
+      "download": "Herunterladen",
+      "export": "Exportieren",
+      "import": "Importieren",
+      "submit": "Absenden",
+      "reset": "Zurücksetzen",
+      "retry": "Erneut versuchen",
+      "back": "Zurück",
+      "next": "Weiter",
+      "previous": "Zurück",
+      "close": "Schließen",
+      "open": "Öffnen",
+      "share": "Teilen",
+      "copy": "Kopieren",
+      "paste": "Einfügen",
+      "selectAll": "Alles auswählen",
+      "clearAll": "Alles löschen",
+      "add": "Hinzufügen",
+      "remove": "Entfernen",
+      "more": "Mehr",
+      "less": "Weniger",
+      "refresh": "Aktualisieren",
+      "preview": "Vorschau",
+      "send": "Senden",
+      "start": "Starten",
+      "stop": "Stoppen",
+      "pause": "Pause",
+      "resume": "Fortsetzen",
+      "done": "Fertig",
+      "apply": "Anwenden",
+      "filter": "Filtern",
+      "sort": "Sortieren",
+      "rename": "Umbenennen",
+      "move": "Verschieben",
+      "archive": "Archivieren",
+      "unarchive": "Dearchivieren",
+      "pin": "Anheften",
+      "unpin": "Lösen"
+    },
+    "labels": {
+      "name": "Name",
+      "date": "Datum",
+      "time": "Uhrzeit",
+      "category": "Kategorie",
+      "description": "Beschreibung",
+      "title": "Titel",
+      "content": "Inhalt",
+      "type": "Typ",
+      "status": "Status",
+      "priority": "Priorität",
+      "tag": "Tag",
+      "tags": "Tags",
+      "language": "Sprache",
+      "region": "Region",
+      "amount": "Betrag",
+      "quantity": "Menge",
+      "note": "Notiz",
+      "remark": "Bemerkung",
+      "address": "Adresse",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "username": "Benutzername",
+      "startTime": "Startzeit",
+      "endTime": "Endzeit",
+      "startDate": "Startdatum",
+      "endDate": "Enddatum",
+      "dueDate": "Fälligkeitsdatum",
+      "createdAt": "Erstellt am",
+      "updatedAt": "Aktualisiert am",
+      "version": "Version",
+      "audio": "Audio",
+      "text": "Text",
+      "other": "Sonstige",
+      "all": "Alle",
+      "Actions": "Aktionen",
+      "videoNotSupported": "Ihr Browser unterstützt keine Videowiedergabe",
+      "audioNotSupported": "Ihr Browser unterstützt keine Audiowiedergabe"
+    },
+    "status": {
+      "loading": "Wird geladen...",
+      "success": "Vorgang erfolgreich",
+      "failed": "Vorgang fehlgeschlagen",
+      "noData": "Keine Daten verfügbar",
+      "saving": "Wird gespeichert...",
+      "processing": "Wird verarbeitet...",
+      "networkError": "Netzwerkfehler. Bitte überprüfen Sie Ihre Verbindung.",
+      "timeout": "Zeitüberschreitung. Bitte versuchen Sie es erneut.",
+      "serverError": "Serverfehler. Bitte versuchen Sie es später erneut.",
+      "permissionDenied": "Zugriff verweigert",
+      "notFound": "Inhalt nicht gefunden",
+      "unknownError": "Unbekannter Fehler",
+      "copied": "In die Zwischenablage kopiert",
+      "deleted": "Gelöscht",
+      "saved": "Gespeichert",
+      "uploaded": "Hochladen erfolgreich",
+      "downloaded": "Download abgeschlossen",
+      "exported": "Export erfolgreich"
+    },
+    "empty": {
+      "noData": "Keine Daten",
+      "noResults": "Keine passenden Ergebnisse gefunden",
+      "noMessages": "Keine Nachrichten",
+      "noFiles": "Keine Dateien",
+      "noTasks": "Keine Aufgaben",
+      "noEvents": "Keine Termine",
+      "noNotes": "Keine Notizen",
+      "noFavorites": "Keine Favoriten",
+      "noHistory": "Kein Verlauf",
+      "noSearchResults": "Keine Ergebnisse gefunden. Versuchen Sie andere Suchbegriffe.",
+      "noNotifications": "Keine Benachrichtigungen",
+      "emptyInbox": "Posteingang ist leer",
+      "firstItem": "Noch nichts vorhanden. Tippen Sie, um zu beginnen!"
+    },
+    "errors": {
+      "required": "Dieses Feld ist erforderlich",
+      "invalidFormat": "Ungültiges Format",
+      "tooShort": "Zu kurz",
+      "tooLong": "Zu lang",
+      "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
+      "invalidUrl": "Bitte geben Sie eine gültige URL ein",
+      "fileTooLarge": "Datei ist zu groß. Bitte laden Sie eine kleinere Datei hoch.",
+      "unsupportedFormat": "Nicht unterstütztes Dateiformat",
+      "uploadFailed": "Hochladen fehlgeschlagen. Bitte versuchen Sie es erneut.",
+      "downloadFailed": "Download fehlgeschlagen. Bitte versuchen Sie es erneut.",
+      "deleteConfirm": "Sind Sie sicher? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "unsavedChanges": "Ungespeicherte Änderungen vorhanden. Möchten Sie wirklich verlassen?",
+      "sessionExpired": "Sitzung abgelaufen. Bitte melden Sie sich erneut an.",
+      "loginRequired": "Bitte melden Sie sich zuerst an"
+    },
+    "units": {
+      "day": "Tag",
+      "days": "Tage",
+      "hour": "Stunde",
+      "hours": "Stunden",
+      "minute": "Minute",
+      "minutes": "Minuten",
+      "second": "Sekunde",
+      "seconds": "Sekunden",
+      "week": "Woche",
+      "month": "Monat",
+      "year": "Jahr",
+      "item": "Element",
+      "items": "Elemente",
+      "file": "Dateien",
+      "word": "Wort",
+      "words": "Wörter",
+      "page": "Seite",
+      "pages": "Seiten"
+    },
+    "timeAgo": {
+      "justNow": "Gerade eben",
+      "minutesAgo": "Vor {n} Min.",
+      "hoursAgo": "Vor {n} Std.",
+      "daysAgo": "Vor {n} Tg.",
+      "weeksAgo": "Vor {n} Wo.",
+      "monthsAgo": "Vor {n} Mon.",
+      "yearsAgo": "Vor {n} J."
+    }
+  },
+  "nav": {
+    "home": "Startseite",
+    "life": "Lebensassistent",
+    "work": "Arbeitsassistent",
+    "study": "Lernassistent",
+    "language": "Sprachübung",
+    "library": "Bibliothek",
+    "profile": "Mein Profil",
+    "settings": "Einstellungen",
+    "integrations": "Integrationen",
+    "phone": "KI-Anruf"
+  },
+  "home": {
+    "title": "Intelligenter Chat",
+    "subtitle": "Ihr KI-Assistent, immer für Sie da",
+    "inputPlaceholder": "Geben Sie Ihre Frage oder Anfrage ein...",
+    "quickActions": "Schnellaktionen",
+    "recentChats": "Letzte Chats",
+    "suggestedQuestions": "Vielleicht möchten Sie fragen",
+    "newChat": "Neuer Chat",
+    "clearChat": "Chat löschen",
+    "chatHistory": "Chatverlauf",
+    "typingIndicator": "KI denkt nach...",
+    "welcome": {
+      "title": "Hallo! Wie kann ich Ihnen helfen?",
+      "subtitle": "Ich kann Ihnen bei alltäglichen Aufgaben helfen, Fragen beantworten, Inhalte erstellen und vieles mehr",
+      "features": [
+        "Intelligenter Chat",
+        "Lebensassistent",
+        "Arbeitseffizienz",
+        "Lernunterstützung"
+      ]
+    },
+    "voiceInput": "Spracheingabe",
+    "imageInput": "Bilderkennung",
+    "fileInput": "Datei hochladen",
+    "regenerate": "Neu generieren",
+    "stopGenerating": "Generierung stoppen",
+    "copyResponse": "Antwort kopieren",
+    "shareResponse": "Antwort teilen"
+  },
+  "life": {
+    "title": "Lebensassistent",
+    "subtitle": "Machen Sie Ihr Leben einfacher",
+    "food": {
+      "title": "Essensempfehlungen",
+      "searchPlaceholder": "Essen, Restaurants suchen...",
+      "recommend": "Heute empfohlen",
+      "nearby": "In der Nähe",
+      "categories": "Kategorien",
+      "recipe": "Rezept",
+      "nutrition": "Nährwertinformationen",
+      "ingredients": "Zutaten",
+      "steps": "Zubereitung",
+      "cookingTime": "Kochzeit",
+      "difficulty": "Schwierigkeit",
+      "servings": "Portionen"
+    },
+    "health": {
+      "title": "Gesundheitsmanager",
+      "weight": "Gewichtsprotokoll",
+      "exercise": "Trainingsprotokoll",
+      "sleep": "Schlafprotokoll",
+      "water": "Wassererinnerung",
+      "mood": "Stimmungsprotokoll",
+      "bmi": "BMI-Index",
+      "healthTips": "Gesundheitstipps",
+      "dailyGoal": "Tagesziel",
+      "healthReport": "Gesundheitsbericht",
+      "addRecord": "Eintrag hinzufügen",
+      "currentWeight": "Aktuelles Gewicht",
+      "targetWeight": "Zielgewicht",
+      "stepsCount": "Schritte",
+      "calories": "Kalorien"
+    },
+    "schedule": {
+      "title": "Terminkalender",
+      "today": "Heute",
+      "tomorrow": "Morgen",
+      "thisWeek": "Diese Woche",
+      "thisMonth": "Dieser Monat",
+      "addEvent": "Termin hinzufügen",
+      "editEvent": "Termin bearbeiten",
+      "eventTitle": "Termintitel",
+      "location": "Ort",
+      "reminder": "Erinnerung",
+      "repeat": "Wiederholen",
+      "allDay": "Ganztägig",
+      "noEvents": "Keine Termine für heute",
+      "upcoming": "Bevorstehend",
+      "completed": "Abgeschlossen",
+      "reminderOptions": {
+        "none": "Keine Erinnerung",
+        "atTime": "Zum Zeitpunkt",
+        "5min": "5 Min. vorher",
+        "15min": "15 Min. vorher",
+        "30min": "30 Min. vorher",
+        "1hour": "1 Std. vorher",
+        "1day": "1 Tag vorher"
+      },
+      "repeatOptions": {
+        "none": "Keine Wiederholung",
+        "daily": "Täglich",
+        "weekly": "Wöchentlich",
+        "monthly": "Monatlich",
+        "yearly": "Jährlich"
+      }
+    },
+    "finance": {
+      "title": "Haushaltsbuch",
+      "income": "Einnahmen",
+      "expense": "Ausgaben",
+      "balance": "Saldo",
+      "addTransaction": "Buchung hinzufügen",
+      "totalIncome": "Gesamteinnahmen",
+      "totalExpense": "Gesamtausgaben",
+      "monthlyBudget": "Monatsbudget",
+      "budgetRemaining": "Verbleibendes Budget",
+      "categories": {
+        "food": "Essen",
+        "transport": "Transport",
+        "shopping": "Einkaufen",
+        "entertainment": "Unterhaltung",
+        "housing": "Wohnen",
+        "medical": "Gesundheit",
+        "education": "Bildung",
+        "salary": "Gehalt",
+        "bonus": "Bonus",
+        "investment": "Investition",
+        "other": "Sonstiges"
+      },
+      "statistics": "Statistik",
+      "trend": "Trend",
+      "exportReport": "Bericht exportieren",
+      "budgetAlert": "Budgetwarnung"
+    },
+    "weather": {
+      "title": "Wetter",
+      "currentTemp": "Aktuelle Temperatur",
+      "feelsLike": "Gefühlt",
+      "humidity": "Luftfeuchtigkeit",
+      "wind": "Wind",
+      "uvIndex": "UV-Index",
+      "visibility": "Sichtweite",
+      "sunrise": "Sonnenaufgang",
+      "sunset": "Sonnenuntergang",
+      "forecast": "Vorhersage",
+      "todayForecast": "Wetter heute",
+      "weeklyForecast": "7-Tage-Vorhersage",
+      "airQuality": "Luftqualität",
+      "dressAdvice": "Kleiderempfehlung",
+      "addCity": "Stadt hinzufügen",
+      "searchCity": "Stadt suchen",
+      "weatherConditions": {
+        "sunny": "Sonnig",
+        "cloudy": "Bewölkt",
+        "overcast": "Bedeckt",
+        "lightRain": "Leichter Regen",
+        "heavyRain": "Starkregen",
+        "snow": "Schnee",
+        "fog": "Nebel",
+        "thunder": "Gewitter",
+        "windy": "Windig"
+      }
+    },
+    "shopping": {
+      "title": "Einkaufsliste",
+      "add": "Artikel hinzufügen",
+      "edit": "Artikel bearbeiten",
+      "checked": "Gekauft",
+      "unchecked": "Zu kaufen",
+      "clearChecked": "Gekaufte löschen",
+      "shareList": "Liste teilen",
+      "itemName": "Artikelname",
+      "estimatedPrice": "Geschätzter Preis",
+      "total": "Gesamt",
+      "sortOptions": {
+        "name": "Nach Name",
+        "price": "Nach Preis",
+        "date": "Nach Datum",
+        "priority": "Nach Priorität"
+      }
+    }
+  },
+  "work": {
+    "title": "Arbeitsassistent",
+    "subtitle": "Steigern Sie Ihre Produktivität",
+    "document": {
+      "title": "Dokumentenerstellung",
+      "newDocument": "Neues Dokument",
+      "templates": "Vorlagen",
+      "recentDocs": "Letzte Dokumente",
+      "wordCount": "Wortanzahl",
+      "aiWriting": "KI-Schreiben",
+      "outline": "Gliederung",
+      "draft": "Entwurf",
+      "finalVersion": "Endversion",
+      "revision": "Überarbeitung",
+      "documentTypes": {
+        "report": "Bericht",
+        "proposal": "Vorschlag",
+        "summary": "Zusammenfassung",
+        "email": "E-Mail",
+        "article": "Artikel",
+        "resume": "Lebenslauf",
+        "letter": "Brief",
+        "plan": "Planung"
+      }
+    },
+    "data": {
+      "title": "Datenanalyse",
+      "uploadData": "Daten hochladen",
+      "analyze": "Analysieren",
+      "chart": "Diagramm",
+      "table": "Tabelle",
+      "summary": "Datenübersicht",
+      "insights": "Datenerkenntnisse",
+      "exportChart": "Diagramm exportieren",
+      "dataSource": "Datenquelle",
+      "analysisType": {
+        "descriptive": "Deskriptive Analyse",
+        "comparative": "Vergleichende Analyse",
+        "trend": "Trendanalyse",
+        "distribution": "Verteilungsanalyse",
+        "correlation": "Korrelationsanalyse"
+      }
+    },
+    "brainstorm": {
+      "title": "Brainstorming",
+      "newSession": "Neue Sitzung",
+      "ideas": "Ideen",
+      "addIdea": "Idee hinzufügen",
+      "vote": "Abstimmen",
+      "group": "Gruppieren",
+      "mindMap": "Mindmap",
+      "randomPrompt": "Zufällige Inspiration",
+      "aiSuggest": "KI-Vorschläge",
+      "saveAs": "Speichern unter"
+    },
+    "project": {
+      "title": "Projektmanagement",
+      "newProject": "Neues Projekt",
+      "projectName": "Projektname",
+      "members": "Mitglieder",
+      "deadline": "Frist",
+      "progress": "Fortschritt",
+      "tasks": "Aufgaben",
+      "addTask": "Aufgabe hinzufügen",
+      "taskStatus": {
+        "todo": "Zu erledigen",
+        "inProgress": "In Bearbeitung",
+        "review": "In Prüfung",
+        "done": "Erledigt",
+        "blocked": "Blockiert"
+      },
+      "kanban": "Kanban",
+      "list": "Liste",
+      "timeline": "Zeitstrahl",
+      "addMember": "Mitglied hinzufügen",
+      "assignee": "Zuständiger",
+      "assignTo": "Zuweisen an"
+    },
+    "knowledge": {
+      "title": "Wissenssuche",
+      "searchPlaceholder": "Wissensdatenbank durchsuchen...",
+      "categories": "Kategorien",
+      "recentSearches": "Letzte Suchen",
+      "relatedResults": "Verwandte Ergebnisse",
+      "bookmark": "Lesezeichen",
+      "bookmarked": "Markiert",
+      "source": "Quelle",
+      "relevance": "Relevanz"
+    },
+    "email_assistant": {
+      "title": "E-Mail-Assistent",
+      "compose": "Verfassen",
+      "inbox": "Posteingang",
+      "sent": "Gesendet",
+      "drafts": "Entwürfe",
+      "trash": "Papierkorb",
+      "subject": "Betreff",
+      "recipient": "Empfänger",
+      "cc": "CC",
+      "bcc": "BCC",
+      "attachment": "Anhang",
+      "addAttachment": "Anhang hinzufügen",
+      "aiReply": "KI-Antwortvorschlag",
+      "aiPolish": "KI-Textverbesserung",
+      "markRead": "Als gelesen markieren",
+      "markUnread": "Als ungelesen markieren",
+      "replyAll": "Allen antworten",
+      "forward": "Weiterleiten"
+    },
+    "meeting": {
+      "title": "Protokoll",
+      "newMeeting": "Neue Besprechung",
+      "meetingTitle": "Besprechungstitel",
+      "participants": "Teilnehmer",
+      "dateTime": "Datum und Uhrzeit",
+      "duration": "Dauer",
+      "transcribe": "Transkribieren",
+      "transcribing": "Transkription läuft...",
+      "transcribeComplete": "Transkription abgeschlossen",
+      "summary": "Besprechungszusammenfassung",
+      "actionItems": "Maßnahmen",
+      "decisions": "Entscheidungen",
+      "keyPoints": "Kernpunkte",
+      "exportFormat": {
+        "text": "Textformat",
+        "pdf": "PDF-Dokument",
+        "word": "Word-Dokument",
+        "markdown": "Markdown"
+      },
+      "aiSummary": "KI-Zusammenfassung",
+      "generateMinutes": "Protokoll erstellen",
+      "audioUpload": "Audio hochladen",
+      "realTimeNote": "Echtzeitnotizen",
+      "meetingTemplates": {
+        "standup": "Daily Standup",
+        "review": "Review-Meeting",
+        "planning": "Planungsmeeting",
+        "retrospective": "Retrospektive",
+        "oneOnOne": "Einzelgespräch",
+        "general": "Allgemeine Besprechung"
+      }
+    }
+  },
+  "study": {
+    "title": "Lernassistent",
+    "subtitle": "Lernen Sie effizienter",
+    "qa": {
+      "title": "Fragen & Antworten",
+      "askPlaceholder": "Geben Sie Ihre Frage ein...",
+      "relatedQuestions": "Verwandte Fragen",
+      "explanation": "Detaillierte Erklärung",
+      "examples": "Beispiele",
+      "source": "Quellen"
+    },
+    "reading": {
+      "title": "Leseverständnis",
+      "uploadText": "Text hochladen",
+      "pasteText": "Text einfügen",
+      "generateQuestions": "Fragen generieren",
+      "readingLevel": "Leseniveau",
+      "wordCount": "Wortanzahl",
+      "readingTime": "Geschätzte Lesezeit",
+      "highlight": "Hervorheben",
+      "annotation": "Anmerkung",
+      "comprehension": "Verständnisniveau",
+      "difficultyLevels": {
+        "easy": "Leicht",
+        "medium": "Mittel",
+        "hard": "Schwer",
+        "expert": "Experte"
+      }
+    },
+    "writing": {
+      "title": "Schreibhilfe",
+      "topic": "Schreibthema",
+      "outline": "Gliederung erstellen",
+      "draft": "Entwurf",
+      "polish": "Überarbeiten",
+      "grammarCheck": "Grammatikprüfung",
+      "styleCheck": "Stilprüfung",
+      "plagiarismCheck": "Plagiatsprüfung",
+      "wordLimit": "Wortgrenze",
+      "writingTypes": {
+        "essay": "Aufsatz",
+        "creative": "Kreatives Schreiben",
+        "academic": "Wissenschaftliches Schreiben",
+        "business": "Geschäftliches Schreiben"
+      }
+    },
+    "flashcard": {
+      "title": "Lernkarten",
+      "newDeck": "Neues Kartenset",
+      "deckName": "Name des Kartensets",
+      "addCard": "Karte hinzufügen",
+      "front": "Vorderseite",
+      "back": "Rückseite",
+      "review": "Wiederholen",
+      "shuffle": "Mischen",
+      "dueCards": "Fällige Karten",
+      "newCards": "Neue Karten",
+      "learned": "Gelernt",
+      "spacedRepetition": "Spaced Repetition",
+      "masteryLevel": "Beherrschungsniveau"
+    },
+    "goals": {
+      "title": "Zielverwaltung",
+      "newGoal": "Neues Ziel",
+      "goalName": "Zielname",
+      "deadline": "Frist",
+      "milestones": "Meilensteine",
+      "addMilestone": "Meilenstein hinzufügen",
+      "progress": "Fortschritt",
+      "streak": "Tage in Folge",
+      "completionRate": "Abschlussrate",
+      "goalTypes": {
+        "daily": "Tagesziel",
+        "weekly": "Wochenziel",
+        "monthly": "Monatsziel",
+        "custom": "Benutzerdefiniert"
+      },
+      "motivationalQuotes": [
+        "Ausdauer führt zum Sieg!",
+        "Jeden Tag ein kleiner Fortschritt",
+        "Lernen hört nie auf",
+        "Wissen ist Macht"
+      ]
+    }
+  },
+  "language": {
+    "title": "Sprachübung",
+    "subtitle": "Meistern Sie eine neue Sprache mit Leichtigkeit",
+    "freeTalk": {
+      "title": "Freies Gespräch",
+      "description": "Chatten Sie frei mit der KI, um das Sprechen zu üben",
+      "startConversation": "Gespräch starten",
+      "topic": "Gesprächsthema",
+      "difficulty": "Schwierigkeit"
+    },
+    "scenario": {
+      "title": "Szenario-Simulation",
+      "description": "Üben Sie Gespräche in realistischen Situationen",
+      "scenarios": {
+        "restaurant": "Im Restaurant bestellen",
+        "airport": "Flughafen-Check-in",
+        "businessMeeting": "Geschäftsbesprechung",
+        "askingDirections": "Nach dem Weg fragen",
+        "hotelCheckIn": "Hotel-Check-in",
+        "bargaining": "Preis verhandeln",
+        "doctorVisit": "Arztbesuch",
+        "phoneAppointment": "Telefonische Terminvereinbarung"
+      },
+      "scenarioDescription": {
+        "restaurant": "Simulieren Sie eine Bestellung im Restaurant und lernen Sie Ausdrücke rund ums Essen",
+        "airport": "Simulieren Sie den Check-in am Flughafen und lernen Sie Reiseausdrücke",
+        "businessMeeting": "Simulieren Sie eine Geschäftsbesprechung und lernen Sie Berufssprache",
+        "askingDirections": "Simulieren Sie eine Wegbeschreibung und lernen Sie Orientierungsausdrücke",
+        "hotelCheckIn": "Simulieren Sie den Hotel-Check-in und lernen Sie Unterkunftsausdrücke",
+        "bargaining": "Simulieren Sie Preisverhandlungen beim Einkaufen und lernen Sie Einkaufssprache",
+        "doctorVisit": "Simulieren Sie einen Arztbesuch und lernen Sie medizinisches Vokabular",
+        "phoneAppointment": "Simulieren Sie eine telefonische Terminvereinbarung und lernen Sie Telefongespräche"
+      },
+      "selectRole": "Rolle wählen",
+      "yourRole": "Ihre Rolle",
+      "aiRole": "KI-Rolle",
+      "startScenario": "Szenario starten",
+      "endScenario": "Szenario beenden"
+    },
+    "grammar": {
+      "title": "Grammatikkorrektur",
+      "description": "Geben Sie Text ein und lassen Sie die KI Ihre Grammatikfehler korrigieren",
+      "inputPlaceholder": "Geben Sie den zu prüfenden Text ein oder fügen Sie ihn ein...",
+      "checkGrammar": "Grammatik prüfen",
+      "errorsFound": "{n} Grammatikfehler gefunden",
+      "noErrors": "Super! Keine Grammatikfehler gefunden",
+      "correction": "Korrektur",
+      "explanation": "Erklärung",
+      "originalText": "Originaltext",
+      "correctedText": "Korrigierter Text"
+    },
+    "vocabulary": {
+      "title": "Wortschatzerweiterung",
+      "description": "Lernen Sie systematisch neue Wörter und erweitern Sie Ihren Wortschatz",
+      "wordOfTheDay": "Wort des Tages",
+      "wordList": "Wortliste",
+      "addWord": "Wort hinzufügen",
+      "wordBook": "Vokabelheft",
+      "wordMeaning": "Bedeutung",
+      "exampleSentence": "Beispielsatz",
+      "synonyms": "Synonyme",
+      "antonyms": "Antonyme",
+      "pronunciation": "Aussprache",
+      "wordOrigin": "Wortherkunft",
+      "wordFrequency": "Verwendungshäufigkeit",
+      "themes": {
+        "daily": "Alltagsausdrücke",
+        "travel": "Reiseausdrücke",
+        "business": "Geschäftssprache",
+        "academic": "Akademische Begriffe",
+        "technology": "Technikbegriffe",
+        "food": "Essensvokabular",
+        "emotions": "Emotionsausdrücke"
+      }
+    },
+    "level": {
+      "title": "Niveaustufen-Übung",
+      "description": "Wählen Sie das passende Niveau für Ihre Kenntnisse",
+      "levels": {
+        "beginner": "Anfänger",
+        "intermediate": "Mittelstufe",
+        "advanced": "Fortgeschritten"
+      },
+      "levelDescription": {
+        "beginner": "Grundwortschatz und einfache Sätze für absolute Anfänger",
+        "intermediate": "Alltagsgespräche und gängige Ausdrücke für Lernende mit Grundkenntnissen",
+        "advanced": "Komplexe Themen und Fachvokabular für fortgeschrittene Lernende"
+      },
+      "selectLevel": "Niveau wählen",
+      "currentLevel": "Aktuelles Niveau",
+      "upgradeLevel": "Niveau aufsteigen"
+    },
+    "pronunciation": {
+      "title": "Ausspracheübung",
+      "description": "Üben Sie die korrekte Aussprache und verbessern Sie Ihre Sprechfähigkeiten",
+      "record": "Aufnehmen",
+      "playback": "Abspielen",
+      "compare": "Vergleichen",
+      "standardPronunciation": "Standardaussprache",
+      "yourPronunciation": "Ihre Aussprache",
+      "score": "Aussprachewertung",
+      "feedback": "Feedback",
+      "repeatCount": "Übungsanzahl",
+      "tongueTwister": "Zungenbrecher",
+      "minimalPairs": "Minimalpaare"
+    },
+    "achievement": {
+      "title": "Spracherfolge",
+      "streakDays": "{n} Tage in Folge geübt",
+      "wordsLearned": "{n} Wörter gelernt",
+      "scenariosCompleted": "{n} Szenarien abgeschlossen",
+      "grammarAccuracy": "Grammatikgenauigkeit: {n}%",
+      "pronunciationScore": "Aussprachewertung: {n}",
+      "badges": {
+        "firstWord": "Erstes Wort",
+        "firstConversation": "Erstes Gespräch",
+        "weekStreak": "Eine Woche durchgehalten",
+        "monthStreak": "Einen Monat durchgehalten",
+        "hundredWords": "100 Wörter gemeistert",
+        "fiveHundredWords": "Wortschatz-Profi",
+        "thousandWords": "Wortschatzmeister",
+        "grammarMaster": "Grammatikmeister",
+        "pronunciationPro": "Aussprache-Profi",
+        "scenarioExplorer": "Szenario-Entdecker",
+        "allScenarios": "Alle Szenarien abgeschlossen",
+        "polyglot": "Polyglott"
+      }
+    },
+    "selectLanguage": "Sprache wählen",
+    "supportedLanguages": {
+      "en": "Englisch",
+      "ja": "Japanisch",
+      "ko": "Koreanisch",
+      "fr": "Französisch",
+      "es": "Spanisch",
+      "de": "Deutsch",
+      "ru": "Russisch",
+      "ar": "Arabisch",
+      "pt": "Portugiesisch"
+    }
+  },
+  "library": {
+    "title": "Bibliothek",
+    "subtitle": "Verwalten Sie alle Ihre Dateien",
+    "upload": {
+      "title": "Dateien hochladen",
+      "dragDrop": "Dateien hierher ziehen oder klicken zum Hochladen",
+      "supportedFormats": "Unterstützte Formate: PDF, Word, Excel, PPT, Bilder, Text usw.",
+      "maxSize": "Max. Dateigröße: {n} MB",
+      "uploading": "Hochladen {n}%",
+      "uploadComplete": "Hochladen abgeschlossen",
+      "uploadFailed": "Hochladen fehlgeschlagen",
+      "retryUpload": "Erneut hochladen"
+    },
+    "fileTypes": {
+      "document": "Dokument",
+      "spreadsheet": "Tabelle",
+      "presentation": "Präsentation",
+      "image": "Bild",
+      "pdf": "PDF",
+      "audio": "Audio",
+      "video": "Video",
+      "archive": "Archiv",
+      "other": "Sonstiges"
+    },
+    "preview": {
+      "title": "Dateivorschau",
+      "fullScreen": "Vollbild",
+      "zoomIn": "Vergrößern",
+      "zoomOut": "Verkleinern",
+      "rotate": "Drehen",
+      "download": "Original herunterladen",
+      "openInNewTab": "In neuem Tab öffnen",
+      "pageInfo": "Seite {n} von {total}"
+    },
+    "management": {
+      "allFiles": "Alle Dateien",
+      "recentFiles": "Letzte Dateien",
+      "favoriteFiles": "Favoriten",
+      "sharedFiles": "Geteilte Dateien",
+      "trash": "Papierkorb",
+      "storageUsed": "Belegter Speicher",
+      "storageTotal": "Gesamtspeicher",
+      "sortBy": "Sortieren nach",
+      "sortOptions": {
+        "nameAsc": "Name A-Z",
+        "nameDesc": "Name Z-A",
+        "dateDesc": "Neueste zuerst",
+        "dateAsc": "Älteste zuerst",
+        "sizeDesc": "Größte zuerst",
+        "sizeAsc": "Kleinste zuerst"
+      },
+      "newFolder": "Neuer Ordner",
+      "moveTo": "Verschieben nach",
+      "fileInfo": "Dateiinfo",
+      "fileSize": "Dateigröße",
+      "fileFormat": "Dateiformat",
+      "lastModified": "Zuletzt geändert",
+      "shareWith": "Teilen mit"
+    }
+  },
+  "profile": {
+    "title": "Mein Profil",
+    "subtitle": "Verfolgen Sie Ihren Fortschritt",
+    "statistics": {
+      "title": "Nutzungsstatistiken",
+      "totalChats": "Gesamt-Chats",
+      "totalFiles": "Gesamt-Dateien",
+      "totalTasks": "Gesamt-Aufgaben",
+      "totalStudyTime": "Gesamte Lernzeit",
+      "wordsLearned": "Gelernte Wörter",
+      "daysActive": "Aktive Tage",
+      "thisWeek": "Diese Woche",
+      "thisMonth": "Dieser Monat",
+      "allTime": "Gesamtzeit"
+    },
+    "achievements": {
+      "title": "Erfolgssystem",
+      "totalPoints": "Gesamtpunkte",
+      "currentLevel": "Aktuelle Stufe",
+      "nextLevel": "Nächste Stufe",
+      "pointsToNext": "Noch {n} Punkte bis zur nächsten Stufe",
+      "recentBadges": "Kürzlich erhalten",
+      "allBadges": "Alle Abzeichen",
+      "locked": "Gesperrt",
+      "unlocked": "Freigeschaltet",
+      "badgeCategories": {
+        "usage": "Nutzung",
+        "learning": "Lernen",
+        "language": "Sprache",
+        "social": "Sozial",
+        "special": "Besonderes"
+      }
+    },
+    "growth": {
+      "title": "Wachstumskurve",
+      "dailyActivity": "Tägliche Aktivität",
+      "weeklySummary": "Wochenzusammenfassung",
+      "monthlyReport": "Monatsbericht",
+      "skillRadar": "Kompetenzradar",
+      "learningTrend": "Lerntrend",
+      "comparison": "Im Vergleich zum Vorzeitraum"
+    },
+    "settings": {
+      "title": "Persönliche Einstellungen",
+      "theme": {
+        "title": "Design",
+        "light": "Hellmodus",
+        "dark": "Dunkelmodus",
+        "system": "Systemeinstellung"
+      },
+      "language": {
+        "title": "Oberflächensprache",
+        "current": "Aktuelle Sprache"
+      },
+      "notifications": {
+        "title": "Benachrichtigungen",
+        "pushNotifications": "Push-Benachrichtigungen",
+        "emailNotifications": "E-Mail-Benachrichtigungen",
+        "scheduleReminder": "Terminerinnerungen",
+        "studyReminder": "Lernerinnerungen",
+        "healthReminder": "Gesundheitserinnerungen",
+        "marketingEmails": "Marketing-E-Mails"
+      },
+      "privacy": {
+        "title": "Datenschutz",
+        "dataCollection": "Datenerfassung",
+        "analytics": "Nutzungsanalyse",
+        "personalizedRecommendations": "Personalisierte Empfehlungen"
+      },
+      "account": {
+        "title": "Kontoeinstellungen",
+        "changePassword": "Passwort ändern",
+        "twoFactorAuth": "Zwei-Faktor-Authentifizierung",
+        "linkedAccounts": "Verknüpfte Konten",
+        "deleteAccount": "Konto löschen",
+        "exportData": "Daten exportieren"
+      },
+      "appearance": {
+        "title": "Erscheinungsbild",
+        "fontSize": "Schriftgröße",
+        "fontFamily": "Schriftart",
+        "language": "Sprache",
+        "density": "Anzeigedichte",
+        "densityOptions": {
+          "compact": "Kompakt",
+          "default": "Standard",
+          "comfortable": "Komfortabel"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "KI-Chat",
+    "newChat": "Neuer Chat",
+    "history": "Chatverlauf",
+    "thinking": "KI denkt nach...",
+    "emptyState": {
+      "title": "Neues Gespräch starten",
+      "subtitle": "Frag mich alles oder probiere diese Beispiele",
+      "examples": [
+        "Hilf mir, einen Abnehmplan zu erstellen",
+        "Simuliere eine Restaurantbestellung auf Englisch",
+        "Hilf mir, eine Geschäfts-E-Mail zu schreiben",
+        "Erkläre Quantencomputing"
+      ]
+    },
+    "actions": {
+      "copy": "Kopieren",
+      "read": "Vorlesen",
+      "regenerate": "Neu generieren",
+      "stop": "Stoppen"
+    },
+    "input": {
+      "placeholder": "Nachricht eingeben... (Enter zum Senden, Shift+Enter für Zeilenumbruch)",
+      "voice": "Spracheingabe",
+      "voiceListening": "Hört zu...",
+      "voiceStop": "Klicken zum Stoppen"
+    },
+    "corrections": {
+      "title": "Grammatikkorrektur",
+      "error": "Fehler",
+      "correct": "Richtig",
+      "explanation": "Erklärung"
+    },
+    "modes": {
+      "general": "Allgemeiner Chat",
+      "language": "Sprachübung",
+      "life": "Lebensassistent",
+      "work": "Arbeitsassistent",
+      "study": "Lernassistent"
+    },
+    "deleteConfirm": "Möchten Sie dieses Gespräch wirklich löschen?",
+    "noHistory": "Kein Chatverlauf vorhanden"
+  },
+  "smartLibrary": {
+    "title": "Intelligente Bibliothek",
+    "subtitle": "KI klassifiziert und organisiert Ihre Dateien automatisch",
+    "upload": {
+      "title": "Dateien hochladen",
+      "dragDrop": "Dateien hierher ziehen oder klicken zum Auswählen",
+      "supportedFormats": "Unterstützt: Dokumente, Bilder, Videos, Audio, Text",
+      "pasteText": "Textinhalt einfügen",
+      "uploading": "Hochladen...",
+      "classifying": "KI analysiert und klassifiziert...",
+      "complete": "Hochladen abgeschlossen",
+      "failed": "Hochladen fehlgeschlagen"
+    },
+    "directory": {
+      "newFolder": "Neuer Ordner",
+      "rename": "Umbenennen",
+      "delete": "Löschen",
+      "moveTo": "Verschieben nach",
+      "rootDirectory": "Stammverzeichnis",
+      "uncategorized": "Nicht kategorisiert",
+      "allFiles": "Alle Dateien"
+    },
+    "file": {
+      "preview": "Vorschau",
+      "download": "Herunterladen",
+      "delete": "Löschen",
+      "move": "Verschieben",
+      "rename": "Umbenennen",
+      "detail": "Details",
+      "tags": "Tags",
+      "addTag": "Tag hinzufügen",
+      "size": "Größe",
+      "type": "Typ",
+      "created": "Erstellt",
+      "modified": "Geändert",
+      "summary": "KI-Zusammenfassung",
+      "noSummary": "Keine Zusammenfassung"
+    },
+    "classify": {
+      "title": "Intelligentes Organisieren",
+      "start": "Organisation starten",
+      "analyzing": "Dateiinhalte werden analysiert...",
+      "matching": "Bestes Verzeichnis wird gesucht...",
+      "complete": "Organisation abgeschlossen",
+      "result": "{count} Dateien organisiert",
+      "autoClassify": "Neue Dateien automatisch klassifizieren",
+      "confirmClassification": "Bestätigen"
+    },
+    "categories": {
+      "workDocs": "Arbeitsdokumente",
+      "reports": "Berichte",
+      "proposals": "Vorschläge",
+      "meetingMaterials": "Besprechungsunterlagen",
+      "learning": "Lernmaterial",
+      "courseNotes": "Kursnotizen",
+      "papers": "Aufsätze",
+      "references": "Referenzen",
+      "life": "Persönliche Dokumente",
+      "photos": "Fotos",
+      "videos": "Videos",
+      "documents": "Dokumente",
+      "projects": "Projektdaten",
+      "uncategorized": "Nicht kategorisiert"
+    },
+    "view": {
+      "grid": "Rasteransicht",
+      "list": "Listenansicht",
+      "sortBy": "Sortieren",
+      "filterBy": "Filtern"
+    },
+    "search": {
+      "placeholder": "Dateien, Tags, Inhalte suchen...",
+      "noResults": "Keine passenden Dateien gefunden",
+      "results": "{count} Ergebnisse gefunden"
+    },
+    "stats": {
+      "totalFiles": "{count} Dateien insgesamt",
+      "totalSize": "Gesamtgröße {size}",
+      "lastOrganized": "Zuletzt organisiert: {time}"
+    },
+    "deleteConfirm": "Möchten Sie {name} wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "emptyState": {
+      "title": "Bibliothek ist leer",
+      "subtitle": "Laden Sie Dateien hoch, um zu beginnen",
+      "uploadButton": "Erste Datei hochladen"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Add to Home Screen",
+      "subtitle": "Use like a native app, always quick to open",
+      "button": "Install Now",
+      "iosInstructions": "Tap the Share button in Safari, then choose 'Add to Home Screen'",
+      "installed": "Installed",
+      "dismiss": "Not Now"
+    },
+    "offline": {
+      "title": "Network Disconnected",
+      "subtitle": "Some features may be unavailable. Cached content is still accessible."
+    }
+  },
+  "integrations": {
+    "title": "App Integrations",
+    "subtitle": "Connect apps on your phone to make the assistant more powerful",
+    "system": "System",
+    "thirdParty": "Third-party Apps",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "needsPermission": "Permission Required",
+    "enable": "Enable",
+    "disable": "Disable",
+    "settings": "Settings"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "Clipboard",
+      "desc": "Auto-detect copied content, smart classification"
+    },
+    "camera": {
+      "name": "Camera/QR",
+      "desc": "Photo recognition for text, products, plants"
+    },
+    "share": {
+      "name": "System Share",
+      "desc": "Share content from any app, AI auto-processes"
+    },
+    "notifications": {
+      "name": "Notifications",
+      "desc": "Schedule reminders, todo alerts, AI suggestions"
+    },
+    "contacts": {
+      "name": "Contacts",
+      "desc": "Quick contact search, AI helps write messages"
+    },
+    "calendar": {
+      "name": "Calendar",
+      "desc": "Sync schedule, smart reminders"
+    },
+    "maps": {
+      "name": "Maps",
+      "desc": "Jump to navigation for mentioned locations"
+    },
+    "music": {
+      "name": "Music",
+      "desc": "Play songs mentioned in conversations"
+    },
+    "translate": {
+      "name": "Translator",
+      "desc": "One-tap translation for foreign text"
+    },
+    "email": {
+      "name": "Email",
+      "desc": "AI writes emails, one-click send"
+    },
+    "notes": {
+      "name": "Notes",
+      "desc": "Auto-save important content to notes"
+    },
+    "health": {
+      "name": "Health Data",
+      "desc": "Read exercise/sleep data, AI health advice"
+    }
+  },
+  "clipboard": {
+    "detected": "Content Detected",
+    "actions": {
+      "open": "Open",
+      "translate": "Translate",
+      "summarize": "Summarize",
+      "call": "Call",
+      "save": "Save",
+      "navigate": "Navigate",
+      "search": "Search",
+      "copy": "Copy"
+    }
+  },
+  "voice": {
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "tapToSpeak": "Tap to speak",
+    "fullscreen": {
+      "title": "Voice Assistant"
+    },
+    "commands": {
+      "call": "Call",
+      "translate": "Translate",
+      "remind": "Remind me",
+      "open": "Open",
+      "search": "Search"
+    }
+  },
+  "share": {
+    "title": "Shared Content Received",
+    "processing": "AI is analyzing...",
+    "noContent": "Share content from other apps here",
+    "suggestedActions": "AI Suggestions",
+    "actions": {
+      "summarize": "Summarize",
+      "saveToLibrary": "Save to Library",
+      "translate": "Translate",
+      "openLink": "Open Link",
+      "chatAbout": "Discuss with AI",
+      "bookmark": "Bookmark"
+    }
+  },
+  "notifications": {
+    "permission": "Allow notifications to receive reminders",
+    "enable": "Enable Notifications",
+    "types": {
+      "schedule": "Schedule",
+      "todo": "Todo",
+      "practice": "Practice",
+      "suggestions": "AI Suggestions"
+    }
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "newChat": "New Chat",
+    "call": "Call",
+    "camera": "Camera",
+    "voice": "Voice",
+    "clipboard": "Clipboard",
+    "search": "Search"
+  },
+  "camera": {
+    "photoMode": "Recognize",
+    "scanMode": "Scan",
+    "permissionDenied": "Please allow camera access",
+    "notFound": "No camera device found",
+    "error": "Camera failed to start",
+    "processing": "AI recognizing...",
+    "recognitionResult": "Recognition Result",
+    "resultSample": "Recognition complete! AI will analyze text, objects, scenes in the image.",
+    "askAI": "Ask AI",
+    "retake": "Retake"
+  },
+  "device": {
+    "online": "Online",
+    "offline": "Offline",
+    "battery": "Battery"
+  }
+}

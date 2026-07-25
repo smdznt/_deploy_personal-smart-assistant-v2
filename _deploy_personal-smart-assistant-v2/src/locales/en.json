@@ -1,0 +1,1159 @@
+{
+  "common": {
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "confirm": "Confirm",
+      "search": "Search",
+      "upload": "Upload",
+      "download": "Download",
+      "export": "Export",
+      "import": "Import",
+      "submit": "Submit",
+      "reset": "Reset",
+      "retry": "Retry",
+      "back": "Back",
+      "next": "Next",
+      "previous": "Previous",
+      "close": "Close",
+      "open": "Open",
+      "share": "Share",
+      "copy": "Copy",
+      "paste": "Paste",
+      "selectAll": "Select All",
+      "clearAll": "Clear All",
+      "add": "Add",
+      "remove": "Remove",
+      "more": "More",
+      "less": "Less",
+      "refresh": "Refresh",
+      "preview": "Preview",
+      "send": "Send",
+      "start": "Start",
+      "stop": "Stop",
+      "pause": "Pause",
+      "resume": "Resume",
+      "done": "Done",
+      "apply": "Apply",
+      "filter": "Filter",
+      "sort": "Sort",
+      "rename": "Rename",
+      "move": "Move",
+      "archive": "Archive",
+      "unarchive": "Unarchive",
+      "pin": "Pin",
+      "unpin": "Unpin"
+    },
+    "labels": {
+      "name": "Name",
+      "date": "Date",
+      "time": "Time",
+      "category": "Category",
+      "description": "Description",
+      "title": "Title",
+      "content": "Content",
+      "type": "Type",
+      "status": "Status",
+      "priority": "Priority",
+      "tag": "Tag",
+      "tags": "Tags",
+      "language": "Language",
+      "region": "Region",
+      "amount": "Amount",
+      "quantity": "Quantity",
+      "note": "Note",
+      "remark": "Remark",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "password": "Password",
+      "username": "Username",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "dueDate": "Due Date",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "version": "Version",
+      "audio": "Audio",
+      "text": "Text",
+      "other": "Other",
+      "all": "All",
+      "Actions": "Actions",
+      "videoNotSupported": "Your browser does not support video playback",
+      "audioNotSupported": "Your browser does not support audio playback"
+    },
+    "status": {
+      "loading": "Loading...",
+      "success": "Operation successful",
+      "failed": "Operation failed",
+      "noData": "No data available",
+      "saving": "Saving...",
+      "processing": "Processing...",
+      "networkError": "Network error. Please check your connection.",
+      "timeout": "Request timed out. Please try again.",
+      "serverError": "Server error. Please try again later.",
+      "permissionDenied": "Permission denied",
+      "notFound": "Content not found",
+      "unknownError": "Unknown error",
+      "copied": "Copied to clipboard",
+      "deleted": "Deleted",
+      "saved": "Saved",
+      "uploaded": "Upload successful",
+      "downloaded": "Download complete",
+      "exported": "Export successful"
+    },
+    "empty": {
+      "noData": "No data",
+      "noResults": "No matching results found",
+      "noMessages": "No messages",
+      "noFiles": "No files",
+      "noTasks": "No tasks",
+      "noEvents": "No events",
+      "noNotes": "No notes",
+      "noFavorites": "No favorites",
+      "noHistory": "No history",
+      "noSearchResults": "No results found. Try different keywords.",
+      "noNotifications": "No notifications",
+      "emptyInbox": "Inbox is empty",
+      "firstItem": "Nothing here yet. Tap to get started!"
+    },
+    "errors": {
+      "required": "This field is required",
+      "invalidFormat": "Invalid format",
+      "tooShort": "Too short",
+      "tooLong": "Too long",
+      "invalidEmail": "Please enter a valid email address",
+      "invalidPhone": "Please enter a valid phone number",
+      "invalidUrl": "Please enter a valid URL",
+      "fileTooLarge": "File is too large. Please upload a smaller file.",
+      "unsupportedFormat": "Unsupported file format",
+      "uploadFailed": "Upload failed. Please try again.",
+      "downloadFailed": "Download failed. Please try again.",
+      "deleteConfirm": "Are you sure? This action cannot be undone.",
+      "unsavedChanges": "You have unsaved changes. Leave anyway?",
+      "sessionExpired": "Session expired. Please log in again.",
+      "loginRequired": "Please log in first"
+    },
+    "units": {
+      "day": "day",
+      "days": "days",
+      "hour": "hour",
+      "hours": "hours",
+      "minute": "minute",
+      "minutes": "minutes",
+      "second": "second",
+      "seconds": "seconds",
+      "week": "week",
+      "month": "month",
+      "year": "year",
+      "item": "item",
+      "items": "items",
+      "file": "files",
+      "word": "word",
+      "words": "words",
+      "page": "page",
+      "pages": "pages"
+    },
+    "timeAgo": {
+      "justNow": "Just now",
+      "minutesAgo": "{n} min ago",
+      "hoursAgo": "{n}h ago",
+      "daysAgo": "{n}d ago",
+      "weeksAgo": "{n}w ago",
+      "monthsAgo": "{n}mo ago",
+      "yearsAgo": "{n}y ago"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "life": "Life Assistant",
+    "work": "Work Assistant",
+    "study": "Study Assistant",
+    "language": "Language Practice",
+    "library": "Library",
+    "profile": "Profile",
+    "settings": "Settings",
+    "integrations": "Integrations",
+    "phone": "AI Phone"
+  },
+  "home": {
+    "title": "Smart Chat",
+    "subtitle": "Your AI assistant, always here to help",
+    "inputPlaceholder": "Type your question or request...",
+    "quickActions": "Quick Actions",
+    "recentChats": "Recent Chats",
+    "suggestedQuestions": "You might want to ask",
+    "newChat": "New Chat",
+    "clearChat": "Clear Chat",
+    "chatHistory": "Chat History",
+    "typingIndicator": "AI is thinking...",
+    "welcome": {
+      "title": "Hi there! How can I help you?",
+      "subtitle": "I can help with daily tasks, answer questions, create content, and more",
+      "features": [
+        "Smart Chat",
+        "Life Assistant",
+        "Work Efficiency",
+        "Study Support"
+      ]
+    },
+    "voiceInput": "Voice Input",
+    "imageInput": "Image Recognition",
+    "fileInput": "File Upload",
+    "regenerate": "Regenerate",
+    "stopGenerating": "Stop Generating",
+    "copyResponse": "Copy Response",
+    "shareResponse": "Share Response"
+  },
+  "life": {
+    "title": "Life Assistant",
+    "subtitle": "Making life easier",
+    "food": {
+      "title": "Food Recommendations",
+      "searchPlaceholder": "Search food, restaurants...",
+      "recommend": "Today's Picks",
+      "nearby": "Nearby Food",
+      "categories": "Food Categories",
+      "recipe": "Recipe",
+      "nutrition": "Nutrition Info",
+      "ingredients": "Ingredients",
+      "steps": "Steps",
+      "cookingTime": "Cooking Time",
+      "difficulty": "Difficulty",
+      "servings": "Servings"
+    },
+    "health": {
+      "title": "Health Manager",
+      "weight": "Weight Log",
+      "exercise": "Exercise Log",
+      "sleep": "Sleep Log",
+      "water": "Water Reminder",
+      "mood": "Mood Log",
+      "bmi": "BMI Index",
+      "healthTips": "Health Tips",
+      "dailyGoal": "Daily Goal",
+      "healthReport": "Health Report",
+      "addRecord": "Add Record",
+      "currentWeight": "Current Weight",
+      "targetWeight": "Target Weight",
+      "stepsCount": "Steps",
+      "calories": "Calories"
+    },
+    "schedule": {
+      "title": "Schedule",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "thisWeek": "This Week",
+      "thisMonth": "This Month",
+      "addEvent": "Add Event",
+      "editEvent": "Edit Event",
+      "eventTitle": "Event Title",
+      "location": "Location",
+      "reminder": "Reminder",
+      "repeat": "Repeat",
+      "allDay": "All Day",
+      "noEvents": "No events scheduled for today",
+      "upcoming": "Upcoming",
+      "completed": "Completed",
+      "reminderOptions": {
+        "none": "No Reminder",
+        "atTime": "At time of event",
+        "5min": "5 min before",
+        "15min": "15 min before",
+        "30min": "30 min before",
+        "1hour": "1 hour before",
+        "1day": "1 day before"
+      },
+      "repeatOptions": {
+        "none": "No Repeat",
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+        "yearly": "Yearly"
+      }
+    },
+    "finance": {
+      "title": "Expense Tracker",
+      "income": "Income",
+      "expense": "Expense",
+      "balance": "Balance",
+      "addTransaction": "Add Transaction",
+      "totalIncome": "Total Income",
+      "totalExpense": "Total Expense",
+      "monthlyBudget": "Monthly Budget",
+      "budgetRemaining": "Remaining Budget",
+      "categories": {
+        "food": "Food & Dining",
+        "transport": "Transportation",
+        "shopping": "Shopping",
+        "entertainment": "Entertainment",
+        "housing": "Housing",
+        "medical": "Medical",
+        "education": "Education",
+        "salary": "Salary",
+        "bonus": "Bonus",
+        "investment": "Investment",
+        "other": "Other"
+      },
+      "statistics": "Statistics",
+      "trend": "Trend",
+      "exportReport": "Export Report",
+      "budgetAlert": "Budget Alert"
+    },
+    "weather": {
+      "title": "Weather",
+      "currentTemp": "Current Temperature",
+      "feelsLike": "Feels Like",
+      "humidity": "Humidity",
+      "wind": "Wind",
+      "uvIndex": "UV Index",
+      "visibility": "Visibility",
+      "sunrise": "Sunrise",
+      "sunset": "Sunset",
+      "forecast": "Forecast",
+      "todayForecast": "Today's Weather",
+      "weeklyForecast": "7-Day Forecast",
+      "airQuality": "Air Quality",
+      "dressAdvice": "Dress Advice",
+      "addCity": "Add City",
+      "searchCity": "Search City",
+      "weatherConditions": {
+        "sunny": "Sunny",
+        "cloudy": "Cloudy",
+        "overcast": "Overcast",
+        "lightRain": "Light Rain",
+        "heavyRain": "Heavy Rain",
+        "snow": "Snow",
+        "fog": "Fog",
+        "thunder": "Thunderstorm",
+        "windy": "Windy"
+      }
+    },
+    "shopping": {
+      "title": "Shopping List",
+      "add": "Add Item",
+      "edit": "Edit Item",
+      "checked": "Purchased",
+      "unchecked": "To Buy",
+      "clearChecked": "Clear Purchased",
+      "shareList": "Share List",
+      "itemName": "Item Name",
+      "estimatedPrice": "Estimated Price",
+      "total": "Total",
+      "sortOptions": {
+        "name": "By Name",
+        "price": "By Price",
+        "date": "By Date Added",
+        "priority": "By Priority"
+      }
+    }
+  },
+  "work": {
+    "title": "Work Assistant",
+    "subtitle": "Boost your productivity",
+    "document": {
+      "title": "Document Writing",
+      "newDocument": "New Document",
+      "templates": "Templates",
+      "recentDocs": "Recent Documents",
+      "wordCount": "Word Count",
+      "aiWriting": "AI Writing",
+      "outline": "Outline",
+      "draft": "Draft",
+      "finalVersion": "Final Version",
+      "revision": "Revision",
+      "documentTypes": {
+        "report": "Report",
+        "proposal": "Proposal",
+        "summary": "Summary",
+        "email": "Email",
+        "article": "Article",
+        "resume": "Resume",
+        "letter": "Letter",
+        "plan": "Plan"
+      }
+    },
+    "data": {
+      "title": "Data Analysis",
+      "uploadData": "Upload Data",
+      "analyze": "Analyze",
+      "chart": "Chart",
+      "table": "Table",
+      "summary": "Data Overview",
+      "insights": "Data Insights",
+      "exportChart": "Export Chart",
+      "dataSource": "Data Source",
+      "analysisType": {
+        "descriptive": "Descriptive Analysis",
+        "comparative": "Comparative Analysis",
+        "trend": "Trend Analysis",
+        "distribution": "Distribution Analysis",
+        "correlation": "Correlation Analysis"
+      }
+    },
+    "brainstorm": {
+      "title": "Brainstorm",
+      "newSession": "New Session",
+      "ideas": "Ideas",
+      "addIdea": "Add Idea",
+      "vote": "Vote",
+      "group": "Group",
+      "mindMap": "Mind Map",
+      "randomPrompt": "Random Prompt",
+      "aiSuggest": "AI Suggestions",
+      "saveAs": "Save As"
+    },
+    "project": {
+      "title": "Project Management",
+      "newProject": "New Project",
+      "projectName": "Project Name",
+      "members": "Members",
+      "deadline": "Deadline",
+      "progress": "Progress",
+      "tasks": "Tasks",
+      "addTask": "Add Task",
+      "taskStatus": {
+        "todo": "To Do",
+        "inProgress": "In Progress",
+        "review": "In Review",
+        "done": "Done",
+        "blocked": "Blocked"
+      },
+      "kanban": "Kanban",
+      "list": "List",
+      "timeline": "Timeline",
+      "addMember": "Add Member",
+      "assignee": "Assignee",
+      "assignTo": "Assign To"
+    },
+    "knowledge": {
+      "title": "Knowledge Search",
+      "searchPlaceholder": "Search knowledge base...",
+      "categories": "Categories",
+      "recentSearches": "Recent Searches",
+      "relatedResults": "Related Results",
+      "bookmark": "Bookmark",
+      "bookmarked": "Bookmarked",
+      "source": "Source",
+      "relevance": "Relevance"
+    },
+    "email_assistant": {
+      "title": "Email Assistant",
+      "compose": "Compose",
+      "inbox": "Inbox",
+      "sent": "Sent",
+      "drafts": "Drafts",
+      "trash": "Trash",
+      "subject": "Subject",
+      "recipient": "Recipient",
+      "cc": "CC",
+      "bcc": "BCC",
+      "attachment": "Attachment",
+      "addAttachment": "Add Attachment",
+      "aiReply": "AI Reply Suggestion",
+      "aiPolish": "AI Polish",
+      "markRead": "Mark as Read",
+      "markUnread": "Mark as Unread",
+      "replyAll": "Reply All",
+      "forward": "Forward"
+    },
+    "meeting": {
+      "title": "Meeting Minutes",
+      "newMeeting": "New Meeting",
+      "meetingTitle": "Meeting Title",
+      "participants": "Participants",
+      "dateTime": "Date & Time",
+      "duration": "Duration",
+      "transcribe": "Transcribe",
+      "transcribing": "Transcribing...",
+      "transcribeComplete": "Transcription Complete",
+      "summary": "Meeting Summary",
+      "actionItems": "Action Items",
+      "decisions": "Decisions",
+      "keyPoints": "Key Points",
+      "exportFormat": {
+        "text": "Plain Text",
+        "pdf": "PDF Document",
+        "word": "Word Document",
+        "markdown": "Markdown"
+      },
+      "aiSummary": "AI Smart Summary",
+      "generateMinutes": "Generate Minutes",
+      "audioUpload": "Upload Audio",
+      "realTimeNote": "Real-time Notes",
+      "meetingTemplates": {
+        "standup": "Standup",
+        "review": "Review",
+        "planning": "Planning",
+        "retrospective": "Retrospective",
+        "oneOnOne": "One-on-One",
+        "general": "General Meeting"
+      }
+    }
+  },
+  "study": {
+    "title": "Study Assistant",
+    "subtitle": "Study smarter, not harder",
+    "qa": {
+      "title": "Q&A",
+      "askPlaceholder": "Type your question...",
+      "relatedQuestions": "Related Questions",
+      "explanation": "Detailed Explanation",
+      "examples": "Examples",
+      "source": "References"
+    },
+    "reading": {
+      "title": "Reading Comprehension",
+      "uploadText": "Upload Text",
+      "pasteText": "Paste Text",
+      "generateQuestions": "Generate Questions",
+      "readingLevel": "Reading Level",
+      "wordCount": "Word Count",
+      "readingTime": "Estimated Reading Time",
+      "highlight": "Highlight",
+      "annotation": "Annotation",
+      "comprehension": "Comprehension Level",
+      "difficultyLevels": {
+        "easy": "Easy",
+        "medium": "Medium",
+        "hard": "Hard",
+        "expert": "Expert"
+      }
+    },
+    "writing": {
+      "title": "Writing Tutor",
+      "topic": "Writing Topic",
+      "outline": "Generate Outline",
+      "draft": "Draft",
+      "polish": "Polish",
+      "grammarCheck": "Grammar Check",
+      "styleCheck": "Style Check",
+      "plagiarismCheck": "Plagiarism Check",
+      "wordLimit": "Word Limit",
+      "writingTypes": {
+        "essay": "Essay",
+        "creative": "Creative Writing",
+        "academic": "Academic Writing",
+        "business": "Business Writing"
+      }
+    },
+    "flashcard": {
+      "title": "Flashcards",
+      "newDeck": "New Deck",
+      "deckName": "Deck Name",
+      "addCard": "Add Card",
+      "front": "Front",
+      "back": "Back",
+      "review": "Review",
+      "shuffle": "Shuffle",
+      "dueCards": "Due Cards",
+      "newCards": "New Cards",
+      "learned": "Learned",
+      "spacedRepetition": "Spaced Repetition",
+      "masteryLevel": "Mastery Level"
+    },
+    "goals": {
+      "title": "Goal Manager",
+      "newGoal": "New Goal",
+      "goalName": "Goal Name",
+      "deadline": "Deadline",
+      "milestones": "Milestones",
+      "addMilestone": "Add Milestone",
+      "progress": "Progress",
+      "streak": "Streak",
+      "completionRate": "Completion Rate",
+      "goalTypes": {
+        "daily": "Daily Goal",
+        "weekly": "Weekly Goal",
+        "monthly": "Monthly Goal",
+        "custom": "Custom"
+      },
+      "motivationalQuotes": [
+        "Persistence leads to victory!",
+        "A little progress each day",
+        "Learning never ends",
+        "Knowledge is power"
+      ]
+    }
+  },
+  "language": {
+    "title": "Language Practice",
+    "subtitle": "Master a new language with ease",
+    "freeTalk": {
+      "title": "Free Conversation",
+      "description": "Chat freely with AI to practice speaking",
+      "startConversation": "Start Conversation",
+      "topic": "Chat Topic",
+      "difficulty": "Difficulty"
+    },
+    "scenario": {
+      "title": "Scenario Simulation",
+      "description": "Practice conversations in real-life scenarios",
+      "scenarios": {
+        "restaurant": "Restaurant Ordering",
+        "airport": "Airport Check-in",
+        "businessMeeting": "Business Meeting",
+        "askingDirections": "Asking for Directions",
+        "hotelCheckIn": "Hotel Check-in",
+        "bargaining": "Bargaining",
+        "doctorVisit": "Doctor's Visit",
+        "phoneAppointment": "Phone Appointment"
+      },
+      "scenarioDescription": {
+        "restaurant": "Simulate ordering at a restaurant and learn food-related expressions",
+        "airport": "Simulate the airport check-in process and learn travel phrases",
+        "businessMeeting": "Simulate a business meeting and learn professional language",
+        "askingDirections": "Simulate asking for directions and learn navigation expressions",
+        "hotelCheckIn": "Simulate hotel check-in and learn accommodation phrases",
+        "bargaining": "Simulate bargaining while shopping and learn shopping language",
+        "doctorVisit": "Simulate a doctor's visit and learn medical vocabulary",
+        "phoneAppointment": "Simulate a phone appointment and learn phone etiquette"
+      },
+      "selectRole": "Select Role",
+      "yourRole": "Your Role",
+      "aiRole": "AI Role",
+      "startScenario": "Start Scenario",
+      "endScenario": "End Scenario"
+    },
+    "grammar": {
+      "title": "Grammar Correction",
+      "description": "Enter text and let AI fix your grammar mistakes",
+      "inputPlaceholder": "Enter or paste the text to check...",
+      "checkGrammar": "Check Grammar",
+      "errorsFound": "Found {n} grammar error(s)",
+      "noErrors": "Great! No grammar errors found",
+      "correction": "Correction",
+      "explanation": "Explanation",
+      "originalText": "Original",
+      "correctedText": "Corrected"
+    },
+    "vocabulary": {
+      "title": "Vocabulary Builder",
+      "description": "Systematically learn new words and expand your vocabulary",
+      "wordOfTheDay": "Word of the Day",
+      "wordList": "Word List",
+      "addWord": "Add Word",
+      "wordBook": "Word Book",
+      "wordMeaning": "Meaning",
+      "exampleSentence": "Example Sentence",
+      "synonyms": "Synonyms",
+      "antonyms": "Antonyms",
+      "pronunciation": "Pronunciation",
+      "wordOrigin": "Word Origin",
+      "wordFrequency": "Frequency",
+      "themes": {
+        "daily": "Daily Expressions",
+        "travel": "Travel Phrases",
+        "business": "Business Language",
+        "academic": "Academic Terms",
+        "technology": "Tech Terms",
+        "food": "Food & Dining",
+        "emotions": "Emotional Expression"
+      }
+    },
+    "level": {
+      "title": "Level Practice",
+      "description": "Choose the right level for your proficiency",
+      "levels": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      },
+      "levelDescription": {
+        "beginner": "Basic vocabulary and simple sentences for absolute beginners",
+        "intermediate": "Daily conversations and common expressions for learners with some foundation",
+        "advanced": "Complex topic discussions and professional vocabulary for advanced learners"
+      },
+      "selectLevel": "Select Level",
+      "currentLevel": "Current Level",
+      "upgradeLevel": "Level Up"
+    },
+    "pronunciation": {
+      "title": "Pronunciation Practice",
+      "description": "Practice proper pronunciation and improve your speaking skills",
+      "record": "Record",
+      "playback": "Playback",
+      "compare": "Compare",
+      "standardPronunciation": "Standard Pronunciation",
+      "yourPronunciation": "Your Pronunciation",
+      "score": "Pronunciation Score",
+      "feedback": "Feedback",
+      "repeatCount": "Practice Count",
+      "tongueTwister": "Tongue Twister",
+      "minimalPairs": "Minimal Pairs"
+    },
+    "achievement": {
+      "title": "Language Achievements",
+      "streakDays": "Practice streak: {n} days",
+      "wordsLearned": "Words learned: {n}",
+      "scenariosCompleted": "Scenarios completed: {n}",
+      "grammarAccuracy": "Grammar accuracy: {n}%",
+      "pronunciationScore": "Pronunciation score: {n}",
+      "badges": {
+        "firstWord": "First Word",
+        "firstConversation": "First Conversation",
+        "weekStreak": "Week Streak",
+        "monthStreak": "Month Streak",
+        "hundredWords": "Century Words",
+        "fiveHundredWords": "Vocabulary Pro",
+        "thousandWords": "Vocabulary Master",
+        "grammarMaster": "Grammar Master",
+        "pronunciationPro": "Pronunciation Pro",
+        "scenarioExplorer": "Scenario Explorer",
+        "allScenarios": "All Scenarios Complete",
+        "polyglot": "Polyglot"
+      }
+    },
+    "selectLanguage": "Select Language",
+    "supportedLanguages": {
+      "en": "English",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "fr": "French",
+      "es": "Spanish",
+      "de": "German",
+      "ru": "Russian",
+      "ar": "Arabic",
+      "pt": "Portuguese"
+    }
+  },
+  "library": {
+    "title": "Library",
+    "subtitle": "Manage all your files",
+    "upload": {
+      "title": "Upload Files",
+      "dragDrop": "Drag & drop files here, or click to upload",
+      "supportedFormats": "Supported: PDF, Word, Excel, PPT, Images, Text, etc.",
+      "maxSize": "Max file size: {n}MB",
+      "uploading": "Uploading {n}%",
+      "uploadComplete": "Upload complete",
+      "uploadFailed": "Upload failed",
+      "retryUpload": "Retry Upload"
+    },
+    "fileTypes": {
+      "document": "Document",
+      "spreadsheet": "Spreadsheet",
+      "presentation": "Presentation",
+      "image": "Image",
+      "pdf": "PDF",
+      "audio": "Audio",
+      "video": "Video",
+      "archive": "Archive",
+      "other": "Other"
+    },
+    "preview": {
+      "title": "File Preview",
+      "fullScreen": "Full Screen",
+      "zoomIn": "Zoom In",
+      "zoomOut": "Zoom Out",
+      "rotate": "Rotate",
+      "download": "Download Original",
+      "openInNewTab": "Open in New Tab",
+      "pageInfo": "Page {n} of {total}"
+    },
+    "management": {
+      "allFiles": "All Files",
+      "recentFiles": "Recent Files",
+      "favoriteFiles": "Favorites",
+      "sharedFiles": "Shared Files",
+      "trash": "Trash",
+      "storageUsed": "Storage Used",
+      "storageTotal": "Total Storage",
+      "sortBy": "Sort By",
+      "sortOptions": {
+        "nameAsc": "Name A-Z",
+        "nameDesc": "Name Z-A",
+        "dateDesc": "Newest First",
+        "dateAsc": "Oldest First",
+        "sizeDesc": "Largest First",
+        "sizeAsc": "Smallest First"
+      },
+      "newFolder": "New Folder",
+      "moveTo": "Move To",
+      "fileInfo": "File Info",
+      "fileSize": "File Size",
+      "fileFormat": "File Format",
+      "lastModified": "Last Modified",
+      "shareWith": "Share With"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Track your growth journey",
+    "statistics": {
+      "title": "Usage Statistics",
+      "totalChats": "Total Chats",
+      "totalFiles": "Total Files",
+      "totalTasks": "Total Tasks",
+      "totalStudyTime": "Total Study Time",
+      "wordsLearned": "Words Learned",
+      "daysActive": "Active Days",
+      "thisWeek": "This Week",
+      "thisMonth": "This Month",
+      "allTime": "All Time"
+    },
+    "achievements": {
+      "title": "Achievements",
+      "totalPoints": "Total Points",
+      "currentLevel": "Current Level",
+      "nextLevel": "Next Level",
+      "pointsToNext": "{n} points to next level",
+      "recentBadges": "Recent Badges",
+      "allBadges": "All Badges",
+      "locked": "Locked",
+      "unlocked": "Unlocked",
+      "badgeCategories": {
+        "usage": "Usage",
+        "learning": "Learning",
+        "language": "Language",
+        "social": "Social",
+        "special": "Special"
+      }
+    },
+    "growth": {
+      "title": "Growth Curve",
+      "dailyActivity": "Daily Activity",
+      "weeklySummary": "Weekly Summary",
+      "monthlyReport": "Monthly Report",
+      "skillRadar": "Skill Radar",
+      "learningTrend": "Learning Trend",
+      "comparison": "vs Last Period"
+    },
+    "settings": {
+      "title": "Settings",
+      "theme": {
+        "title": "Theme",
+        "light": "Light Mode",
+        "dark": "Dark Mode",
+        "system": "System Default"
+      },
+      "language": {
+        "title": "Interface Language",
+        "current": "Current Language"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "pushNotifications": "Push Notifications",
+        "emailNotifications": "Email Notifications",
+        "scheduleReminder": "Schedule Reminders",
+        "studyReminder": "Study Reminders",
+        "healthReminder": "Health Reminders",
+        "marketingEmails": "Marketing Emails"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "dataCollection": "Data Collection",
+        "analytics": "Usage Analytics",
+        "personalizedRecommendations": "Personalized Recommendations"
+      },
+      "account": {
+        "title": "Account Settings",
+        "changePassword": "Change Password",
+        "twoFactorAuth": "Two-Factor Authentication",
+        "linkedAccounts": "Linked Accounts",
+        "deleteAccount": "Delete Account",
+        "exportData": "Export Data"
+      },
+      "appearance": {
+        "title": "Appearance",
+        "fontSize": "Font Size",
+        "fontFamily": "Font Style",
+        "language": "Language",
+        "density": "Display Density",
+        "densityOptions": {
+          "compact": "Compact",
+          "default": "Default",
+          "comfortable": "Comfortable"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "AI Chat",
+    "newChat": "New Chat",
+    "history": "Chat History",
+    "thinking": "AI is thinking...",
+    "emptyState": {
+      "title": "Start a new conversation",
+      "subtitle": "Ask me anything or try one of these examples",
+      "examples": [
+        "Help me create a weight loss plan",
+        "Simulate ordering at a restaurant in English",
+        "Help me write a business email",
+        "Explain quantum computing"
+      ]
+    },
+    "actions": {
+      "copy": "Copy",
+      "read": "Read Aloud",
+      "regenerate": "Regenerate",
+      "stop": "Stop"
+    },
+    "input": {
+      "placeholder": "Type a message... (Enter to send, Shift+Enter for new line)",
+      "voice": "Voice Input",
+      "voiceListening": "Listening...",
+      "voiceStop": "Click to stop"
+    },
+    "corrections": {
+      "title": "Grammar Correction",
+      "error": "Error",
+      "correct": "Correct",
+      "explanation": "Explanation"
+    },
+    "modes": {
+      "general": "General Chat",
+      "language": "Language Practice",
+      "life": "Life Assistant",
+      "work": "Work Assistant",
+      "study": "Study Assistant"
+    },
+    "deleteConfirm": "Are you sure you want to delete this conversation?",
+    "noHistory": "No chat history yet"
+  },
+  "smartLibrary": {
+    "title": "Smart Library",
+    "subtitle": "AI auto-classifies and organizes your files",
+    "upload": {
+      "title": "Upload Files",
+      "dragDrop": "Drag files here, or click to select",
+      "supportedFormats": "Supported: Documents, Images, Videos, Audio, Text",
+      "pasteText": "Paste text content",
+      "uploading": "Uploading...",
+      "classifying": "AI is analyzing and classifying...",
+      "complete": "Upload complete",
+      "failed": "Upload failed"
+    },
+    "directory": {
+      "newFolder": "New Folder",
+      "rename": "Rename",
+      "delete": "Delete",
+      "moveTo": "Move to",
+      "rootDirectory": "Root Directory",
+      "uncategorized": "Uncategorized",
+      "allFiles": "All Files"
+    },
+    "file": {
+      "preview": "Preview",
+      "download": "Download",
+      "delete": "Delete",
+      "move": "Move",
+      "rename": "Rename",
+      "detail": "Details",
+      "tags": "Tags",
+      "addTag": "Add tag",
+      "size": "Size",
+      "type": "Type",
+      "created": "Created",
+      "modified": "Modified",
+      "summary": "AI Summary",
+      "noSummary": "No summary available"
+    },
+    "classify": {
+      "title": "Smart Organize",
+      "start": "Start organizing",
+      "analyzing": "Analyzing file contents...",
+      "matching": "Matching best directory...",
+      "complete": "Organization complete",
+      "result": "Organized {count} files",
+      "autoClassify": "Auto-classify new files",
+      "confirmClassification": "Confirm"
+    },
+    "categories": {
+      "workDocs": "Work Documents",
+      "reports": "Reports",
+      "proposals": "Proposals",
+      "meetingMaterials": "Meeting Materials",
+      "learning": "Learning Materials",
+      "courseNotes": "Course Notes",
+      "papers": "Papers",
+      "references": "References",
+      "life": "Life Materials",
+      "photos": "Photos",
+      "videos": "Videos",
+      "documents": "Documents",
+      "projects": "Project Files",
+      "uncategorized": "Uncategorized"
+    },
+    "view": {
+      "grid": "Grid View",
+      "list": "List View",
+      "sortBy": "Sort by",
+      "filterBy": "Filter by"
+    },
+    "search": {
+      "placeholder": "Search files, tags, content...",
+      "noResults": "No matching files found",
+      "results": "Found {count} results"
+    },
+    "stats": {
+      "totalFiles": "{count} files total",
+      "totalSize": "Total size {size}",
+      "lastOrganized": "Last organized: {time}"
+    },
+    "deleteConfirm": "Are you sure you want to delete {name}? This action cannot be undone.",
+    "emptyState": {
+      "title": "Library is empty",
+      "subtitle": "Upload files to start organizing",
+      "uploadButton": "Upload your first file"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Add to Home Screen",
+      "subtitle": "Use like a native app, always quick to open",
+      "button": "Install Now",
+      "iosInstructions": "Tap the Share button in Safari, then choose 'Add to Home Screen'",
+      "installed": "Installed",
+      "dismiss": "Not Now"
+    },
+    "offline": {
+      "title": "Network Disconnected",
+      "subtitle": "Some features may be unavailable. Cached content is still accessible."
+    }
+  },
+  "integrations": {
+    "title": "App Integrations",
+    "subtitle": "Connect apps on your phone to make the assistant more powerful",
+    "system": "System",
+    "thirdParty": "Third-party Apps",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "needsPermission": "Permission Required",
+    "enable": "Enable",
+    "disable": "Disable",
+    "settings": "Settings"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "Clipboard",
+      "desc": "Auto-detect copied content, smart classification"
+    },
+    "camera": {
+      "name": "Camera/QR",
+      "desc": "Photo recognition for text, products, plants"
+    },
+    "share": {
+      "name": "System Share",
+      "desc": "Share content from any app, AI auto-processes"
+    },
+    "notifications": {
+      "name": "Notifications",
+      "desc": "Schedule reminders, todo alerts, AI suggestions"
+    },
+    "contacts": {
+      "name": "Contacts",
+      "desc": "Quick contact search, AI helps write messages"
+    },
+    "calendar": {
+      "name": "Calendar",
+      "desc": "Sync schedule, smart reminders"
+    },
+    "maps": {
+      "name": "Maps",
+      "desc": "Jump to navigation for mentioned locations"
+    },
+    "music": {
+      "name": "Music",
+      "desc": "Play songs mentioned in conversations"
+    },
+    "translate": {
+      "name": "Translator",
+      "desc": "One-tap translation for foreign text"
+    },
+    "email": {
+      "name": "Email",
+      "desc": "AI writes emails, one-click send"
+    },
+    "notes": {
+      "name": "Notes",
+      "desc": "Auto-save important content to notes"
+    },
+    "health": {
+      "name": "Health Data",
+      "desc": "Read exercise/sleep data, AI health advice"
+    }
+  },
+  "clipboard": {
+    "detected": "Content Detected",
+    "actions": {
+      "open": "Open",
+      "translate": "Translate",
+      "summarize": "Summarize",
+      "call": "Call",
+      "save": "Save",
+      "navigate": "Navigate",
+      "search": "Search",
+      "copy": "Copy"
+    }
+  },
+  "voice": {
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "tapToSpeak": "Tap to speak",
+    "fullscreen": {
+      "title": "Voice Assistant"
+    },
+    "commands": {
+      "call": "Call",
+      "translate": "Translate",
+      "remind": "Remind me",
+      "open": "Open",
+      "search": "Search"
+    }
+  },
+  "share": {
+    "title": "Shared Content Received",
+    "processing": "AI is analyzing...",
+    "noContent": "Share content from other apps here",
+    "suggestedActions": "AI Suggestions",
+    "actions": {
+      "summarize": "Summarize",
+      "saveToLibrary": "Save to Library",
+      "translate": "Translate",
+      "openLink": "Open Link",
+      "chatAbout": "Discuss with AI",
+      "bookmark": "Bookmark"
+    }
+  },
+  "notifications": {
+    "permission": "Allow notifications to receive reminders",
+    "enable": "Enable Notifications",
+    "types": {
+      "schedule": "Schedule",
+      "todo": "Todo",
+      "practice": "Practice",
+      "suggestions": "AI Suggestions"
+    }
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "newChat": "New Chat",
+    "call": "Call",
+    "camera": "Camera",
+    "voice": "Voice",
+    "clipboard": "Clipboard",
+    "search": "Search"
+  },
+  "camera": {
+    "photoMode": "Recognize",
+    "scanMode": "Scan",
+    "permissionDenied": "Please allow camera access",
+    "notFound": "No camera device found",
+    "error": "Camera failed to start",
+    "processing": "AI recognizing...",
+    "recognitionResult": "Recognition Result",
+    "resultSample": "Recognition complete! AI will analyze text, objects, scenes in the image.",
+    "askAI": "Ask AI",
+    "retake": "Retake"
+  },
+  "device": {
+    "online": "Online",
+    "offline": "Offline",
+    "battery": "Battery"
+  }
+}

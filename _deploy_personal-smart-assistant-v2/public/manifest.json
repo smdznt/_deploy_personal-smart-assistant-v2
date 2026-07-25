@@ -1,0 +1,35 @@
+{
+  "name": "智能助手 - Smart Assistant",
+  "short_name": "智能助手",
+  "description": "你的全能 AI 手机助手",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "新对话", "url": "/chat", "icons": [{"src": "/icons/chat.png", "sizes": "96x96"}] },
+    { "name": "打电话", "url": "/phone", "icons": [{"src": "/icons/phone.png", "sizes": "96x96"}] },
+    { "name": "拍照识别", "url": "/camera", "icons": [{"src": "/icons/camera.png", "sizes": "96x96"}] },
+    { "name": "语音助手", "url": "/voice", "icons": [{"src": "/icons/voice.png", "sizes": "96x96"}] }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [{"name": "files", "accept": ["image/*", "video/*", "application/pdf", ".docx", ".xlsx", ".pptx"]}]
+    }
+  },
+  "protocol_handlers": [
+    { "protocol": "web+assistant", "url": "/handle?data=%s" }
+  ]
+}

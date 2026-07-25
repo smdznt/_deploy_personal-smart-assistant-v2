@@ -1,0 +1,1159 @@
+{
+  "common": {
+    "buttons": {
+      "save": "Сохранить",
+      "cancel": "Отмена",
+      "delete": "Удалить",
+      "edit": "Редактировать",
+      "confirm": "Подтвердить",
+      "search": "Поиск",
+      "upload": "Загрузить",
+      "download": "Скачать",
+      "export": "Экспорт",
+      "import": "Импорт",
+      "submit": "Отправить",
+      "reset": "Сброс",
+      "retry": "Повторить",
+      "back": "Назад",
+      "next": "Далее",
+      "previous": "Назад",
+      "close": "Закрыть",
+      "open": "Открыть",
+      "share": "Поделиться",
+      "copy": "Копировать",
+      "paste": "Вставить",
+      "selectAll": "Выбрать всё",
+      "clearAll": "Очистить всё",
+      "add": "Добавить",
+      "remove": "Убрать",
+      "more": "Ещё",
+      "less": "Свернуть",
+      "refresh": "Обновить",
+      "preview": "Предпросмотр",
+      "send": "Отправить",
+      "start": "Начать",
+      "stop": "Остановить",
+      "pause": "Пауза",
+      "resume": "Продолжить",
+      "done": "Готово",
+      "apply": "Применить",
+      "filter": "Фильтр",
+      "sort": "Сортировка",
+      "rename": "Переименовать",
+      "move": "Переместить",
+      "archive": "В архив",
+      "unarchive": "Из архива",
+      "pin": "Закрепить",
+      "unpin": "Открепить"
+    },
+    "labels": {
+      "name": "Название",
+      "date": "Дата",
+      "time": "Время",
+      "category": "Категория",
+      "description": "Описание",
+      "title": "Заголовок",
+      "content": "Содержание",
+      "type": "Тип",
+      "status": "Статус",
+      "priority": "Приоритет",
+      "tag": "Тег",
+      "tags": "Теги",
+      "language": "Язык",
+      "region": "Регион",
+      "amount": "Сумма",
+      "quantity": "Количество",
+      "note": "Заметка",
+      "remark": "Примечание",
+      "address": "Адрес",
+      "phone": "Телефон",
+      "email": "Эл. почта",
+      "password": "Пароль",
+      "username": "Имя пользователя",
+      "startTime": "Время начала",
+      "endTime": "Время окончания",
+      "startDate": "Дата начала",
+      "endDate": "Дата окончания",
+      "dueDate": "Срок",
+      "createdAt": "Создано",
+      "updatedAt": "Обновлено",
+      "version": "Версия",
+      "audio": "Аудио",
+      "text": "Текст",
+      "other": "Другое",
+      "all": "Все",
+      "Actions": "Действия",
+      "videoNotSupported": "Ваш браузер не поддерживает воспроизведение видео",
+      "audioNotSupported": "Ваш браузер не поддерживает воспроизведение аудио"
+    },
+    "status": {
+      "loading": "Загрузка...",
+      "success": "Операция выполнена успешно",
+      "failed": "Операция не выполнена",
+      "noData": "Нет данных",
+      "saving": "Сохранение...",
+      "processing": "Обработка...",
+      "networkError": "Ошибка сети. Проверьте подключение.",
+      "timeout": "Превышено время ожидания. Повторите попытку.",
+      "serverError": "Ошибка сервера. Попробуйте позже.",
+      "permissionDenied": "Доступ запрещён",
+      "notFound": "Контент не найден",
+      "unknownError": "Неизвестная ошибка",
+      "copied": "Скопировано в буфер обмена",
+      "deleted": "Удалено",
+      "saved": "Сохранено",
+      "uploaded": "Загрузка завершена",
+      "downloaded": "Скачивание завершено",
+      "exported": "Экспорт выполнен"
+    },
+    "empty": {
+      "noData": "Нет данных",
+      "noResults": "Результаты не найдены",
+      "noMessages": "Нет сообщений",
+      "noFiles": "Нет файлов",
+      "noTasks": "Нет задач",
+      "noEvents": "Нет событий",
+      "noNotes": "Нет заметок",
+      "noFavorites": "Нет избранного",
+      "noHistory": "Нет истории",
+      "noSearchResults": "Ничего не найдено. Попробуйте другие ключевые слова.",
+      "noNotifications": "Нет уведомлений",
+      "emptyInbox": "Входящие пусты",
+      "firstItem": "Пока ничего нет. Нажмите, чтобы начать!"
+    },
+    "errors": {
+      "required": "Обязательное поле",
+      "invalidFormat": "Неверный формат",
+      "tooShort": "Слишком коротко",
+      "tooLong": "Слишком длинно",
+      "invalidEmail": "Введите действительный адрес эл. почты",
+      "invalidPhone": "Введите действительный номер телефона",
+      "invalidUrl": "Введите действительный URL",
+      "fileTooLarge": "Файл слишком большой. Загрузите файл меньшего размера.",
+      "unsupportedFormat": "Неподдерживаемый формат файла",
+      "uploadFailed": "Ошибка загрузки. Повторите попытку.",
+      "downloadFailed": "Ошибка скачивания. Повторите попытку.",
+      "deleteConfirm": "Вы уверены? Это действие нельзя отменить.",
+      "unsavedChanges": "Есть несохранённые изменения. Всё равно уйти?",
+      "sessionExpired": "Сессия истекла. Войдите снова.",
+      "loginRequired": "Сначала войдите в систему"
+    },
+    "units": {
+      "day": "день",
+      "days": "дней",
+      "hour": "час",
+      "hours": "часов",
+      "minute": "минута",
+      "minutes": "минут",
+      "second": "секунда",
+      "seconds": "секунд",
+      "week": "неделя",
+      "month": "месяц",
+      "year": "год",
+      "item": "элемент",
+      "items": "элементов",
+      "file": "файлов",
+      "word": "слово",
+      "words": "слов",
+      "page": "страница",
+      "pages": "страниц"
+    },
+    "timeAgo": {
+      "justNow": "Только что",
+      "minutesAgo": "{n} мин. назад",
+      "hoursAgo": "{n} ч. назад",
+      "daysAgo": "{n} дн. назад",
+      "weeksAgo": "{n} нед. назад",
+      "monthsAgo": "{n} мес. назад",
+      "yearsAgo": "{n} лет назад"
+    }
+  },
+  "nav": {
+    "home": "Главная",
+    "life": "Помощник по жизни",
+    "work": "Помощник по работе",
+    "study": "Помощник в учёбе",
+    "language": "Языковая практика",
+    "library": "Библиотека",
+    "profile": "Мой профиль",
+    "settings": "Настройки",
+    "integrations": "Интеграции",
+    "phone": "ИИ Звонок"
+  },
+  "home": {
+    "title": "Умный чат",
+    "subtitle": "Ваш ИИ-помощник всегда к вашим услугам",
+    "inputPlaceholder": "Введите вопрос или запрос...",
+    "quickActions": "Быстрые действия",
+    "recentChats": "Последние чаты",
+    "suggestedQuestions": "Возможно, вы хотите спросить",
+    "newChat": "Новый чат",
+    "clearChat": "Очистить чат",
+    "chatHistory": "История чатов",
+    "typingIndicator": "ИИ думает...",
+    "welcome": {
+      "title": "Здравствуйте! Чем могу помочь?",
+      "subtitle": "Я могу помочь с повседневными задачами, ответить на вопросы, создать контент и многое другое",
+      "features": [
+        "Умный чат",
+        "Помощник по жизни",
+        "Эффективность работы",
+        "Поддержка учёбы"
+      ]
+    },
+    "voiceInput": "Голосовой ввод",
+    "imageInput": "Распознавание изображений",
+    "fileInput": "Загрузка файла",
+    "regenerate": "Перегенерировать",
+    "stopGenerating": "Остановить генерацию",
+    "copyResponse": "Копировать ответ",
+    "shareResponse": "Поделиться ответом"
+  },
+  "life": {
+    "title": "Помощник по жизни",
+    "subtitle": "Сделайте жизнь проще",
+    "food": {
+      "title": "Рекомендации блюд",
+      "searchPlaceholder": "Поиск блюд, ресторанов...",
+      "recommend": "Выбор дня",
+      "nearby": "Рядом с вами",
+      "categories": "Категории",
+      "recipe": "Рецепт",
+      "nutrition": "Пищевая ценность",
+      "ingredients": "Ингредиенты",
+      "steps": "Приготовление",
+      "cookingTime": "Время готовки",
+      "difficulty": "Сложность",
+      "servings": "Порции"
+    },
+    "health": {
+      "title": "Здоровье",
+      "weight": "Учёт веса",
+      "exercise": "Учёт тренировок",
+      "sleep": "Учёт сна",
+      "water": "Напоминание о воде",
+      "mood": "Учёт настроения",
+      "bmi": "Индекс массы тела",
+      "healthTips": "Советы по здоровью",
+      "dailyGoal": "Дневная цель",
+      "healthReport": "Отчёт о здоровье",
+      "addRecord": "Добавить запись",
+      "currentWeight": "Текущий вес",
+      "targetWeight": "Целевой вес",
+      "stepsCount": "Шаги",
+      "calories": "Калории"
+    },
+    "schedule": {
+      "title": "Расписание",
+      "today": "Сегодня",
+      "tomorrow": "Завтра",
+      "thisWeek": "Эта неделя",
+      "thisMonth": "Этот месяц",
+      "addEvent": "Добавить событие",
+      "editEvent": "Редактировать событие",
+      "eventTitle": "Название события",
+      "location": "Место",
+      "reminder": "Напоминание",
+      "repeat": "Повтор",
+      "allDay": "Весь день",
+      "noEvents": "На сегодня нет событий",
+      "upcoming": "Предстоящие",
+      "completed": "Завершённые",
+      "reminderOptions": {
+        "none": "Без напоминания",
+        "atTime": "В момент события",
+        "5min": "За 5 мин.",
+        "15min": "За 15 мин.",
+        "30min": "За 30 мин.",
+        "1hour": "За 1 час",
+        "1day": "За 1 день"
+      },
+      "repeatOptions": {
+        "none": "Не повторять",
+        "daily": "Ежедневно",
+        "weekly": "Еженедельно",
+        "monthly": "Ежемесячно",
+        "yearly": "Ежегодно"
+      }
+    },
+    "finance": {
+      "title": "Бюджет",
+      "income": "Доход",
+      "expense": "Расход",
+      "balance": "Баланс",
+      "addTransaction": "Добавить операцию",
+      "totalIncome": "Общий доход",
+      "totalExpense": "Общий расход",
+      "monthlyBudget": "Месячный бюджет",
+      "budgetRemaining": "Остаток бюджета",
+      "categories": {
+        "food": "Еда",
+        "transport": "Транспорт",
+        "shopping": "Покупки",
+        "entertainment": "Развлечения",
+        "housing": "Жильё",
+        "medical": "Медицина",
+        "education": "Образование",
+        "salary": "Зарплата",
+        "bonus": "Премия",
+        "investment": "Инвестиции",
+        "other": "Прочее"
+      },
+      "statistics": "Статистика",
+      "trend": "Тренд",
+      "exportReport": "Экспорт отчёта",
+      "budgetAlert": "Предупреждение о бюджете"
+    },
+    "weather": {
+      "title": "Погода",
+      "currentTemp": "Текущая температура",
+      "feelsLike": "Ощущается как",
+      "humidity": "Влажность",
+      "wind": "Ветер",
+      "uvIndex": "УФ-индекс",
+      "visibility": "Видимость",
+      "sunrise": "Рассвет",
+      "sunset": "Закат",
+      "forecast": "Прогноз",
+      "todayForecast": "Погода на сегодня",
+      "weeklyForecast": "Прогноз на неделю",
+      "airQuality": "Качество воздуха",
+      "dressAdvice": "Совет по одежде",
+      "addCity": "Добавить город",
+      "searchCity": "Поиск города",
+      "weatherConditions": {
+        "sunny": "Солнечно",
+        "cloudy": "Облачно",
+        "overcast": "Пасмурно",
+        "lightRain": "Лёгкий дождь",
+        "heavyRain": "Ливень",
+        "snow": "Снег",
+        "fog": "Туман",
+        "thunder": "Гроза",
+        "windy": "Ветрено"
+      }
+    },
+    "shopping": {
+      "title": "Список покупок",
+      "add": "Добавить товар",
+      "edit": "Редактировать товар",
+      "checked": "Куплено",
+      "unchecked": "Купить",
+      "clearChecked": "Удалить купленные",
+      "shareList": "Поделиться списком",
+      "itemName": "Название товара",
+      "estimatedPrice": "Ориентировочная цена",
+      "total": "Итого",
+      "sortOptions": {
+        "name": "По имени",
+        "price": "По цене",
+        "date": "По дате",
+        "priority": "По приоритету"
+      }
+    }
+  },
+  "work": {
+    "title": "Помощник по работе",
+    "subtitle": "Повысьте продуктивность",
+    "document": {
+      "title": "Создание документов",
+      "newDocument": "Новый документ",
+      "templates": "Шаблоны",
+      "recentDocs": "Последние документы",
+      "wordCount": "Количество слов",
+      "aiWriting": "ИИ-написание",
+      "outline": "План",
+      "draft": "Черновик",
+      "finalVersion": "Финальная версия",
+      "revision": "Ревизия",
+      "documentTypes": {
+        "report": "Отчёт",
+        "proposal": "Предложение",
+        "summary": "Резюме",
+        "email": "Письмо",
+        "article": "Статья",
+        "resume": "Резюме",
+        "letter": "Письмо",
+        "plan": "План"
+      }
+    },
+    "data": {
+      "title": "Анализ данных",
+      "uploadData": "Загрузить данные",
+      "analyze": "Анализировать",
+      "chart": "Диаграмма",
+      "table": "Таблица",
+      "summary": "Обзор данных",
+      "insights": "Ключевые выводы",
+      "exportChart": "Экспорт диаграммы",
+      "dataSource": "Источник данных",
+      "analysisType": {
+        "descriptive": "Описательный анализ",
+        "comparative": "Сравнительный анализ",
+        "trend": "Анализ трендов",
+        "distribution": "Анализ распределения",
+        "correlation": "Корреляционный анализ"
+      }
+    },
+    "brainstorm": {
+      "title": "Мозговой штурм",
+      "newSession": "Новая сессия",
+      "ideas": "Идеи",
+      "addIdea": "Добавить идею",
+      "vote": "Голосовать",
+      "group": "Группировать",
+      "mindMap": "Ментальная карта",
+      "randomPrompt": "Случайное вдохновение",
+      "aiSuggest": "Предложения ИИ",
+      "saveAs": "Сохранить как"
+    },
+    "project": {
+      "title": "Управление проектами",
+      "newProject": "Новый проект",
+      "projectName": "Название проекта",
+      "members": "Участники",
+      "deadline": "Срок",
+      "progress": "Прогресс",
+      "tasks": "Задачи",
+      "addTask": "Добавить задачу",
+      "taskStatus": {
+        "todo": "К выполнению",
+        "inProgress": "В процессе",
+        "review": "На проверке",
+        "done": "Выполнено",
+        "blocked": "Заблокировано"
+      },
+      "kanban": "Канбан",
+      "list": "Список",
+      "timeline": "Таймлайн",
+      "addMember": "Добавить участника",
+      "assignee": "Ответственный",
+      "assignTo": "Назначить"
+    },
+    "knowledge": {
+      "title": "Поиск знаний",
+      "searchPlaceholder": "Поиск по базе знаний...",
+      "categories": "Категории",
+      "recentSearches": "Последние поиски",
+      "relatedResults": "Похожие результаты",
+      "bookmark": "Закладка",
+      "bookmarked": "В закладках",
+      "source": "Источник",
+      "relevance": "Релевантность"
+    },
+    "email_assistant": {
+      "title": "Помощник по почте",
+      "compose": "Написать",
+      "inbox": "Входящие",
+      "sent": "Отправленные",
+      "drafts": "Черновики",
+      "trash": "Корзина",
+      "subject": "Тема",
+      "recipient": "Получатель",
+      "cc": "Копия",
+      "bcc": "Скрытая копия",
+      "attachment": "Вложение",
+      "addAttachment": "Добавить вложение",
+      "aiReply": "Предложение ответа ИИ",
+      "aiPolish": "Улучшение текста ИИ",
+      "markRead": "Пометить как прочитанное",
+      "markUnread": "Пометить как непрочитанное",
+      "replyAll": "Ответить всем",
+      "forward": "Переслать"
+    },
+    "meeting": {
+      "title": "Протокол совещания",
+      "newMeeting": "Новое совещание",
+      "meetingTitle": "Тема совещания",
+      "participants": "Участники",
+      "dateTime": "Дата и время",
+      "duration": "Продолжительность",
+      "transcribe": "Транскрибировать",
+      "transcribing": "Транскрибация...",
+      "transcribeComplete": "Транскрибация завершена",
+      "summary": "Итоги совещания",
+      "actionItems": "Поручения",
+      "decisions": "Решения",
+      "keyPoints": "Ключевые моменты",
+      "exportFormat": {
+        "text": "Текст",
+        "pdf": "PDF-документ",
+        "word": "Документ Word",
+        "markdown": "Markdown"
+      },
+      "aiSummary": "Умное резюме ИИ",
+      "generateMinutes": "Создать протокол",
+      "audioUpload": "Загрузить аудио",
+      "realTimeNote": "Заметки в реальном времени",
+      "meetingTemplates": {
+        "standup": "Стендап",
+        "review": "Обзор",
+        "planning": "Планирование",
+        "retrospective": "Ретроспектива",
+        "oneOnOne": "Один на один",
+        "general": "Общее совещание"
+      }
+    }
+  },
+  "study": {
+    "title": "Помощник в учёбе",
+    "subtitle": "Учитесь эффективнее",
+    "qa": {
+      "title": "Вопросы и ответы",
+      "askPlaceholder": "Введите ваш вопрос...",
+      "relatedQuestions": "Похожие вопросы",
+      "explanation": "Подробное объяснение",
+      "examples": "Примеры",
+      "source": "Источники"
+    },
+    "reading": {
+      "title": "Чтение и понимание",
+      "uploadText": "Загрузить текст",
+      "pasteText": "Вставить текст",
+      "generateQuestions": "Создать вопросы",
+      "readingLevel": "Уровень чтения",
+      "wordCount": "Количество слов",
+      "readingTime": "Примерное время чтения",
+      "highlight": "Выделение",
+      "annotation": "Аннотация",
+      "comprehension": "Уровень понимания",
+      "difficultyLevels": {
+        "easy": "Легко",
+        "medium": "Средне",
+        "hard": "Сложно",
+        "expert": "Эксперт"
+      }
+    },
+    "writing": {
+      "title": "Помощь в написании",
+      "topic": "Тема",
+      "outline": "Создать план",
+      "draft": "Черновик",
+      "polish": "Отшлифовать",
+      "grammarCheck": "Проверка грамматики",
+      "styleCheck": "Проверка стиля",
+      "plagiarismCheck": "Проверка на плагиат",
+      "wordLimit": "Лимит слов",
+      "writingTypes": {
+        "essay": "Эссе",
+        "creative": "Творческое письмо",
+        "academic": "Академическое письмо",
+        "business": "Деловое письмо"
+      }
+    },
+    "flashcard": {
+      "title": "Карточки для учёбы",
+      "newDeck": "Новая колода",
+      "deckName": "Название колоды",
+      "addCard": "Добавить карточку",
+      "front": "Лицевая сторона",
+      "back": "Обратная сторона",
+      "review": "Повторить",
+      "shuffle": "Перемешать",
+      "dueCards": "К повторению",
+      "newCards": "Новые карточки",
+      "learned": "Изучено",
+      "spacedRepetition": "Интервальное повторение",
+      "masteryLevel": "Уровень владения"
+    },
+    "goals": {
+      "title": "Управление целями",
+      "newGoal": "Новая цель",
+      "goalName": "Название цели",
+      "deadline": "Срок",
+      "milestones": "Этапы",
+      "addMilestone": "Добавить этап",
+      "progress": "Прогресс",
+      "streak": "Серия дней",
+      "completionRate": "Процент выполнения",
+      "goalTypes": {
+        "daily": "Дневная цель",
+        "weekly": "Недельная цель",
+        "monthly": "Месячная цель",
+        "custom": "Своя"
+      },
+      "motivationalQuotes": [
+        "Настойчивость ведёт к победе!",
+        "Каждый день — маленький шаг вперёд",
+        "Учёба не имеет конца",
+        "Знание — сила"
+      ]
+    }
+  },
+  "language": {
+    "title": "Языковая практика",
+    "subtitle": "Освойте новый язык легко",
+    "freeTalk": {
+      "title": "Свободное общение",
+      "description": "Общайтесь с ИИ для тренировки разговорной речи",
+      "startConversation": "Начать разговор",
+      "topic": "Тема разговора",
+      "difficulty": "Сложность"
+    },
+    "scenario": {
+      "title": "Симуляция ситуаций",
+      "description": "Тренируйте разговоры в реальных жизненных ситуациях",
+      "scenarios": {
+        "restaurant": "Заказ в ресторане",
+        "airport": "Регистрация в аэропорту",
+        "businessMeeting": "Деловая встреча",
+        "askingDirections": "Как пройти?",
+        "hotelCheckIn": "Регистрация в отеле",
+        "bargaining": "Торговля",
+        "doctorVisit": "Визит к врачу",
+        "phoneAppointment": "Запись по телефону"
+      },
+      "scenarioDescription": {
+        "restaurant": "Симуляция заказа в ресторане — изучайте выражения, связанные с едой",
+        "airport": "Симуляция регистрации в аэропорту — учите фразы для путешествий",
+        "businessMeeting": "Симуляция деловой встречи — изучайте профессиональную лексику",
+        "askingDirections": "Симуляция вопроса о направлении — учите выражения ориентирования",
+        "hotelCheckIn": "Симуляция регистрации в отеле — учите фразы для размещения",
+        "bargaining": "Симуляция торговли в магазине — учите язык покупок",
+        "doctorVisit": "Симуляция визита к врачу — учите медицинскую лексику",
+        "phoneAppointment": "Симуляция записи по телефону — учите навыки телефонного общения"
+      },
+      "selectRole": "Выбрать роль",
+      "yourRole": "Ваша роль",
+      "aiRole": "Роль ИИ",
+      "startScenario": "Начать сценарий",
+      "endScenario": "Завершить сценарий"
+    },
+    "grammar": {
+      "title": "Проверка грамматики",
+      "description": "Введите текст, и ИИ исправит грамматические ошибки",
+      "inputPlaceholder": "Введите или вставьте текст для проверки...",
+      "checkGrammar": "Проверить грамматику",
+      "errorsFound": "Найдено ошибок: {n}",
+      "noErrors": "Отлично! Грамматических ошибок не найдено",
+      "correction": "Исправление",
+      "explanation": "Объяснение",
+      "originalText": "Оригинал",
+      "correctedText": "Исправленный текст"
+    },
+    "vocabulary": {
+      "title": "Расширение словарного запаса",
+      "description": "Систематически учите новые слова и расширяйте словарный запас",
+      "wordOfTheDay": "Слово дня",
+      "wordList": "Список слов",
+      "addWord": "Добавить слово",
+      "wordBook": "Словарик",
+      "wordMeaning": "Значение",
+      "exampleSentence": "Пример предложения",
+      "synonyms": "Синонимы",
+      "antonyms": "Антонимы",
+      "pronunciation": "Произношение",
+      "wordOrigin": "Происхождение",
+      "wordFrequency": "Частота использования",
+      "themes": {
+        "daily": "Повседневные выражения",
+        "travel": "Фразы для путешествий",
+        "business": "Деловой язык",
+        "academic": "Академические термины",
+        "technology": "Технологические термины",
+        "food": "Кулинарная лексика",
+        "emotions": "Выражение эмоций"
+      }
+    },
+    "level": {
+      "title": "Уровневая практика",
+      "description": "Выберите подходящий уровень для ваших знаний",
+      "levels": {
+        "beginner": "Начальный",
+        "intermediate": "Средний",
+        "advanced": "Продвинутый"
+      },
+      "levelDescription": {
+        "beginner": "Базовая лексика и простые предложения для абсолютных новичков",
+        "intermediate": "Повседневные разговоры и частые выражения для обучающихся с базой",
+        "advanced": "Обсуждение сложных тем и профессиональная лексика для продвинутых"
+      },
+      "selectLevel": "Выбрать уровень",
+      "currentLevel": "Текущий уровень",
+      "upgradeLevel": "Повысить уровень"
+    },
+    "pronunciation": {
+      "title": "Тренировка произношения",
+      "description": "Тренируйте правильное произношение и улучшайте разговорные навыки",
+      "record": "Записать",
+      "playback": "Воспроизвести",
+      "compare": "Сравнить",
+      "standardPronunciation": "Эталонное произношение",
+      "yourPronunciation": "Ваше произношение",
+      "score": "Оценка произношения",
+      "feedback": "Обратная связь",
+      "repeatCount": "Количество попыток",
+      "tongueTwister": "Скороговорка",
+      "minimalPairs": "Минимальные пары"
+    },
+    "achievement": {
+      "title": "Языковые достижения",
+      "streakDays": "Серия: {n} дней",
+      "wordsLearned": "Изучено слов: {n}",
+      "scenariosCompleted": "Пройдено сценариев: {n}",
+      "grammarAccuracy": "Точность грамматики: {n}%",
+      "pronunciationScore": "Оценка произношения: {n}",
+      "badges": {
+        "firstWord": "Первое слово",
+        "firstConversation": "Первый разговор",
+        "weekStreak": "Неделя подряд",
+        "monthStreak": "Месяц подряд",
+        "hundredWords": "Сотня слов",
+        "fiveHundredWords": "Знаток слов",
+        "thousandWords": "Мастер слов",
+        "grammarMaster": "Мастер грамматики",
+        "pronunciationPro": "Мастер произношения",
+        "scenarioExplorer": "Исследователь сценариев",
+        "allScenarios": "Все сценарии пройдены",
+        "polyglot": "Полиглот"
+      }
+    },
+    "selectLanguage": "Выбрать язык",
+    "supportedLanguages": {
+      "en": "Английский",
+      "ja": "Японский",
+      "ko": "Корейский",
+      "fr": "Французский",
+      "es": "Испанский",
+      "de": "Немецкий",
+      "ru": "Русский",
+      "ar": "Арабский",
+      "pt": "Португальский"
+    }
+  },
+  "library": {
+    "title": "Библиотека",
+    "subtitle": "Управляйте всеми вашими файлами",
+    "upload": {
+      "title": "Загрузка файлов",
+      "dragDrop": "Перетащите файлы сюда или нажмите для загрузки",
+      "supportedFormats": "Поддерживаемые форматы: PDF, Word, Excel, PPT, Изображения, Текст и др.",
+      "maxSize": "Макс. размер файла: {n} МБ",
+      "uploading": "Загрузка {n}%",
+      "uploadComplete": "Загрузка завершена",
+      "uploadFailed": "Ошибка загрузки",
+      "retryUpload": "Повторить загрузку"
+    },
+    "fileTypes": {
+      "document": "Документ",
+      "spreadsheet": "Таблица",
+      "presentation": "Презентация",
+      "image": "Изображение",
+      "pdf": "PDF",
+      "audio": "Аудио",
+      "video": "Видео",
+      "archive": "Архив",
+      "other": "Прочее"
+    },
+    "preview": {
+      "title": "Предпросмотр файла",
+      "fullScreen": "Полный экран",
+      "zoomIn": "Увеличить",
+      "zoomOut": "Уменьшить",
+      "rotate": "Повернуть",
+      "download": "Скачать оригинал",
+      "openInNewTab": "Открыть в новой вкладке",
+      "pageInfo": "Стр. {n} из {total}"
+    },
+    "management": {
+      "allFiles": "Все файлы",
+      "recentFiles": "Последние файлы",
+      "favoriteFiles": "Избранное",
+      "sharedFiles": "Общие файлы",
+      "trash": "Корзина",
+      "storageUsed": "Использовано",
+      "storageTotal": "Общий объём",
+      "sortBy": "Сортировать по",
+      "sortOptions": {
+        "nameAsc": "Имя А-Я",
+        "nameDesc": "Имя Я-А",
+        "dateDesc": "Сначала новые",
+        "dateAsc": "Сначала старые",
+        "sizeDesc": "Сначала большие",
+        "sizeAsc": "Сначала маленькие"
+      },
+      "newFolder": "Новая папка",
+      "moveTo": "Переместить в",
+      "fileInfo": "Информация о файле",
+      "fileSize": "Размер файла",
+      "fileFormat": "Формат файла",
+      "lastModified": "Последнее изменение",
+      "shareWith": "Поделиться с"
+    }
+  },
+  "profile": {
+    "title": "Мой профиль",
+    "subtitle": "Отслеживайте свой прогресс",
+    "statistics": {
+      "title": "Статистика использования",
+      "totalChats": "Всего чатов",
+      "totalFiles": "Всего файлов",
+      "totalTasks": "Всего задач",
+      "totalStudyTime": "Общее время учёбы",
+      "wordsLearned": "Изучено слов",
+      "daysActive": "Активных дней",
+      "thisWeek": "Эта неделя",
+      "thisMonth": "Этот месяц",
+      "allTime": "За всё время"
+    },
+    "achievements": {
+      "title": "Система достижений",
+      "totalPoints": "Всего очков",
+      "currentLevel": "Текущий уровень",
+      "nextLevel": "Следующий уровень",
+      "pointsToNext": "До следующего уровня: {n} очков",
+      "recentBadges": "Недавние значки",
+      "allBadges": "Все значки",
+      "locked": "Заблокировано",
+      "unlocked": "Разблокировано",
+      "badgeCategories": {
+        "usage": "Использование",
+        "learning": "Учёба",
+        "language": "Язык",
+        "social": "Общение",
+        "special": "Особые"
+      }
+    },
+    "growth": {
+      "title": "Кривая роста",
+      "dailyActivity": "Ежедневная активность",
+      "weeklySummary": "Итоги недели",
+      "monthlyReport": "Месячный отчёт",
+      "skillRadar": "Радар навыков",
+      "learningTrend": "Тренд обучения",
+      "comparison": "Сравнение с предыдущим периодом"
+    },
+    "settings": {
+      "title": "Персональные настройки",
+      "theme": {
+        "title": "Тема",
+        "light": "Светлая тема",
+        "dark": "Тёмная тема",
+        "system": "Как в системе"
+      },
+      "language": {
+        "title": "Язык интерфейса",
+        "current": "Текущий язык"
+      },
+      "notifications": {
+        "title": "Уведомления",
+        "pushNotifications": "Push-уведомления",
+        "emailNotifications": "Уведомления по эл. почте",
+        "scheduleReminder": "Напоминания о расписании",
+        "studyReminder": "Напоминания об учёбе",
+        "healthReminder": "Напоминания о здоровье",
+        "marketingEmails": "Маркетинговые письма"
+      },
+      "privacy": {
+        "title": "Конфиденциальность",
+        "dataCollection": "Сбор данных",
+        "analytics": "Аналитика использования",
+        "personalizedRecommendations": "Персональные рекомендации"
+      },
+      "account": {
+        "title": "Настройки аккаунта",
+        "changePassword": "Изменить пароль",
+        "twoFactorAuth": "Двухфакторная аутентификация",
+        "linkedAccounts": "Связанные аккаунты",
+        "deleteAccount": "Удалить аккаунт",
+        "exportData": "Экспорт данных"
+      },
+      "appearance": {
+        "title": "Внешний вид",
+        "fontSize": "Размер шрифта",
+        "fontFamily": "Стиль шрифта",
+        "language": "Язык",
+        "density": "Плотность отображения",
+        "densityOptions": {
+          "compact": "Компактно",
+          "default": "По умолчанию",
+          "comfortable": "Просторно"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "ИИ Чат",
+    "newChat": "Новый чат",
+    "history": "История чатов",
+    "thinking": "ИИ думает...",
+    "emptyState": {
+      "title": "Начните новый разговор",
+      "subtitle": "Задайте любой вопрос или попробуйте примеры ниже",
+      "examples": [
+        "Помогите составить план похудения",
+        "Симулируйте заказ в ресторане на английском",
+        "Помогите написать деловое письмо",
+        "Объясните квантовые вычисления"
+      ]
+    },
+    "actions": {
+      "copy": "Копировать",
+      "read": "Озвучить",
+      "regenerate": "Перегенерировать",
+      "stop": "Остановить"
+    },
+    "input": {
+      "placeholder": "Введите сообщение... (Enter для отправки, Shift+Enter для новой строки)",
+      "voice": "Голосовой ввод",
+      "voiceListening": "Слушаю...",
+      "voiceStop": "Нажмите для остановки"
+    },
+    "corrections": {
+      "title": "Исправление грамматики",
+      "error": "Ошибка",
+      "correct": "Правильно",
+      "explanation": "Объяснение"
+    },
+    "modes": {
+      "general": "Общий чат",
+      "language": "Языковая практика",
+      "life": "Помощник по жизни",
+      "work": "Рабочий помощник",
+      "study": "Учебный помощник"
+    },
+    "deleteConfirm": "Вы уверены, что хотите удалить этот разговор?",
+    "noHistory": "История чатов пуста"
+  },
+  "smartLibrary": {
+    "title": "Умная библиотека",
+    "subtitle": "ИИ автоматически классифицирует и организует ваши файлы",
+    "upload": {
+      "title": "Загрузить файлы",
+      "dragDrop": "Перетащите файлы сюда или нажмите для выбора",
+      "supportedFormats": "Поддерживается: Документы, Изображения, Видео, Аудио, Текст",
+      "pasteText": "Вставить текстовый контент",
+      "uploading": "Загрузка...",
+      "classifying": "ИИ анализирует и классифицирует...",
+      "complete": "Загрузка завершена",
+      "failed": "Ошибка загрузки"
+    },
+    "directory": {
+      "newFolder": "Новая папка",
+      "rename": "Переименовать",
+      "delete": "Удалить",
+      "moveTo": "Переместить в",
+      "rootDirectory": "Корневой каталог",
+      "uncategorized": "Без категории",
+      "allFiles": "Все файлы"
+    },
+    "file": {
+      "preview": "Предпросмотр",
+      "download": "Скачать",
+      "delete": "Удалить",
+      "move": "Переместить",
+      "rename": "Переименовать",
+      "detail": "Детали",
+      "tags": "Теги",
+      "addTag": "Добавить тег",
+      "size": "Размер",
+      "type": "Тип",
+      "created": "Создано",
+      "modified": "Изменено",
+      "summary": "ИИ-резюме",
+      "noSummary": "Нет резюме"
+    },
+    "classify": {
+      "title": "Умная организация",
+      "start": "Начать организацию",
+      "analyzing": "Анализ содержимого файлов...",
+      "matching": "Поиск лучшего каталога...",
+      "complete": "Организация завершена",
+      "result": "Организовано {count} файлов",
+      "autoClassify": "Автоклассификация новых файлов",
+      "confirmClassification": "Подтвердить"
+    },
+    "categories": {
+      "workDocs": "Рабочие документы",
+      "reports": "Отчёты",
+      "proposals": "Предложения",
+      "meetingMaterials": "Материалы совещаний",
+      "learning": "Учебные материалы",
+      "courseNotes": "Конспекты",
+      "papers": "Статьи",
+      "references": "Справочные материалы",
+      "life": "Личные материалы",
+      "photos": "Фотографии",
+      "videos": "Видео",
+      "documents": "Документы",
+      "projects": "Файлы проектов",
+      "uncategorized": "Без категории"
+    },
+    "view": {
+      "grid": "Сетка",
+      "list": "Список",
+      "sortBy": "Сортировка",
+      "filterBy": "Фильтр"
+    },
+    "search": {
+      "placeholder": "Поиск файлов, тегов, содержимого...",
+      "noResults": "Файлы не найдены",
+      "results": "Найдено {count} результатов"
+    },
+    "stats": {
+      "totalFiles": "Всего {count} файлов",
+      "totalSize": "Общий размер {size}",
+      "lastOrganized": "Последняя организация: {time}"
+    },
+    "deleteConfirm": "Вы уверены, что хотите удалить {name}? Это действие нельзя отменить.",
+    "emptyState": {
+      "title": "Библиотека пуста",
+      "subtitle": "Загрузите файлы для начала организации",
+      "uploadButton": "Загрузить первый файл"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Add to Home Screen",
+      "subtitle": "Use like a native app, always quick to open",
+      "button": "Install Now",
+      "iosInstructions": "Tap the Share button in Safari, then choose 'Add to Home Screen'",
+      "installed": "Installed",
+      "dismiss": "Not Now"
+    },
+    "offline": {
+      "title": "Network Disconnected",
+      "subtitle": "Some features may be unavailable. Cached content is still accessible."
+    }
+  },
+  "integrations": {
+    "title": "App Integrations",
+    "subtitle": "Connect apps on your phone to make the assistant more powerful",
+    "system": "System",
+    "thirdParty": "Third-party Apps",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "needsPermission": "Permission Required",
+    "enable": "Enable",
+    "disable": "Disable",
+    "settings": "Settings"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "Clipboard",
+      "desc": "Auto-detect copied content, smart classification"
+    },
+    "camera": {
+      "name": "Camera/QR",
+      "desc": "Photo recognition for text, products, plants"
+    },
+    "share": {
+      "name": "System Share",
+      "desc": "Share content from any app, AI auto-processes"
+    },
+    "notifications": {
+      "name": "Notifications",
+      "desc": "Schedule reminders, todo alerts, AI suggestions"
+    },
+    "contacts": {
+      "name": "Contacts",
+      "desc": "Quick contact search, AI helps write messages"
+    },
+    "calendar": {
+      "name": "Calendar",
+      "desc": "Sync schedule, smart reminders"
+    },
+    "maps": {
+      "name": "Maps",
+      "desc": "Jump to navigation for mentioned locations"
+    },
+    "music": {
+      "name": "Music",
+      "desc": "Play songs mentioned in conversations"
+    },
+    "translate": {
+      "name": "Translator",
+      "desc": "One-tap translation for foreign text"
+    },
+    "email": {
+      "name": "Email",
+      "desc": "AI writes emails, one-click send"
+    },
+    "notes": {
+      "name": "Notes",
+      "desc": "Auto-save important content to notes"
+    },
+    "health": {
+      "name": "Health Data",
+      "desc": "Read exercise/sleep data, AI health advice"
+    }
+  },
+  "clipboard": {
+    "detected": "Content Detected",
+    "actions": {
+      "open": "Open",
+      "translate": "Translate",
+      "summarize": "Summarize",
+      "call": "Call",
+      "save": "Save",
+      "navigate": "Navigate",
+      "search": "Search",
+      "copy": "Copy"
+    }
+  },
+  "voice": {
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "tapToSpeak": "Tap to speak",
+    "fullscreen": {
+      "title": "Voice Assistant"
+    },
+    "commands": {
+      "call": "Call",
+      "translate": "Translate",
+      "remind": "Remind me",
+      "open": "Open",
+      "search": "Search"
+    }
+  },
+  "share": {
+    "title": "Shared Content Received",
+    "processing": "AI is analyzing...",
+    "noContent": "Share content from other apps here",
+    "suggestedActions": "AI Suggestions",
+    "actions": {
+      "summarize": "Summarize",
+      "saveToLibrary": "Save to Library",
+      "translate": "Translate",
+      "openLink": "Open Link",
+      "chatAbout": "Discuss with AI",
+      "bookmark": "Bookmark"
+    }
+  },
+  "notifications": {
+    "permission": "Allow notifications to receive reminders",
+    "enable": "Enable Notifications",
+    "types": {
+      "schedule": "Schedule",
+      "todo": "Todo",
+      "practice": "Practice",
+      "suggestions": "AI Suggestions"
+    }
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "newChat": "New Chat",
+    "call": "Call",
+    "camera": "Camera",
+    "voice": "Voice",
+    "clipboard": "Clipboard",
+    "search": "Search"
+  },
+  "camera": {
+    "photoMode": "Recognize",
+    "scanMode": "Scan",
+    "permissionDenied": "Please allow camera access",
+    "notFound": "No camera device found",
+    "error": "Camera failed to start",
+    "processing": "AI recognizing...",
+    "recognitionResult": "Recognition Result",
+    "resultSample": "Recognition complete! AI will analyze text, objects, scenes in the image.",
+    "askAI": "Ask AI",
+    "retake": "Retake"
+  },
+  "device": {
+    "online": "Online",
+    "offline": "Offline",
+    "battery": "Battery"
+  }
+}

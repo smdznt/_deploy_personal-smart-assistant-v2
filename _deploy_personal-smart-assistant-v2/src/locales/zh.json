@@ -1,0 +1,1159 @@
+{
+  "common": {
+    "buttons": {
+      "save": "保存",
+      "cancel": "取消",
+      "delete": "删除",
+      "edit": "编辑",
+      "confirm": "确认",
+      "search": "搜索",
+      "upload": "上传",
+      "download": "下载",
+      "export": "导出",
+      "import": "导入",
+      "submit": "提交",
+      "reset": "重置",
+      "retry": "重试",
+      "back": "返回",
+      "next": "下一步",
+      "previous": "上一步",
+      "close": "关闭",
+      "open": "打开",
+      "share": "分享",
+      "copy": "复制",
+      "paste": "粘贴",
+      "selectAll": "全选",
+      "clearAll": "清除全部",
+      "add": "添加",
+      "remove": "移除",
+      "more": "更多",
+      "less": "收起",
+      "refresh": "刷新",
+      "preview": "预览",
+      "send": "发送",
+      "start": "开始",
+      "stop": "停止",
+      "pause": "暂停",
+      "resume": "继续",
+      "done": "完成",
+      "apply": "应用",
+      "filter": "筛选",
+      "sort": "排序",
+      "rename": "重命名",
+      "move": "移动",
+      "archive": "归档",
+      "unarchive": "取消归档",
+      "pin": "置顶",
+      "unpin": "取消置顶"
+    },
+    "labels": {
+      "name": "名称",
+      "date": "日期",
+      "time": "时间",
+      "category": "分类",
+      "description": "描述",
+      "title": "标题",
+      "content": "内容",
+      "type": "类型",
+      "status": "状态",
+      "priority": "优先级",
+      "tag": "标签",
+      "tags": "标签",
+      "language": "语言",
+      "region": "地区",
+      "amount": "金额",
+      "quantity": "数量",
+      "note": "备注",
+      "remark": "备注",
+      "address": "地址",
+      "phone": "电话",
+      "email": "邮箱",
+      "password": "密码",
+      "username": "用户名",
+      "startTime": "开始时间",
+      "endTime": "结束时间",
+      "startDate": "开始日期",
+      "endDate": "结束日期",
+      "dueDate": "截止日期",
+      "createdAt": "创建时间",
+      "updatedAt": "更新时间",
+      "version": "版本",
+      "audio": "音频",
+      "text": "文字",
+      "other": "其他",
+      "all": "全部",
+      "Actions": "操作",
+      "videoNotSupported": "您的浏览器不支持视频播放",
+      "audioNotSupported": "您的浏览器不支持音频播放"
+    },
+    "status": {
+      "loading": "加载中...",
+      "success": "操作成功",
+      "failed": "操作失败",
+      "noData": "暂无数据",
+      "saving": "保存中...",
+      "processing": "处理中...",
+      "networkError": "网络错误，请检查网络连接",
+      "timeout": "请求超时，请稍后重试",
+      "serverError": "服务器错误，请稍后重试",
+      "permissionDenied": "权限不足",
+      "notFound": "未找到相关内容",
+      "unknownError": "未知错误",
+      "copied": "已复制到剪贴板",
+      "deleted": "已删除",
+      "saved": "已保存",
+      "uploaded": "上传成功",
+      "downloaded": "下载完成",
+      "exported": "导出成功"
+    },
+    "empty": {
+      "noData": "暂无数据",
+      "noResults": "没有找到匹配的结果",
+      "noMessages": "暂无消息",
+      "noFiles": "暂无文件",
+      "noTasks": "暂无任务",
+      "noEvents": "暂无日程",
+      "noNotes": "暂无笔记",
+      "noFavorites": "暂无收藏",
+      "noHistory": "暂无历史记录",
+      "noSearchResults": "未找到相关结果，请尝试其他关键词",
+      "noNotifications": "暂无通知",
+      "emptyInbox": "收件箱为空",
+      "firstItem": "还没有内容，点击开始创建吧"
+    },
+    "errors": {
+      "required": "此项为必填",
+      "invalidFormat": "格式不正确",
+      "tooShort": "内容太短",
+      "tooLong": "内容太长",
+      "invalidEmail": "请输入有效的邮箱地址",
+      "invalidPhone": "请输入有效的电话号码",
+      "invalidUrl": "请输入有效的链接地址",
+      "fileTooLarge": "文件过大，请上传更小的文件",
+      "unsupportedFormat": "不支持的文件格式",
+      "uploadFailed": "上传失败，请重试",
+      "downloadFailed": "下载失败，请重试",
+      "deleteConfirm": "确定要删除吗？此操作不可撤销",
+      "unsavedChanges": "有未保存的更改，确定要离开吗？",
+      "sessionExpired": "会话已过期，请重新登录",
+      "loginRequired": "请先登录"
+    },
+    "units": {
+      "day": "天",
+      "days": "天",
+      "hour": "小时",
+      "hours": "小时",
+      "minute": "分钟",
+      "minutes": "分钟",
+      "second": "秒",
+      "seconds": "秒",
+      "week": "周",
+      "month": "月",
+      "year": "年",
+      "item": "项",
+      "items": "项",
+      "file": "个文件",
+      "word": "字",
+      "words": "字",
+      "page": "页",
+      "pages": "页"
+    },
+    "timeAgo": {
+      "justNow": "刚刚",
+      "minutesAgo": "{n}分钟前",
+      "hoursAgo": "{n}小时前",
+      "daysAgo": "{n}天前",
+      "weeksAgo": "{n}周前",
+      "monthsAgo": "{n}个月前",
+      "yearsAgo": "{n}年前"
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "life": "生活助手",
+    "work": "工作助手",
+    "study": "学习助手",
+    "language": "多语言练习",
+    "library": "资料库",
+    "profile": "个人主页",
+    "settings": "设置",
+    "integrations": "应用联动",
+    "phone": "AI 电话"
+  },
+  "home": {
+    "title": "智能对话",
+    "subtitle": "你的 AI 助手，随时为你服务",
+    "inputPlaceholder": "输入你的问题或需求...",
+    "quickActions": "快捷操作",
+    "recentChats": "最近对话",
+    "suggestedQuestions": "猜你想问",
+    "newChat": "新对话",
+    "clearChat": "清除对话",
+    "chatHistory": "对话历史",
+    "typingIndicator": "AI 正在思考...",
+    "welcome": {
+      "title": "你好！有什么可以帮你的？",
+      "subtitle": "我可以帮你处理日常事务、解答问题、创作内容等",
+      "features": [
+        "智能对话",
+        "生活助手",
+        "工作效率",
+        "学习辅导"
+      ]
+    },
+    "voiceInput": "语音输入",
+    "imageInput": "图片识别",
+    "fileInput": "文件上传",
+    "regenerate": "重新生成",
+    "stopGenerating": "停止生成",
+    "copyResponse": "复制回答",
+    "shareResponse": "分享回答"
+  },
+  "life": {
+    "title": "生活助手",
+    "subtitle": "让生活更便捷",
+    "food": {
+      "title": "美食推荐",
+      "searchPlaceholder": "搜索美食、餐厅...",
+      "recommend": "今日推荐",
+      "nearby": "附近美食",
+      "categories": "美食分类",
+      "recipe": "食谱",
+      "nutrition": "营养信息",
+      "ingredients": "食材",
+      "steps": "做法步骤",
+      "cookingTime": "烹饪时间",
+      "difficulty": "难度",
+      "servings": "份量"
+    },
+    "health": {
+      "title": "健康管家",
+      "weight": "体重记录",
+      "exercise": "运动记录",
+      "sleep": "睡眠记录",
+      "water": "饮水提醒",
+      "mood": "心情记录",
+      "bmi": "BMI 指数",
+      "healthTips": "健康贴士",
+      "dailyGoal": "每日目标",
+      "healthReport": "健康报告",
+      "addRecord": "添加记录",
+      "currentWeight": "当前体重",
+      "targetWeight": "目标体重",
+      "stepsCount": "步数",
+      "calories": "卡路里"
+    },
+    "schedule": {
+      "title": "日程管理",
+      "today": "今天",
+      "tomorrow": "明天",
+      "thisWeek": "本周",
+      "thisMonth": "本月",
+      "addEvent": "添加日程",
+      "editEvent": "编辑日程",
+      "eventTitle": "日程标题",
+      "location": "地点",
+      "reminder": "提醒",
+      "repeat": "重复",
+      "allDay": "全天",
+      "noEvents": "今天没有日程安排",
+      "upcoming": "即将到来",
+      "completed": "已完成",
+      "reminderOptions": {
+        "none": "不提醒",
+        "atTime": "开始时",
+        "5min": "5分钟前",
+        "15min": "15分钟前",
+        "30min": "30分钟前",
+        "1hour": "1小时前",
+        "1day": "1天前"
+      },
+      "repeatOptions": {
+        "none": "不重复",
+        "daily": "每天",
+        "weekly": "每周",
+        "monthly": "每月",
+        "yearly": "每年"
+      }
+    },
+    "finance": {
+      "title": "记账本",
+      "income": "收入",
+      "expense": "支出",
+      "balance": "余额",
+      "addTransaction": "添加记录",
+      "totalIncome": "总收入",
+      "totalExpense": "总支出",
+      "monthlyBudget": "月度预算",
+      "budgetRemaining": "剩余预算",
+      "categories": {
+        "food": "餐饮",
+        "transport": "交通",
+        "shopping": "购物",
+        "entertainment": "娱乐",
+        "housing": "住房",
+        "medical": "医疗",
+        "education": "教育",
+        "salary": "工资",
+        "bonus": "奖金",
+        "investment": "投资",
+        "other": "其他"
+      },
+      "statistics": "统计分析",
+      "trend": "趋势",
+      "exportReport": "导出报表",
+      "budgetAlert": "预算提醒"
+    },
+    "weather": {
+      "title": "天气助手",
+      "currentTemp": "当前温度",
+      "feelsLike": "体感温度",
+      "humidity": "湿度",
+      "wind": "风力",
+      "uvIndex": "紫外线指数",
+      "visibility": "能见度",
+      "sunrise": "日出",
+      "sunset": "日落",
+      "forecast": "天气预报",
+      "todayForecast": "今日天气",
+      "weeklyForecast": "一周天气",
+      "airQuality": "空气质量",
+      "dressAdvice": "穿衣建议",
+      "addCity": "添加城市",
+      "searchCity": "搜索城市",
+      "weatherConditions": {
+        "sunny": "晴",
+        "cloudy": "多云",
+        "overcast": "阴",
+        "lightRain": "小雨",
+        "heavyRain": "大雨",
+        "snow": "雪",
+        "fog": "雾",
+        "thunder": "雷暴",
+        "windy": "大风"
+      }
+    },
+    "shopping": {
+      "title": "购物清单",
+      "add": "添加物品",
+      "edit": "编辑物品",
+      "checked": "已购",
+      "unchecked": "待购",
+      "clearChecked": "清除已购",
+      "shareList": "分享清单",
+      "itemName": "物品名称",
+      "estimatedPrice": "预估价格",
+      "total": "总计",
+      "sortOptions": {
+        "name": "按名称",
+        "price": "按价格",
+        "date": "按添加时间",
+        "priority": "按优先级"
+      }
+    }
+  },
+  "work": {
+    "title": "工作助手",
+    "subtitle": "提升工作效率",
+    "document": {
+      "title": "文档写作",
+      "newDocument": "新建文档",
+      "templates": "模板",
+      "recentDocs": "最近文档",
+      "wordCount": "字数统计",
+      "aiWriting": "AI 写作",
+      "outline": "大纲",
+      "draft": "草稿",
+      "finalVersion": "定稿",
+      "revision": "修订",
+      "documentTypes": {
+        "report": "报告",
+        "proposal": "方案",
+        "summary": "总结",
+        "email": "邮件",
+        "article": "文章",
+        "resume": "简历",
+        "letter": "信件",
+        "plan": "计划书"
+      }
+    },
+    "data": {
+      "title": "数据分析",
+      "uploadData": "上传数据",
+      "analyze": "开始分析",
+      "chart": "图表",
+      "table": "表格",
+      "summary": "数据概览",
+      "insights": "数据洞察",
+      "exportChart": "导出图表",
+      "dataSource": "数据来源",
+      "analysisType": {
+        "descriptive": "描述性分析",
+        "comparative": "对比分析",
+        "trend": "趋势分析",
+        "distribution": "分布分析",
+        "correlation": "相关性分析"
+      }
+    },
+    "brainstorm": {
+      "title": "创意脑暴",
+      "newSession": "新建脑暴",
+      "ideas": "想法",
+      "addIdea": "添加想法",
+      "vote": "投票",
+      "group": "分组",
+      "mindMap": "思维导图",
+      "randomPrompt": "随机灵感",
+      "aiSuggest": "AI 建议",
+      "saveAs": "另存为"
+    },
+    "project": {
+      "title": "项目管理",
+      "newProject": "新建项目",
+      "projectName": "项目名称",
+      "members": "成员",
+      "deadline": "截止日期",
+      "progress": "进度",
+      "tasks": "任务",
+      "addTask": "添加任务",
+      "taskStatus": {
+        "todo": "待办",
+        "inProgress": "进行中",
+        "review": "审核中",
+        "done": "已完成",
+        "blocked": "已阻塞"
+      },
+      "kanban": "看板",
+      "list": "列表",
+      "timeline": "时间线",
+      "addMember": "添加成员",
+      "assignee": "负责人",
+      "assignTo": "分配给"
+    },
+    "knowledge": {
+      "title": "知识搜索",
+      "searchPlaceholder": "搜索知识库...",
+      "categories": "知识分类",
+      "recentSearches": "最近搜索",
+      "relatedResults": "相关结果",
+      "bookmark": "收藏",
+      "bookmarked": "已收藏",
+      "source": "来源",
+      "relevance": "相关度"
+    },
+    "email_assistant": {
+      "title": "邮件助手",
+      "compose": "写邮件",
+      "inbox": "收件箱",
+      "sent": "已发送",
+      "drafts": "草稿箱",
+      "trash": "回收站",
+      "subject": "主题",
+      "recipient": "收件人",
+      "cc": "抄送",
+      "bcc": "密送",
+      "attachment": "附件",
+      "addAttachment": "添加附件",
+      "aiReply": "AI 回复建议",
+      "aiPolish": "AI 润色",
+      "markRead": "标为已读",
+      "markUnread": "标为未读",
+      "replyAll": "回复全部",
+      "forward": "转发"
+    },
+    "meeting": {
+      "title": "会议纪要",
+      "newMeeting": "新建会议",
+      "meetingTitle": "会议主题",
+      "participants": "参会人员",
+      "dateTime": "会议时间",
+      "duration": "会议时长",
+      "transcribe": "转写",
+      "transcribing": "转写中...",
+      "transcribeComplete": "转写完成",
+      "summary": "会议总结",
+      "actionItems": "行动事项",
+      "decisions": "决策事项",
+      "keyPoints": "要点",
+      "exportFormat": {
+        "text": "文本格式",
+        "pdf": "PDF 文档",
+        "word": "Word 文档",
+        "markdown": "Markdown 格式"
+      },
+      "aiSummary": "AI 智能总结",
+      "generateMinutes": "生成纪要",
+      "audioUpload": "上传录音",
+      "realTimeNote": "实时记录",
+      "meetingTemplates": {
+        "standup": "站会",
+        "review": "评审会",
+        "planning": "规划会",
+        "retrospective": "回顾会",
+        "oneOnOne": "一对一",
+        "general": "通用会议"
+      }
+    }
+  },
+  "study": {
+    "title": "学习助手",
+    "subtitle": "学习更高效",
+    "qa": {
+      "title": "知识问答",
+      "askPlaceholder": "输入你的问题...",
+      "relatedQuestions": "相关问题",
+      "explanation": "详细解答",
+      "examples": "示例",
+      "source": "参考来源"
+    },
+    "reading": {
+      "title": "阅读理解",
+      "uploadText": "上传文本",
+      "pasteText": "粘贴文本",
+      "generateQuestions": "生成题目",
+      "readingLevel": "阅读难度",
+      "wordCount": "字数",
+      "readingTime": "预计阅读时间",
+      "highlight": "标注",
+      "annotation": "批注",
+      "comprehension": "理解程度",
+      "difficultyLevels": {
+        "easy": "简单",
+        "medium": "中等",
+        "hard": "困难",
+        "expert": "专家"
+      }
+    },
+    "writing": {
+      "title": "写作辅导",
+      "topic": "写作主题",
+      "outline": "大纲生成",
+      "draft": "起草",
+      "polish": "润色修改",
+      "grammarCheck": "语法检查",
+      "styleCheck": "风格检查",
+      "plagiarismCheck": "查重检测",
+      "wordLimit": "字数限制",
+      "writingTypes": {
+        "essay": "论文",
+        "creative": "创意写作",
+        "academic": "学术写作",
+        "business": "商务写作"
+      }
+    },
+    "flashcard": {
+      "title": "学习卡片",
+      "newDeck": "新建卡组",
+      "deckName": "卡组名称",
+      "addCard": "添加卡片",
+      "front": "正面",
+      "back": "背面",
+      "review": "复习",
+      "shuffle": "随机顺序",
+      "dueCards": "待复习",
+      "newCards": "新卡片",
+      "learned": "已掌握",
+      "spacedRepetition": "间隔重复",
+      "masteryLevel": "掌握程度"
+    },
+    "goals": {
+      "title": "目标管理",
+      "newGoal": "新建目标",
+      "goalName": "目标名称",
+      "deadline": "目标期限",
+      "milestones": "里程碑",
+      "addMilestone": "添加里程碑",
+      "progress": "完成进度",
+      "streak": "连续天数",
+      "completionRate": "完成率",
+      "goalTypes": {
+        "daily": "每日目标",
+        "weekly": "每周目标",
+        "monthly": "每月目标",
+        "custom": "自定义"
+      },
+      "motivationalQuotes": [
+        "坚持就是胜利！",
+        "每天进步一点点",
+        "学习永无止境",
+        "知识就是力量"
+      ]
+    }
+  },
+  "language": {
+    "title": "多语言练习",
+    "subtitle": "轻松掌握新语言",
+    "freeTalk": {
+      "title": "自由对话",
+      "description": "与 AI 自由交流，练习口语表达",
+      "startConversation": "开始对话",
+      "topic": "聊天话题",
+      "difficulty": "对话难度"
+    },
+    "scenario": {
+      "title": "场景模拟",
+      "description": "在真实场景中练习对话",
+      "scenarios": {
+        "restaurant": "餐厅点餐",
+        "airport": "机场值机",
+        "businessMeeting": "商务会议",
+        "askingDirections": "街头问路",
+        "hotelCheckIn": "酒店入住",
+        "bargaining": "购物砍价",
+        "doctorVisit": "看病就医",
+        "phoneAppointment": "电话预约"
+      },
+      "scenarioDescription": {
+        "restaurant": "模拟在餐厅点餐的场景，学习食物相关表达",
+        "airport": "模拟机场值机流程，学习出行相关用语",
+        "businessMeeting": "模拟商务会议场景，学习职场用语",
+        "askingDirections": "模拟街头问路场景，学习方向表达",
+        "hotelCheckIn": "模拟酒店入住场景，学习住宿相关用语",
+        "bargaining": "模拟购物砍价场景，学习购物交流",
+        "doctorVisit": "模拟看病就医场景，学习医疗健康用语",
+        "phoneAppointment": "模拟电话预约场景，学习电话交流技巧"
+      },
+      "selectRole": "选择角色",
+      "yourRole": "你的角色",
+      "aiRole": "AI 角色",
+      "startScenario": "开始场景",
+      "endScenario": "结束场景"
+    },
+    "grammar": {
+      "title": "语法纠错",
+      "description": "输入文本，AI 帮你纠正语法错误",
+      "inputPlaceholder": "输入或粘贴你要检查的文本...",
+      "checkGrammar": "检查语法",
+      "errorsFound": "发现 {n} 处语法错误",
+      "noErrors": "太棒了！没有发现语法错误",
+      "correction": "纠正",
+      "explanation": "解释",
+      "originalText": "原文",
+      "correctedText": "纠正后"
+    },
+    "vocabulary": {
+      "title": "词汇扩展",
+      "description": "系统学习新词汇，扩大词汇量",
+      "wordOfTheDay": "每日单词",
+      "wordList": "词汇列表",
+      "addWord": "添加生词",
+      "wordBook": "生词本",
+      "wordMeaning": "释义",
+      "exampleSentence": "例句",
+      "synonyms": "同义词",
+      "antonyms": "反义词",
+      "pronunciation": "发音",
+      "wordOrigin": "词源",
+      "wordFrequency": "使用频率",
+      "themes": {
+        "daily": "日常用语",
+        "travel": "旅行用语",
+        "business": "商务用语",
+        "academic": "学术用语",
+        "technology": "科技用语",
+        "food": "美食用语",
+        "emotions": "情感表达"
+      }
+    },
+    "level": {
+      "title": "分级练习",
+      "description": "根据自身水平选择合适的练习",
+      "levels": {
+        "beginner": "初级",
+        "intermediate": "中级",
+        "advanced": "高级"
+      },
+      "levelDescription": {
+        "beginner": "基础词汇和简单句型，适合零基础学习者",
+        "intermediate": "日常对话和常用表达，适合有一定基础的学习者",
+        "advanced": "复杂话题讨论和专业用语，适合进阶学习者"
+      },
+      "selectLevel": "选择级别",
+      "currentLevel": "当前级别",
+      "upgradeLevel": "升级挑战"
+    },
+    "pronunciation": {
+      "title": "发音练习",
+      "description": "练习标准发音，提高口语水平",
+      "record": "录音",
+      "playback": "回放",
+      "compare": "对比",
+      "standardPronunciation": "标准发音",
+      "yourPronunciation": "你的发音",
+      "score": "发音得分",
+      "feedback": "发音反馈",
+      "repeatCount": "练习次数",
+      "tongueTwister": "绕口令",
+      "minimalPairs": "最小对比对"
+    },
+    "achievement": {
+      "title": "语言成就",
+      "streakDays": "连续练习 {n} 天",
+      "wordsLearned": "已学 {n} 个单词",
+      "scenariosCompleted": "完成 {n} 个场景",
+      "grammarAccuracy": "语法准确率 {n}%",
+      "pronunciationScore": "发音评分 {n}",
+      "badges": {
+        "firstWord": "词汇入门",
+        "firstConversation": "初次对话",
+        "weekStreak": "一周坚持",
+        "monthStreak": "一月坚持",
+        "hundredWords": "百词斩将",
+        "fiveHundredWords": "词汇达人",
+        "thousandWords": "词汇大师",
+        "grammarMaster": "语法大师",
+        "pronunciationPro": "发音达人",
+        "scenarioExplorer": "场景探索者",
+        "allScenarios": "场景通关",
+        "polyglot": "多语达人"
+      }
+    },
+    "selectLanguage": "选择语言",
+    "supportedLanguages": {
+      "en": "英语",
+      "ja": "日语",
+      "ko": "韩语",
+      "fr": "法语",
+      "es": "西班牙语",
+      "de": "德语",
+      "ru": "俄语",
+      "ar": "阿拉伯语",
+      "pt": "葡萄牙语"
+    }
+  },
+  "library": {
+    "title": "资料库",
+    "subtitle": "管理你的所有文件",
+    "upload": {
+      "title": "上传文件",
+      "dragDrop": "拖拽文件到此处，或点击上传",
+      "supportedFormats": "支持格式：PDF、Word、Excel、PPT、图片、文本等",
+      "maxSize": "单个文件最大 {n}MB",
+      "uploading": "上传中 {n}%",
+      "uploadComplete": "上传完成",
+      "uploadFailed": "上传失败",
+      "retryUpload": "重新上传"
+    },
+    "fileTypes": {
+      "document": "文档",
+      "spreadsheet": "表格",
+      "presentation": "演示文稿",
+      "image": "图片",
+      "pdf": "PDF 文件",
+      "audio": "音频",
+      "video": "视频",
+      "archive": "压缩包",
+      "other": "其他"
+    },
+    "preview": {
+      "title": "文件预览",
+      "fullScreen": "全屏",
+      "zoomIn": "放大",
+      "zoomOut": "缩小",
+      "rotate": "旋转",
+      "download": "下载原文件",
+      "openInNewTab": "新窗口打开",
+      "pageInfo": "第 {n} 页，共 {total} 页"
+    },
+    "management": {
+      "allFiles": "全部文件",
+      "recentFiles": "最近文件",
+      "favoriteFiles": "收藏文件",
+      "sharedFiles": "共享文件",
+      "trash": "回收站",
+      "storageUsed": "已用空间",
+      "storageTotal": "总空间",
+      "sortBy": "排序方式",
+      "sortOptions": {
+        "nameAsc": "名称 A-Z",
+        "nameDesc": "名称 Z-A",
+        "dateDesc": "最新上传",
+        "dateAsc": "最早上传",
+        "sizeDesc": "从大到小",
+        "sizeAsc": "从小到大"
+      },
+      "newFolder": "新建文件夹",
+      "moveTo": "移动到",
+      "fileInfo": "文件信息",
+      "fileSize": "文件大小",
+      "fileFormat": "文件格式",
+      "lastModified": "最后修改",
+      "shareWith": "分享给"
+    }
+  },
+  "profile": {
+    "title": "个人主页",
+    "subtitle": "查看你的成长轨迹",
+    "statistics": {
+      "title": "使用统计",
+      "totalChats": "对话总数",
+      "totalFiles": "文件总数",
+      "totalTasks": "任务总数",
+      "totalStudyTime": "学习总时长",
+      "wordsLearned": "已学单词",
+      "daysActive": "活跃天数",
+      "thisWeek": "本周",
+      "thisMonth": "本月",
+      "allTime": "全部"
+    },
+    "achievements": {
+      "title": "成就系统",
+      "totalPoints": "总积分",
+      "currentLevel": "当前等级",
+      "nextLevel": "下一等级",
+      "pointsToNext": "还需 {n} 积分升级",
+      "recentBadges": "最近获得",
+      "allBadges": "全部徽章",
+      "locked": "未解锁",
+      "unlocked": "已解锁",
+      "badgeCategories": {
+        "usage": "使用成就",
+        "learning": "学习成就",
+        "language": "语言成就",
+        "social": "社交成就",
+        "special": "特殊成就"
+      }
+    },
+    "growth": {
+      "title": "成长曲线",
+      "dailyActivity": "每日活跃度",
+      "weeklySummary": "每周总结",
+      "monthlyReport": "月度报告",
+      "skillRadar": "技能雷达图",
+      "learningTrend": "学习趋势",
+      "comparison": "对比上期"
+    },
+    "settings": {
+      "title": "个性化设置",
+      "theme": {
+        "title": "主题",
+        "light": "浅色模式",
+        "dark": "深色模式",
+        "system": "跟随系统"
+      },
+      "language": {
+        "title": "界面语言",
+        "current": "当前语言"
+      },
+      "notifications": {
+        "title": "通知设置",
+        "pushNotifications": "推送通知",
+        "emailNotifications": "邮件通知",
+        "scheduleReminder": "日程提醒",
+        "studyReminder": "学习提醒",
+        "healthReminder": "健康提醒",
+        "marketingEmails": "营销邮件"
+      },
+      "privacy": {
+        "title": "隐私设置",
+        "dataCollection": "数据收集",
+        "analytics": "使用分析",
+        "personalizedRecommendations": "个性化推荐"
+      },
+      "account": {
+        "title": "账户设置",
+        "changePassword": "修改密码",
+        "twoFactorAuth": "两步验证",
+        "linkedAccounts": "关联账户",
+        "deleteAccount": "注销账户",
+        "exportData": "导出数据"
+      },
+      "appearance": {
+        "title": "外观设置",
+        "fontSize": "字体大小",
+        "fontFamily": "字体样式",
+        "language": "界面语言",
+        "density": "显示密度",
+        "densityOptions": {
+          "compact": "紧凑",
+          "default": "默认",
+          "comfortable": "舒适"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "AI 对话",
+    "newChat": "新对话",
+    "history": "对话历史",
+    "thinking": "AI 正在思考...",
+    "emptyState": {
+      "title": "开始一段新对话",
+      "subtitle": "你可以问我任何问题，或者试试下面的示例",
+      "examples": [
+        "帮我制定一个减肥计划",
+        "用英语模拟餐厅点餐",
+        "帮我写一封商务邮件",
+        "解释一下量子计算"
+      ]
+    },
+    "actions": {
+      "copy": "复制",
+      "read": "朗读",
+      "regenerate": "重新生成",
+      "stop": "停止生成"
+    },
+    "input": {
+      "placeholder": "输入消息... (Enter 发送, Shift+Enter 换行)",
+      "voice": "语音输入",
+      "voiceListening": "正在听...",
+      "voiceStop": "点击停止"
+    },
+    "corrections": {
+      "title": "语法纠错",
+      "error": "错误",
+      "correct": "正确",
+      "explanation": "解释"
+    },
+    "modes": {
+      "general": "通用对话",
+      "language": "语言练习",
+      "life": "生活助手",
+      "work": "工作助手",
+      "study": "学习助手"
+    },
+    "deleteConfirm": "确定要删除这段对话吗？",
+    "noHistory": "暂无对话记录"
+  },
+  "smartLibrary": {
+    "title": "智能资料库",
+    "subtitle": "AI 自动分类整理您的文件资料",
+    "upload": {
+      "title": "上传资料",
+      "dragDrop": "拖拽文件到这里，或点击选择",
+      "supportedFormats": "支持：文档、图片、视频、音频、文字",
+      "pasteText": "粘贴文字内容",
+      "uploading": "上传中...",
+      "classifying": "AI 正在分析分类...",
+      "complete": "上传完成",
+      "failed": "上传失败"
+    },
+    "directory": {
+      "newFolder": "新建文件夹",
+      "rename": "重命名",
+      "delete": "删除",
+      "moveTo": "移动到",
+      "rootDirectory": "根目录",
+      "uncategorized": "未分类",
+      "allFiles": "全部文件"
+    },
+    "file": {
+      "preview": "预览",
+      "download": "下载",
+      "delete": "删除",
+      "move": "移动",
+      "rename": "重命名",
+      "detail": "详情",
+      "tags": "标签",
+      "addTag": "添加标签",
+      "size": "大小",
+      "type": "类型",
+      "created": "创建时间",
+      "modified": "修改时间",
+      "summary": "AI 摘要",
+      "noSummary": "暂无摘要"
+    },
+    "classify": {
+      "title": "智能整理",
+      "start": "开始整理",
+      "analyzing": "正在分析文件内容...",
+      "matching": "正在匹配最佳目录...",
+      "complete": "整理完成",
+      "result": "已整理 {count} 个文件",
+      "autoClassify": "新文件自动分类",
+      "confirmClassification": "确认分类"
+    },
+    "categories": {
+      "workDocs": "工作文档",
+      "reports": "报告",
+      "proposals": "方案",
+      "meetingMaterials": "会议资料",
+      "learning": "学习资料",
+      "courseNotes": "课程笔记",
+      "papers": "论文",
+      "references": "参考材料",
+      "life": "生活资料",
+      "photos": "照片",
+      "videos": "视频",
+      "documents": "文档",
+      "projects": "项目资料",
+      "uncategorized": "未分类"
+    },
+    "view": {
+      "grid": "卡片视图",
+      "list": "列表视图",
+      "sortBy": "排序",
+      "filterBy": "筛选"
+    },
+    "search": {
+      "placeholder": "搜索文件名、标签、内容...",
+      "noResults": "未找到匹配的文件",
+      "results": "找到 {count} 个结果"
+    },
+    "stats": {
+      "totalFiles": "共 {count} 个文件",
+      "totalSize": "总大小 {size}",
+      "lastOrganized": "上次整理：{time}"
+    },
+    "deleteConfirm": "确定要删除 {name} 吗？此操作不可恢复。",
+    "emptyState": {
+      "title": "资料库是空的",
+      "subtitle": "上传文件开始整理吧",
+      "uploadButton": "上传第一个文件"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "添加到主屏幕",
+      "subtitle": "像原生 App 一样使用，随时快速打开",
+      "button": "立即安装",
+      "iosInstructions": "点击 Safari 底部分享按钮，选择「添加到主屏幕」",
+      "installed": "已安装",
+      "dismiss": "暂不安装"
+    },
+    "offline": {
+      "title": "网络已断开",
+      "subtitle": "部分功能可能不可用，已缓存的内容仍可访问"
+    }
+  },
+  "integrations": {
+    "title": "应用联动",
+    "subtitle": "连接手机上的应用，让助手更强大",
+    "system": "系统功能",
+    "thirdParty": "第三方应用",
+    "connected": "已连接",
+    "disconnected": "未连接",
+    "needsPermission": "需要授权",
+    "enable": "开启联动",
+    "disable": "关闭联动",
+    "settings": "联动设置"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "剪贴板",
+      "desc": "自动识别复制的内容，智能分类处理"
+    },
+    "camera": {
+      "name": "相机/扫码",
+      "desc": "拍照识别文字、商品、植物等"
+    },
+    "share": {
+      "name": "系统分享",
+      "desc": "从任何应用分享内容过来，AI 自动处理"
+    },
+    "notifications": {
+      "name": "通知推送",
+      "desc": "接收日程提醒、待办通知、AI 主动提醒"
+    },
+    "contacts": {
+      "name": "通讯录",
+      "desc": "快速查找联系人，AI 帮写消息"
+    },
+    "calendar": {
+      "name": "日历",
+      "desc": "同步日程安排，智能提醒"
+    },
+    "maps": {
+      "name": "地图导航",
+      "desc": "对话中提到的地点可直接跳转导航"
+    },
+    "music": {
+      "name": "音乐播放",
+      "desc": "对话中提到的歌曲可直接播放"
+    },
+    "translate": {
+      "name": "翻译工具",
+      "desc": "对话中的外语内容一键翻译"
+    },
+    "email": {
+      "name": "邮件",
+      "desc": "AI 帮写邮件，一键发送"
+    },
+    "notes": {
+      "name": "备忘录",
+      "desc": "对话中的重要内容自动保存到备忘录"
+    },
+    "health": {
+      "name": "健康数据",
+      "desc": "读取运动/睡眠数据，AI 给健康建议"
+    }
+  },
+  "clipboard": {
+    "detected": "检测到内容",
+    "actions": {
+      "open": "打开",
+      "translate": "翻译",
+      "summarize": "总结",
+      "call": "拨打",
+      "save": "保存",
+      "navigate": "导航",
+      "search": "搜索",
+      "copy": "复制"
+    }
+  },
+  "voice": {
+    "listening": "正在听...",
+    "processing": "处理中...",
+    "tapToSpeak": "点击说话",
+    "fullscreen": {
+      "title": "语音助手"
+    },
+    "commands": {
+      "call": "打电话给",
+      "translate": "翻译",
+      "remind": "提醒我",
+      "open": "打开",
+      "search": "搜索"
+    }
+  },
+  "share": {
+    "title": "接收到分享内容",
+    "processing": "AI 正在分析...",
+    "noContent": "从其他应用分享内容到此处",
+    "suggestedActions": "AI 建议",
+    "actions": {
+      "summarize": "总结内容",
+      "saveToLibrary": "存入资料库",
+      "translate": "翻译",
+      "openLink": "打开链接",
+      "chatAbout": "和 AI 讨论",
+      "bookmark": "加入书签"
+    }
+  },
+  "notifications": {
+    "permission": "允许通知以接收提醒",
+    "enable": "开启通知",
+    "types": {
+      "schedule": "日程提醒",
+      "todo": "待办提醒",
+      "practice": "练习提醒",
+      "suggestions": "AI 建议"
+    }
+  },
+  "quickActions": {
+    "title": "快捷操作",
+    "newChat": "新对话",
+    "call": "打电话",
+    "camera": "拍照识别",
+    "voice": "语音助手",
+    "clipboard": "剪贴板",
+    "search": "搜索"
+  },
+  "camera": {
+    "photoMode": "识别",
+    "scanMode": "扫码",
+    "permissionDenied": "请允许访问摄像头",
+    "notFound": "未找到摄像头设备",
+    "error": "摄像头启动失败",
+    "processing": "AI 识别中...",
+    "recognitionResult": "识别结果",
+    "resultSample": "识别完成！这是拍摄的内容。AI 将分析图片中的文字、物体、场景等信息。",
+    "askAI": "和 AI 讨论",
+    "retake": "重新拍摄"
+  },
+  "device": {
+    "online": "已联网",
+    "offline": "离线模式",
+    "battery": "电量"
+  }
+}

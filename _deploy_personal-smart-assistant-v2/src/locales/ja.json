@@ -1,0 +1,1159 @@
+{
+  "common": {
+    "buttons": {
+      "save": "保存",
+      "cancel": "キャンセル",
+      "delete": "削除",
+      "edit": "編集",
+      "confirm": "確認",
+      "search": "検索",
+      "upload": "アップロード",
+      "download": "ダウンロード",
+      "export": "エクスポート",
+      "import": "インポート",
+      "submit": "送信",
+      "reset": "リセット",
+      "retry": "再試行",
+      "back": "戻る",
+      "next": "次へ",
+      "previous": "前へ",
+      "close": "閉じる",
+      "open": "開く",
+      "share": "共有",
+      "copy": "コピー",
+      "paste": "貼り付け",
+      "selectAll": "すべて選択",
+      "clearAll": "すべてクリア",
+      "add": "追加",
+      "remove": "削除",
+      "more": "もっと見る",
+      "less": "閉じる",
+      "refresh": "更新",
+      "preview": "プレビュー",
+      "send": "送信",
+      "start": "開始",
+      "stop": "停止",
+      "pause": "一時停止",
+      "resume": "再開",
+      "done": "完了",
+      "apply": "適用",
+      "filter": "フィルター",
+      "sort": "並べ替え",
+      "rename": "名前変更",
+      "move": "移動",
+      "archive": "アーカイブ",
+      "unarchive": "アーカイブ解除",
+      "pin": "ピン留め",
+      "unpin": "ピン留め解除"
+    },
+    "labels": {
+      "name": "名前",
+      "date": "日付",
+      "time": "時刻",
+      "category": "カテゴリ",
+      "description": "説明",
+      "title": "タイトル",
+      "content": "内容",
+      "type": "種類",
+      "status": "ステータス",
+      "priority": "優先度",
+      "tag": "タグ",
+      "tags": "タグ",
+      "language": "言語",
+      "region": "地域",
+      "amount": "金額",
+      "quantity": "数量",
+      "note": "メモ",
+      "remark": "備考",
+      "address": "住所",
+      "phone": "電話番号",
+      "email": "メール",
+      "password": "パスワード",
+      "username": "ユーザー名",
+      "startTime": "開始時刻",
+      "endTime": "終了時刻",
+      "startDate": "開始日",
+      "endDate": "終了日",
+      "dueDate": "期限",
+      "createdAt": "作成日時",
+      "updatedAt": "更新日時",
+      "version": "バージョン",
+      "audio": "オーディオ",
+      "text": "テキスト",
+      "other": "その他",
+      "all": "すべて",
+      "Actions": "操作",
+      "videoNotSupported": "お使いのブラウザは動画再生に対応していません",
+      "audioNotSupported": "お使いのブラウザは音声再生に対応していません"
+    },
+    "status": {
+      "loading": "読み込み中...",
+      "success": "操作が完了しました",
+      "failed": "操作に失敗しました",
+      "noData": "データがありません",
+      "saving": "保存中...",
+      "processing": "処理中...",
+      "networkError": "ネットワークエラーです。接続を確認してください。",
+      "timeout": "リクエストがタイムアウトしました。再試行してください。",
+      "serverError": "サーバーエラーが発生しました。しばらくしてから再試行してください。",
+      "permissionDenied": "権限がありません",
+      "notFound": "内容が見つかりません",
+      "unknownError": "不明なエラー",
+      "copied": "クリップボードにコピーしました",
+      "deleted": "削除しました",
+      "saved": "保存しました",
+      "uploaded": "アップロード完了",
+      "downloaded": "ダウンロード完了",
+      "exported": "エクスポート完了"
+    },
+    "empty": {
+      "noData": "データなし",
+      "noResults": "一致する結果が見つかりません",
+      "noMessages": "メッセージなし",
+      "noFiles": "ファイルなし",
+      "noTasks": "タスクなし",
+      "noEvents": "予定なし",
+      "noNotes": "ノートなし",
+      "noFavorites": "お気に入りなし",
+      "noHistory": "履歴なし",
+      "noSearchResults": "関連する結果が見つかりません。別のキーワードをお試しください。",
+      "noNotifications": "通知なし",
+      "emptyInbox": "受信トレイは空です",
+      "firstItem": "まだ何もありません。タップして始めましょう！"
+    },
+    "errors": {
+      "required": "この項目は必須です",
+      "invalidFormat": "形式が正しくありません",
+      "tooShort": "短すぎます",
+      "tooLong": "長すぎます",
+      "invalidEmail": "有効なメールアドレスを入力してください",
+      "invalidPhone": "有効な電話番号を入力してください",
+      "invalidUrl": "有効なURLを入力してください",
+      "fileTooLarge": "ファイルが大きすぎます。小さいファイルをアップロードしてください。",
+      "unsupportedFormat": "未対応のファイル形式です",
+      "uploadFailed": "アップロードに失敗しました。再試行してください。",
+      "downloadFailed": "ダウンロードに失敗しました。再試行してください。",
+      "deleteConfirm": "削除しますか？この操作は取り消せません。",
+      "unsavedChanges": "保存されていない変更があります。このまま移動しますか？",
+      "sessionExpired": "セッションが期限切れです。再度ログインしてください。",
+      "loginRequired": "ログインしてください"
+    },
+    "units": {
+      "day": "日",
+      "days": "日",
+      "hour": "時間",
+      "hours": "時間",
+      "minute": "分",
+      "minutes": "分",
+      "second": "秒",
+      "seconds": "秒",
+      "week": "週",
+      "month": "ヶ月",
+      "year": "年",
+      "item": "件",
+      "items": "件",
+      "file": "ファイル",
+      "word": "文字",
+      "words": "文字",
+      "page": "ページ",
+      "pages": "ページ"
+    },
+    "timeAgo": {
+      "justNow": "たった今",
+      "minutesAgo": "{n}分前",
+      "hoursAgo": "{n}時間前",
+      "daysAgo": "{n}日前",
+      "weeksAgo": "{n}週間前",
+      "monthsAgo": "{n}ヶ月前",
+      "yearsAgo": "{n}年前"
+    }
+  },
+  "nav": {
+    "home": "ホーム",
+    "life": "ライフアシスタント",
+    "work": "ワークアシスタント",
+    "study": "学習アシスタント",
+    "language": "多言語練習",
+    "library": "ライブラリ",
+    "profile": "マイページ",
+    "settings": "設定",
+    "integrations": "アプリ連携",
+    "phone": "AI電話"
+  },
+  "home": {
+    "title": "スマートチャット",
+    "subtitle": "あなたのAIアシスタント、いつでもお手伝いします",
+    "inputPlaceholder": "質問やリクエストを入力してください...",
+    "quickActions": "クイックアクション",
+    "recentChats": "最近のチャット",
+    "suggestedQuestions": "こんな質問はありませんか",
+    "newChat": "新しいチャット",
+    "clearChat": "チャットをクリア",
+    "chatHistory": "チャット履歴",
+    "typingIndicator": "AIが考え中...",
+    "welcome": {
+      "title": "こんにちは！お手伝いしましょうか？",
+      "subtitle": "日常業務のサポート、質問への回答、コンテンツ作成など、幅広くお手伝いできます",
+      "features": [
+        "スマートチャット",
+        "ライフアシスタント",
+        "業務効率化",
+        "学習サポート"
+      ]
+    },
+    "voiceInput": "音声入力",
+    "imageInput": "画像認識",
+    "fileInput": "ファイルアップロード",
+    "regenerate": "再生成",
+    "stopGenerating": "生成を停止",
+    "copyResponse": "回答をコピー",
+    "shareResponse": "回答を共有"
+  },
+  "life": {
+    "title": "ライフアシスタント",
+    "subtitle": "生活をより便利に",
+    "food": {
+      "title": "グルメ推荐",
+      "searchPlaceholder": "料理・レストランを検索...",
+      "recommend": "今日のおすすめ",
+      "nearby": "nearbyグルメ",
+      "categories": "料理カテゴリ",
+      "recipe": "レシピ",
+      "nutrition": "栄養情報",
+      "ingredients": "材料",
+      "steps": "作り方",
+      "cookingTime": "調理時間",
+      "difficulty": "難易度",
+      "servings": "份量"
+    },
+    "health": {
+      "title": "健康管理",
+      "weight": "体重記録",
+      "exercise": "運動記録",
+      "sleep": "睡眠記録",
+      "water": "水分リマインダー",
+      "mood": "気分記録",
+      "bmi": "BMI指数",
+      "healthTips": "健康ヒント",
+      "dailyGoal": "目標",
+      "healthReport": "健康レポート",
+      "addRecord": "記録を追加",
+      "currentWeight": "現在の体重",
+      "targetWeight": "目標体重",
+      "stepsCount": "歩数",
+      "calories": "カロリー"
+    },
+    "schedule": {
+      "title": "スケジュール管理",
+      "today": "今日",
+      "tomorrow": "明日",
+      "thisWeek": "今週",
+      "thisMonth": "今月",
+      "addEvent": "予定を追加",
+      "editEvent": "予定を編集",
+      "eventTitle": "予定タイトル",
+      "location": "場所",
+      "reminder": "リマインダー",
+      "repeat": "繰り返し",
+      "allDay": "終日",
+      "noEvents": "今日の予定はありません",
+      "upcoming": "予定",
+      "completed": "完了",
+      "reminderOptions": {
+        "none": "リマインダーなし",
+        "atTime": "開始時",
+        "5min": "5分前",
+        "15min": "15分前",
+        "30min": "30分前",
+        "1hour": "1時間前",
+        "1day": "1日前"
+      },
+      "repeatOptions": {
+        "none": "繰り返しなし",
+        "daily": "毎日",
+        "weekly": "毎週",
+        "monthly": "毎月",
+        "yearly": "毎年"
+      }
+    },
+    "finance": {
+      "title": "家計簿",
+      "income": "収入",
+      "expense": "支出",
+      "balance": "残高",
+      "addTransaction": "記録を追加",
+      "totalIncome": "総収入",
+      "totalExpense": "総支出",
+      "monthlyBudget": "月間予算",
+      "budgetRemaining": "予算残高",
+      "categories": {
+        "food": "食費",
+        "transport": "交通費",
+        "shopping": "買い物",
+        "entertainment": "娯楽",
+        "housing": "住居費",
+        "medical": "医療費",
+        "education": "教育費",
+        "salary": "給与",
+        "bonus": "ボーナス",
+        "investment": "投資",
+        "other": "その他"
+      },
+      "statistics": "統計分析",
+      "trend": "トレンド",
+      "exportReport": "レポート出力",
+      "budgetAlert": "予算アラート"
+    },
+    "weather": {
+      "title": "天気予報",
+      "currentTemp": "現在の気温",
+      "feelsLike": "体感温度",
+      "humidity": "湿度",
+      "wind": "風力",
+      "uvIndex": "UV指数",
+      "visibility": "視程",
+      "sunrise": "日の出",
+      "sunset": "日の入",
+      "forecast": "天気予報",
+      "todayForecast": "今日の天気",
+      "weeklyForecast": "週間天気",
+      "airQuality": "空気品質",
+      "dressAdvice": "服装アドバイス",
+      "addCity": "都市を追加",
+      "searchCity": "都市を検索",
+      "weatherConditions": {
+        "sunny": "晴れ",
+        "cloudy": "曇り",
+        "overcast": "曇天",
+        "lightRain": "小雨",
+        "heavyRain": "大雨",
+        "snow": "雪",
+        "fog": "霧",
+        "thunder": "雷雨",
+        "windy": "強風"
+      }
+    },
+    "shopping": {
+      "title": "買い物リスト",
+      "add": "アイテムを追加",
+      "edit": "アイテムを編集",
+      "checked": "購入済み",
+      "unchecked": "購入予定",
+      "clearChecked": "購入済みをクリア",
+      "shareList": "リストを共有",
+      "itemName": "アイテム名",
+      "estimatedPrice": "見積価格",
+      "total": "合計",
+      "sortOptions": {
+        "name": "名前順",
+        "price": "価格順",
+        "date": "追加日順",
+        "priority": "優先度順"
+      }
+    }
+  },
+  "work": {
+    "title": "ワークアシスタント",
+    "subtitle": "業務効率をアップ",
+    "document": {
+      "title": "文書作成",
+      "newDocument": "新規文書",
+      "templates": "テンプレート",
+      "recentDocs": "最近の文書",
+      "wordCount": "文字数",
+      "aiWriting": "AIライティング",
+      "outline": "アウトライン",
+      "draft": "下書き",
+      "finalVersion": "最終版",
+      "revision": "改訂",
+      "documentTypes": {
+        "report": "レポート",
+        "proposal": "提案書",
+        "summary": "要約",
+        "email": "メール",
+        "article": "記事",
+        "resume": "履歴書",
+        "letter": "手紙",
+        "plan": "計画書"
+      }
+    },
+    "data": {
+      "title": "データ分析",
+      "uploadData": "データをアップロード",
+      "analyze": "分析開始",
+      "chart": "グラフ",
+      "table": "テーブル",
+      "summary": "データ概要",
+      "insights": "データインサイト",
+      "exportChart": "グラフをエクスポート",
+      "dataSource": "データソース",
+      "analysisType": {
+        "descriptive": "記述分析",
+        "comparative": "比較分析",
+        "trend": "トレンド分析",
+        "distribution": "分布分析",
+        "correlation": "相関分析"
+      }
+    },
+    "brainstorm": {
+      "title": "ブレインストーミング",
+      "newSession": "新しいセッション",
+      "ideas": "アイデア",
+      "addIdea": "アイデアを追加",
+      "vote": "投票",
+      "group": "グループ化",
+      "mindMap": "マインドマップ",
+      "randomPrompt": "ランダムプロンプト",
+      "aiSuggest": "AI提案",
+      "saveAs": "名前を付けて保存"
+    },
+    "project": {
+      "title": "プロジェクト管理",
+      "newProject": "新規プロジェクト",
+      "projectName": "プロジェクト名",
+      "members": "メンバー",
+      "deadline": "期限",
+      "progress": "進捗",
+      "tasks": "タスク",
+      "addTask": "タスクを追加",
+      "taskStatus": {
+        "todo": "未着手",
+        "inProgress": "進行中",
+        "review": "レビュー中",
+        "done": "完了",
+        "blocked": "ブロック"
+      },
+      "kanban": "カンバン",
+      "list": "リスト",
+      "timeline": "タイムライン",
+      "addMember": "メンバーを追加",
+      "assignee": "担当者",
+      "assignTo": "割り当て"
+    },
+    "knowledge": {
+      "title": "ナレッジ検索",
+      "searchPlaceholder": "ナレッジベースを検索...",
+      "categories": "カテゴリ",
+      "recentSearches": "最近の検索",
+      "relatedResults": "関連結果",
+      "bookmark": "ブックマーク",
+      "bookmarked": "ブックマーク済み",
+      "source": "ソース",
+      "relevance": "関連度"
+    },
+    "email_assistant": {
+      "title": "メールアシスタント",
+      "compose": "新規作成",
+      "inbox": "受信箱",
+      "sent": "送信済み",
+      "drafts": "下書き",
+      "trash": "ゴミ箱",
+      "subject": "件名",
+      "recipient": "宛先",
+      "cc": "CC",
+      "bcc": "BCC",
+      "attachment": "添付ファイル",
+      "addAttachment": "添付ファイルを追加",
+      "aiReply": "AI返信提案",
+      "aiPolish": "AI文章改善",
+      "markRead": "既読にする",
+      "markUnread": "未読にする",
+      "replyAll": "全員に返信",
+      "forward": "転送"
+    },
+    "meeting": {
+      "title": "議事録",
+      "newMeeting": "新規会議",
+      "meetingTitle": "会議タイトル",
+      "participants": "参加者",
+      "dateTime": "日時",
+      "duration": "所要時間",
+      "transcribe": "文字起こし",
+      "transcribing": "文字起こし中...",
+      "transcribeComplete": "文字起こし完了",
+      "summary": "会議要約",
+      "actionItems": "アクションアイテム",
+      "decisions": "決定事項",
+      "keyPoints": "要点",
+      "exportFormat": {
+        "text": "テキスト形式",
+        "pdf": "PDF文書",
+        "word": "Word文書",
+        "markdown": "Markdown形式"
+      },
+      "aiSummary": "AIスマート要約",
+      "generateMinutes": "議事録を生成",
+      "audioUpload": "音声アップロード",
+      "realTimeNote": "リアルタイムメモ",
+      "meetingTemplates": {
+        "standup": "スタンドアップ",
+        "review": "レビュー会議",
+        "planning": "企画会議",
+        "retrospective": "振り返り",
+        "oneOnOne": "1on1",
+        "general": "一般会議"
+      }
+    }
+  },
+  "study": {
+    "title": "学習アシスタント",
+    "subtitle": "もっと効率的に学ぼう",
+    "qa": {
+      "title": "Q&A",
+      "askPlaceholder": "質問を入力してください...",
+      "relatedQuestions": "関連質問",
+      "explanation": "詳細な解説",
+      "examples": "例",
+      "source": "参考資料"
+    },
+    "reading": {
+      "title": "読解力",
+      "uploadText": "テキストをアップロード",
+      "pasteText": "テキストを貼り付け",
+      "generateQuestions": "問題を生成",
+      "readingLevel": "読解レベル",
+      "wordCount": "文字数",
+      "readingTime": "推定読了時間",
+      "highlight": "ハイライト",
+      "annotation": "注釈",
+      "comprehension": "理解度",
+      "difficultyLevels": {
+        "easy": "やさしい",
+        "medium": "普通",
+        "hard": "難しい",
+        "expert": "エキスパート"
+      }
+    },
+    "writing": {
+      "title": "ライティング指導",
+      "topic": "執筆テーマ",
+      "outline": "アウトライン生成",
+      "draft": "下書き",
+      "polish": "推敲",
+      "grammarCheck": "文法チェック",
+      "styleCheck": "スタイルチェック",
+      "plagiarismCheck": "コピーチェック",
+      "wordLimit": "文字数制限",
+      "writingTypes": {
+        "essay": "エッセイ",
+        "creative": "創作",
+        "academic": "学術論文",
+        "business": "ビジネス文書"
+      }
+    },
+    "flashcard": {
+      "title": "フラッシュカード",
+      "newDeck": "新しいデッキ",
+      "deckName": "デッキ名",
+      "addCard": "カードを追加",
+      "front": "表面",
+      "back": "裏面",
+      "review": "復習",
+      "shuffle": "シャッフル",
+      "dueCards": "復習予定",
+      "newCards": "新規カード",
+      "learned": "習得済み",
+      "spacedRepetition": "間隔反復",
+      "masteryLevel": "習熟度"
+    },
+    "goals": {
+      "title": "目標管理",
+      "newGoal": "新しい目標",
+      "goalName": "目標名",
+      "deadline": "目標期限",
+      "milestones": "マイルストーン",
+      "addMilestone": "マイルストーンを追加",
+      "progress": "進捗",
+      "streak": "連続日数",
+      "completionRate": "達成率",
+      "goalTypes": {
+        "daily": "毎日",
+        "weekly": "毎週",
+        "monthly": "毎月",
+        "custom": "カスタム"
+      },
+      "motivationalQuotes": [
+        "継続は力なり！",
+        "毎日少しずつ進もう",
+        "学びに終わりなし",
+        "知識は力なり"
+      ]
+    }
+  },
+  "language": {
+    "title": "多言語練習",
+    "subtitle": "轻松学新语言",
+    "freeTalk": {
+      "title": "フリーカンバセーション",
+      "description": "AIと自由に会話してスピーキングを練習",
+      "startConversation": "会話を始める",
+      "topic": "トピック",
+      "difficulty": "難易度"
+    },
+    "scenario": {
+      "title": "シナリオ練習",
+      "description": "実生活のシーンで会話練習",
+      "scenarios": {
+        "restaurant": "レストラン注文",
+        "airport": "空港チェックイン",
+        "businessMeeting": "ビジネス会議",
+        "askingDirections": "道順を聞く",
+        "hotelCheckIn": "ホテルチェックイン",
+        "bargaining": "買い物値引き",
+        "doctorVisit": "受診",
+        "phoneAppointment": "電話予約"
+      },
+      "scenarioDescription": {
+        "restaurant": "レストランでの注文をシミュレーションし、食べ物に関連する表現を学ぶ",
+        "airport": "空港チェックインの流れをシミュレーションし、旅行関連のフレーズを学ぶ",
+        "businessMeeting": "ビジネス会議をシミュレーションし、ビジネス用語を学ぶ",
+        "askingDirections": "道順を尋ねる場面をシミュレーションし、道案内の表現を学ぶ",
+        "hotelCheckIn": "ホテルのチェックインをシミュレーションし、宿泊関連のフレーズを学ぶ",
+        "bargaining": "買い物での値引きをシミュレーションし、ショッピング表現を学ぶ",
+        "doctorVisit": "病院の受診をシミュレーションし、医療関連の語彙を学ぶ",
+        "phoneAppointment": "電話予約をシミュレーションし、電話応対のテクニックを学ぶ"
+      },
+      "selectRole": "役割を選択",
+      "yourRole": "あなたの役割",
+      "aiRole": "AIの役割",
+      "startScenario": "シナリオ開始",
+      "endScenario": "シナリオ終了"
+    },
+    "grammar": {
+      "title": "文法チェック",
+      "description": "テキストを入力するとAIが文法エラーを修正します",
+      "inputPlaceholder": "チェックするテキストを入力または貼り付けてください...",
+      "checkGrammar": "文法チェック",
+      "errorsFound": "{n}件の文法エラーを発見",
+      "noErrors": "すごい！文法エラーは見つかりませんでした",
+      "correction": "訂正",
+      "explanation": "解説",
+      "originalText": "原文",
+      "correctedText": "訂正後"
+    },
+    "vocabulary": {
+      "title": "語彙拡張",
+      "description": "体系的に新しい単語を学び、語彙力を拡大",
+      "wordOfTheDay": "今日の単語",
+      "wordList": "単語リスト",
+      "addWord": "単語を追加",
+      "wordBook": "単語帳",
+      "wordMeaning": "意味",
+      "exampleSentence": "例文",
+      "synonyms": "類義語",
+      "antonyms": "対義語",
+      "pronunciation": "発音",
+      "wordOrigin": "語源",
+      "wordFrequency": "使用頻度",
+      "themes": {
+        "daily": "日常表現",
+        "travel": "旅行表現",
+        "business": "ビジネス表現",
+        "academic": "学術用語",
+        "technology": "テクノロジー用語",
+        "food": "食事表現",
+        "emotions": "感情表現"
+      }
+    },
+    "level": {
+      "title": "レベル別練習",
+      "description": "自分のレベルに合った練習を選ぼう",
+      "levels": {
+        "beginner": "初級",
+        "intermediate": "中級",
+        "advanced": "上級"
+      },
+      "levelDescription": {
+        "beginner": "基本的な語彙と簡単な文型。完全な初心者向け",
+        "intermediate": "日常会話とよく使う表現。基礎のある学習者向け",
+        "advanced": "複雑な話題の討論と専門用語。上級学習者向け"
+      },
+      "selectLevel": "レベルを選択",
+      "currentLevel": "現在のレベル",
+      "upgradeLevel": "レベルアップ"
+    },
+    "pronunciation": {
+      "title": "発音練習",
+      "description": "正しい発音を練習してスピーキング力を向上",
+      "record": "録音",
+      "playback": "再生",
+      "compare": "比較",
+      "standardPronunciation": "標準発音",
+      "yourPronunciation": "あなたの発音",
+      "score": "発音スコア",
+      "feedback": "フィードバック",
+      "repeatCount": "練習回数",
+      "tongueTwister": "早口言葉",
+      "minimalPairs": "最小対語"
+    },
+    "achievement": {
+      "title": "言語実績",
+      "streakDays": "{n}日連続練習",
+      "wordsLearned": "{n}語習得",
+      "scenariosCompleted": "{n}シナリオ完了",
+      "grammarAccuracy": "文法正解率 {n}%",
+      "pronunciationScore": "発音スコア {n}",
+      "badges": {
+        "firstWord": "語彙デビュー",
+        "firstConversation": "初めての会話",
+        "weekStreak": "1週間継続",
+        "monthStreak": "1ヶ月継続",
+        "hundredWords": "100語マスター",
+        "fiveHundredWords": "語彙の達人",
+        "thousandWords": "語彙の巨匠",
+        "grammarMaster": "文法の達人",
+        "pronunciationPro": "発音のプロ",
+        "scenarioExplorer": "シナリオ探検家",
+        "allScenarios": "全シナリオ制覇",
+        "polyglot": "マルチリンガル"
+      }
+    },
+    "selectLanguage": "言語を選択",
+    "supportedLanguages": {
+      "en": "英語",
+      "ja": "日本語",
+      "ko": "韓国語",
+      "fr": "フランス語",
+      "es": "スペイン語",
+      "de": "ドイツ語",
+      "ru": "ロシア語",
+      "ar": "アラビア語",
+      "pt": "ポルトガル語"
+    }
+  },
+  "library": {
+    "title": "ライブラリ",
+    "subtitle": "すべてのファイルを管理",
+    "upload": {
+      "title": "ファイルアップロード",
+      "dragDrop": "ここにファイルをドラッグ＆ドロップ、またはクリックしてアップロード",
+      "supportedFormats": "対応形式：PDF、Word、Excel、PPT、画像、テキストなど",
+      "maxSize": "ファイルサイズ上限：{n}MB",
+      "uploading": "アップロード中 {n}%",
+      "uploadComplete": "アップロード完了",
+      "uploadFailed": "アップロード失敗",
+      "retryUpload": "再アップロード"
+    },
+    "fileTypes": {
+      "document": "ドキュメント",
+      "spreadsheet": "スプレッドシート",
+      "presentation": "プレゼンテーション",
+      "image": "画像",
+      "pdf": "PDF",
+      "audio": "音声",
+      "video": "動画",
+      "archive": "圧縮ファイル",
+      "other": "その他"
+    },
+    "preview": {
+      "title": "ファイルプレビュー",
+      "fullScreen": "全画面",
+      "zoomIn": "拡大",
+      "zoomOut": "縮小",
+      "rotate": "回転",
+      "download": "元ファイルをダウンロード",
+      "openInNewTab": "新しいタブで開く",
+      "pageInfo": "{n}ページ / 全{total}ページ"
+    },
+    "management": {
+      "allFiles": "すべてのファイル",
+      "recentFiles": "最近のファイル",
+      "favoriteFiles": "お気に入り",
+      "sharedFiles": "共有ファイル",
+      "trash": "ゴミ箱",
+      "storageUsed": "使用済み容量",
+      "storageTotal": "総容量",
+      "sortBy": "並べ替え",
+      "sortOptions": {
+        "nameAsc": "名前 A-Z",
+        "nameDesc": "名前 Z-A",
+        "dateDesc": "新しい順",
+        "dateAsc": "古い順",
+        "sizeDesc": "大きい順",
+        "sizeAsc": "小さい順"
+      },
+      "newFolder": "新しいフォルダ",
+      "moveTo": "移動先",
+      "fileInfo": "ファイル情報",
+      "fileSize": "ファイルサイズ",
+      "fileFormat": "ファイル形式",
+      "lastModified": "最終更新",
+      "shareWith": "共有先"
+    }
+  },
+  "profile": {
+    "title": "マイページ",
+    "subtitle": "成長の軌跡を確認",
+    "statistics": {
+      "title": "利用統計",
+      "totalChats": "チャット総数",
+      "totalFiles": "ファイル総数",
+      "totalTasks": "タスク総数",
+      "totalStudyTime": "学習時間合計",
+      "wordsLearned": "習得単語数",
+      "daysActive": "活動日数",
+      "thisWeek": "今週",
+      "thisMonth": "今月",
+      "allTime": "全期間"
+    },
+    "achievements": {
+      "title": "実績システム",
+      "totalPoints": "累計ポイント",
+      "currentLevel": "現在のレベル",
+      "nextLevel": "次のレベル",
+      "pointsToNext": "レベルアップまであと{n}ポイント",
+      "recentBadges": "最近獲得",
+      "allBadges": "すべてのバッジ",
+      "locked": "未解除",
+      "unlocked": "解除済み",
+      "badgeCategories": {
+        "usage": "利用実績",
+        "learning": "学習実績",
+        "language": "言語実績",
+        "social": "ソーシャル実績",
+        "special": "特別実績"
+      }
+    },
+    "growth": {
+      "title": "成長曲線",
+      "dailyActivity": "日々のアクティビティ",
+      "weeklySummary": "週間サマリー",
+      "monthlyReport": "月間レポート",
+      "skillRadar": "スキルレーダー",
+      "learningTrend": "学習トレンド",
+      "comparison": "前回比較"
+    },
+    "settings": {
+      "title": "パーソナライズ設定",
+      "theme": {
+        "title": "テーマ",
+        "light": "ライトモード",
+        "dark": "ダークモード",
+        "system": "システム設定に従う"
+      },
+      "language": {
+        "title": "インターフェース言語",
+        "current": "現在の言語"
+      },
+      "notifications": {
+        "title": "通知設定",
+        "pushNotifications": "プッシュ通知",
+        "emailNotifications": "メール通知",
+        "scheduleReminder": "スケジュール通知",
+        "studyReminder": "学習リマインダー",
+        "healthReminder": "健康リマインダー",
+        "marketingEmails": "マーケティングメール"
+      },
+      "privacy": {
+        "title": "プライバシー設定",
+        "dataCollection": "データ収集",
+        "analytics": "利用分析",
+        "personalizedRecommendations": "パーソナライズレコメンド"
+      },
+      "account": {
+        "title": "アカウント設定",
+        "changePassword": "パスワード変更",
+        "twoFactorAuth": "2段階認証",
+        "linkedAccounts": "連携アカウント",
+        "deleteAccount": "アカウント削除",
+        "exportData": "データエクスポート"
+      },
+      "appearance": {
+        "title": "表示設定",
+        "fontSize": "フォントサイズ",
+        "fontFamily": "フォントスタイル",
+        "language": "言語",
+        "density": "表示密度",
+        "densityOptions": {
+          "compact": "コンパクト",
+          "default": "デフォルト",
+          "comfortable": "ゆとり"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "AI チャット",
+    "newChat": "新しいチャット",
+    "history": "チャット履歴",
+    "thinking": "AIが考えています...",
+    "emptyState": {
+      "title": "新しい会話を始めましょう",
+      "subtitle": "何でも聞いてください。下の例もお試しください",
+      "examples": [
+        "ダイエット計画を立ててほしい",
+        "英語でレストランの注文をシミュレーション",
+        "ビジネスメールを書いてほしい",
+        "量子コンピューティングを説明して"
+      ]
+    },
+    "actions": {
+      "copy": "コピー",
+      "read": "読み上げ",
+      "regenerate": "再生成",
+      "stop": "停止"
+    },
+    "input": {
+      "placeholder": "メッセージを入力... (Enterで送信、Shift+Enterで改行)",
+      "voice": "音声入力",
+      "voiceListening": "聴き取っています...",
+      "voiceStop": "クリックで停止"
+    },
+    "corrections": {
+      "title": "文法修正",
+      "error": "エラー",
+      "correct": "正解",
+      "explanation": "説明"
+    },
+    "modes": {
+      "general": "一般チャット",
+      "language": "言語練習",
+      "life": "ライフアシスタント",
+      "work": "ワークアシスタント",
+      "study": "学習アシスタント"
+    },
+    "deleteConfirm": "この会話を削除してもよろしいですか？",
+    "noHistory": "チャット履歴がありません"
+  },
+  "smartLibrary": {
+    "title": "スマートライブラリ",
+    "subtitle": "AIがファイルを自動分類・整理します",
+    "upload": {
+      "title": "ファイルをアップロード",
+      "dragDrop": "ここにファイルをドラッグ、またはクリックして選択",
+      "supportedFormats": "対応：ドキュメント、画像、動画、音声、テキスト",
+      "pasteText": "テキスト内容を貼り付け",
+      "uploading": "アップロード中...",
+      "classifying": "AIが分析・分類中...",
+      "complete": "アップロード完了",
+      "failed": "アップロード失敗"
+    },
+    "directory": {
+      "newFolder": "新しいフォルダ",
+      "rename": "名前を変更",
+      "delete": "削除",
+      "moveTo": "移動先",
+      "rootDirectory": "ルートディレクトリ",
+      "uncategorized": "未分類",
+      "allFiles": "すべてのファイル"
+    },
+    "file": {
+      "preview": "プレビュー",
+      "download": "ダウンロード",
+      "delete": "削除",
+      "move": "移動",
+      "rename": "名前を変更",
+      "detail": "詳細",
+      "tags": "タグ",
+      "addTag": "タグを追加",
+      "size": "サイズ",
+      "type": "タイプ",
+      "created": "作成日時",
+      "modified": "更新日時",
+      "summary": "AI要約",
+      "noSummary": "要約はありません"
+    },
+    "classify": {
+      "title": "スマート整理",
+      "start": "整理を開始",
+      "analyzing": "ファイル内容を分析中...",
+      "matching": "最適なディレクトリをマッチング中...",
+      "complete": "整理完了",
+      "result": "{count}個のファイルを整理しました",
+      "autoClassify": "新ファイルの自動分類",
+      "confirmClassification": "確認"
+    },
+    "categories": {
+      "workDocs": "仕事文書",
+      "reports": "報告書",
+      "proposals": "提案書",
+      "meetingMaterials": "会議資料",
+      "learning": "学習資料",
+      "courseNotes": "授業ノート",
+      "papers": "論文",
+      "references": "参考資料",
+      "life": "生活資料",
+      "photos": "写真",
+      "videos": "動画",
+      "documents": "文書",
+      "projects": "プロジェクト資料",
+      "uncategorized": "未分類"
+    },
+    "view": {
+      "grid": "グリッド表示",
+      "list": "リスト表示",
+      "sortBy": "並び替え",
+      "filterBy": "フィルタ"
+    },
+    "search": {
+      "placeholder": "ファイル名、タグ、内容を検索...",
+      "noResults": "一致するファイルが見つかりません",
+      "results": "{count}件の結果"
+    },
+    "stats": {
+      "totalFiles": "合計{count}ファイル",
+      "totalSize": "合計サイズ {size}",
+      "lastOrganized": "最終整理：{time}"
+    },
+    "deleteConfirm": "{name}を削除しますか？この操作は元に戻せません。",
+    "emptyState": {
+      "title": "ライブラリは空です",
+      "subtitle": "ファイルをアップロードして整理を始めましょう",
+      "uploadButton": "最初のファイルをアップロード"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "ホーム画面に追加",
+      "subtitle": "ネイティブアプリのように使えます",
+      "button": "インストール",
+      "iosInstructions": "Safariの共有ボタンから「ホーム画面に追加」を選択",
+      "installed": "インストール済み",
+      "dismiss": "後で"
+    },
+    "offline": {
+      "title": "ネットワーク切断",
+      "subtitle": "一部の機能が利用できない可能性があります。キャッシュ済みコンテンツは引き続きアクセス可能です。"
+    }
+  },
+  "integrations": {
+    "title": "アプリ連携",
+    "subtitle": "スマホのアプリと連携してアシスタントをより強力に",
+    "system": "システム",
+    "thirdParty": "サードパーティ",
+    "connected": "接続済み",
+    "disconnected": "未接続",
+    "needsPermission": "許可が必要",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "settings": "連携設定"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "クリップボード",
+      "desc": "コピー内容を自動識別、スマート分類"
+    },
+    "camera": {
+      "name": "カメラ/QR",
+      "desc": "文字・商品・植物などを撮影認識"
+    },
+    "share": {
+      "name": "システム共有",
+      "desc": "どのアプリからでも共有、AIが自動処理"
+    },
+    "notifications": {
+      "name": "通知",
+      "desc": "スケジュール・タスク・AI提案の通知"
+    },
+    "contacts": {
+      "name": "連絡先",
+      "desc": "連絡先検索、AIがメッセージ作成"
+    },
+    "calendar": {
+      "name": "カレンダー",
+      "desc": "スケジュール同期、スマートリマインダー"
+    },
+    "maps": {
+      "name": "地図",
+      "desc": "会話内の場所をナビにジャンプ"
+    },
+    "music": {
+      "name": "音楽",
+      "desc": "会話内の曲を直接再生"
+    },
+    "translate": {
+      "name": "翻訳",
+      "desc": "外国語をワンクリック翻訳"
+    },
+    "email": {
+      "name": "メール",
+      "desc": "AIがメール作成、ワンクリック送信"
+    },
+    "notes": {
+      "name": "メモ",
+      "desc": "重要内容を自動メモ保存"
+    },
+    "health": {
+      "name": "健康データ",
+      "desc": "運動・睡眠データを読み取り、AIが健康アドバイス"
+    }
+  },
+  "clipboard": {
+    "detected": "コンテンツを検出",
+    "actions": {
+      "open": "開く",
+      "translate": "翻訳",
+      "summarize": "要約",
+      "call": "電話",
+      "save": "保存",
+      "navigate": "ナビ",
+      "search": "検索",
+      "copy": "コピー"
+    }
+  },
+  "voice": {
+    "listening": "聞いています...",
+    "processing": "処理中...",
+    "tapToSpeak": "タップして話す",
+    "fullscreen": {
+      "title": "音声アシスタント"
+    },
+    "commands": {
+      "call": "電話する",
+      "translate": "翻訳",
+      "remind": "リマインド",
+      "open": "開く",
+      "search": "検索"
+    }
+  },
+  "share": {
+    "title": "共有コンテンツを受信",
+    "processing": "AI分析中...",
+    "noContent": "他のアプリからここに共有",
+    "suggestedActions": "AIおすすめ",
+    "actions": {
+      "summarize": "要約",
+      "saveToLibrary": "ライブラリに保存",
+      "translate": "翻訳",
+      "openLink": "リンクを開く",
+      "chatAbout": "AIと話す",
+      "bookmark": "ブックマーク"
+    }
+  },
+  "notifications": {
+    "permission": "通知を許可してリマインダーを受け取る",
+    "enable": "通知を有効にする",
+    "types": {
+      "schedule": "スケジュール",
+      "todo": "タスク",
+      "practice": "練習",
+      "suggestions": "AI提案"
+    }
+  },
+  "quickActions": {
+    "title": "クイックアクション",
+    "newChat": "新規チャット",
+    "call": "電話",
+    "camera": "カメラ",
+    "voice": "音声",
+    "clipboard": "クリップボード",
+    "search": "検索"
+  },
+  "camera": {
+    "photoMode": "認識",
+    "scanMode": "スキャン",
+    "permissionDenied": "カメラアクセスを許可してください",
+    "notFound": "カメラが見つかりません",
+    "error": "カメラの起動に失敗",
+    "processing": "AI認識中...",
+    "recognitionResult": "認識結果",
+    "resultSample": "認識完了！AIが画像内の文字・物体・シーンを分析します。",
+    "askAI": "AIに聞く",
+    "retake": "撮り直し"
+  },
+  "device": {
+    "online": "オンライン",
+    "offline": "オフライン",
+    "battery": "バッテリー"
+  }
+}

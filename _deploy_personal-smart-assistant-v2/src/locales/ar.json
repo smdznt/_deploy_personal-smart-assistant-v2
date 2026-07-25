@@ -1,0 +1,1162 @@
+{
+  "_meta": {
+    "dir": "rtl"
+  },
+  "common": {
+    "buttons": {
+      "save": "حفظ",
+      "cancel": "إلغاء",
+      "delete": "حذف",
+      "edit": "تعديل",
+      "confirm": "تأكيد",
+      "search": "بحث",
+      "upload": "رفع",
+      "download": "تحميل",
+      "export": "تصدير",
+      "import": "استيراد",
+      "submit": "إرسال",
+      "reset": "إعادة تعيين",
+      "retry": "إعادة المحاولة",
+      "back": "رجوع",
+      "next": "التالي",
+      "previous": "السابق",
+      "close": "إغلاق",
+      "open": "فتح",
+      "share": "مشاركة",
+      "copy": "نسخ",
+      "paste": "لصق",
+      "selectAll": "تحديد الكل",
+      "clearAll": "مسح الكل",
+      "add": "إضافة",
+      "remove": "إزالة",
+      "more": "المزيد",
+      "less": "أقل",
+      "refresh": "تحديث",
+      "preview": "معاينة",
+      "send": "إرسال",
+      "start": "بدء",
+      "stop": "إيقاف",
+      "pause": "إيقاف مؤقت",
+      "resume": "استئناف",
+      "done": "تم",
+      "apply": "تطبيق",
+      "filter": "تصفية",
+      "sort": "ترتيب",
+      "rename": "إعادة تسمية",
+      "move": "نقل",
+      "archive": "أرشفة",
+      "unarchive": "إلغاء الأرشفة",
+      "pin": "تثبيت",
+      "unpin": "إلغاء التثبيت"
+    },
+    "labels": {
+      "name": "الاسم",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "category": "الفئة",
+      "description": "الوصف",
+      "title": "العنوان",
+      "content": "المحتوى",
+      "type": "النوع",
+      "status": "الحالة",
+      "priority": "الأولوية",
+      "tag": "وسم",
+      "tags": "الوسوم",
+      "language": "اللغة",
+      "region": "المنطقة",
+      "amount": "المبلغ",
+      "quantity": "الكمية",
+      "note": "ملاحظة",
+      "remark": "ملاحظة",
+      "address": "العنوان",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "username": "اسم المستخدم",
+      "startTime": "وقت البدء",
+      "endTime": "وقت الانتهاء",
+      "startDate": "تاريخ البدء",
+      "endDate": "تاريخ الانتهاء",
+      "dueDate": "تاريخ الاستحقاق",
+      "createdAt": "تاريخ الإنشاء",
+      "updatedAt": "تاريخ التحديث",
+      "version": "الإصدار",
+      "audio": "صوت",
+      "text": "نص",
+      "other": "أخرى",
+      "all": "الكل",
+      "Actions": "إجراءات",
+      "videoNotSupported": "متصفحك لا يدعم تشغيل الفيديو",
+      "audioNotSupported": "متصفحك لا يدعم تشغيل الصوت"
+    },
+    "status": {
+      "loading": "جاري التحميل...",
+      "success": "تمت العملية بنجاح",
+      "failed": "فشلت العملية",
+      "noData": "لا توجد بيانات",
+      "saving": "جاري الحفظ...",
+      "processing": "جاري المعالجة...",
+      "networkError": "خطأ في الشبكة. يرجى التحقق من الاتصال.",
+      "timeout": "انتهت مهلة الطلب. يرجى المحاولة مرة أخرى.",
+      "serverError": "خطأ في الخادم. يرجى المحاولة لاحقاً.",
+      "permissionDenied": "تم رفض الإذن",
+      "notFound": "لم يتم العثور على المحتوى",
+      "unknownError": "خطأ غير معروف",
+      "copied": "تم النسخ إلى الحافظة",
+      "deleted": "تم الحذف",
+      "saved": "تم الحفظ",
+      "uploaded": "تم الرفع بنجاح",
+      "downloaded": "اكتمل التحميل",
+      "exported": "تم التصدير بنجاح"
+    },
+    "empty": {
+      "noData": "لا توجد بيانات",
+      "noResults": "لم يتم العثور على نتائج مطابقة",
+      "noMessages": "لا توجد رسائل",
+      "noFiles": "لا توجد ملفات",
+      "noTasks": "لا توجد مهام",
+      "noEvents": "لا توجد أحداث",
+      "noNotes": "لا توجد ملاحظات",
+      "noFavorites": "لا توجد مفضلات",
+      "noHistory": "لا يوجد سجل",
+      "noSearchResults": "لم يتم العثور على نتائج. جرّب كلمات مفتاحية أخرى.",
+      "noNotifications": "لا توجد إشعارات",
+      "emptyInbox": "صندوق الوارد فارغ",
+      "firstItem": "لا يوجد شيء بعد. انقر للبدء!"
+    },
+    "errors": {
+      "required": "هذا الحقل مطلوب",
+      "invalidFormat": "تنسيق غير صالح",
+      "tooShort": "قصير جداً",
+      "tooLong": "طويل جداً",
+      "invalidEmail": "يرجى إدخال بريد إلكتروني صالح",
+      "invalidPhone": "يرجى إدخال رقم هاتف صالح",
+      "invalidUrl": "يرجى إدخال رابط صالح",
+      "fileTooLarge": "الملف كبير جداً. يرجى رفع ملف أصغر.",
+      "unsupportedFormat": "تنسيق ملف غير مدعوم",
+      "uploadFailed": "فشل الرفع. يرجى المحاولة مرة أخرى.",
+      "downloadFailed": "فشل التحميل. يرجى المحاولة مرة أخرى.",
+      "deleteConfirm": "هل أنت متأكد؟ لا يمكن التراجع عن هذا الإجراء.",
+      "unsavedChanges": "لديك تغييرات غير محفوظة. هل تريد المغادرة؟",
+      "sessionExpired": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+      "loginRequired": "يرجى تسجيل الدخول أولاً"
+    },
+    "units": {
+      "day": "يوم",
+      "days": "أيام",
+      "hour": "ساعة",
+      "hours": "ساعات",
+      "minute": "دقيقة",
+      "minutes": "دقائق",
+      "second": "ثانية",
+      "seconds": "ثوانٍ",
+      "week": "أسبوع",
+      "month": "شهر",
+      "year": "سنة",
+      "item": "عنصر",
+      "items": "عناصر",
+      "file": "ملفات",
+      "word": "كلمة",
+      "words": "كلمات",
+      "page": "صفحة",
+      "pages": "صفحات"
+    },
+    "timeAgo": {
+      "justNow": "الآن",
+      "minutesAgo": "قبل {n} دقيقة",
+      "hoursAgo": "قبل {n} ساعة",
+      "daysAgo": "قبل {n} يوم",
+      "weeksAgo": "قبل {n} أسبوع",
+      "monthsAgo": "قبل {n} شهر",
+      "yearsAgo": "قبل {n} سنة"
+    }
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "life": "مساعد الحياة",
+    "work": "مساعد العمل",
+    "study": "مساعد الدراسة",
+    "language": "تدريب اللغات",
+    "library": "المكتبة",
+    "profile": "صفحتي",
+    "settings": "الإعدادات",
+    "integrations": "التكاملات",
+    "phone": "مكالمة الذكاء"
+  },
+  "home": {
+    "title": "محادثة ذكية",
+    "subtitle": "مساعدك بالذكاء الاصطناعي، دائماً في خدمتك",
+    "inputPlaceholder": "اكتب سؤالك أو طلبك...",
+    "quickActions": "إجراءات سريعة",
+    "recentChats": "المحادثات الأخيرة",
+    "suggestedQuestions": "ربما تريد أن تسأل",
+    "newChat": "محادثة جديدة",
+    "clearChat": "مسح المحادثة",
+    "chatHistory": "سجل المحادثات",
+    "typingIndicator": "الذكاء الاصطناعي يفكر...",
+    "welcome": {
+      "title": "مرحباً! كيف يمكنني مساعدتك؟",
+      "subtitle": "يمكنني مساعدتك في المهام اليومية والإجابة على الأسئلة وإنشاء المحتوى والمزيد",
+      "features": [
+        "محادثة ذكية",
+        "مساعد الحياة",
+        "كفاءة العمل",
+        "دعم الدراسة"
+      ]
+    },
+    "voiceInput": "إدخال صوتي",
+    "imageInput": "التعرف على الصور",
+    "fileInput": "رفع ملف",
+    "regenerate": "إعادة التوليد",
+    "stopGenerating": "إيقاف التوليد",
+    "copyResponse": "نسخ الرد",
+    "shareResponse": "مشاركة الرد"
+  },
+  "life": {
+    "title": "مساعد الحياة",
+    "subtitle": "اجعل حياتك أسهل",
+    "food": {
+      "title": "توصيات الطعام",
+      "searchPlaceholder": "ابحث عن طعام، مطاعم...",
+      "recommend": "اختيارات اليوم",
+      "nearby": "طعام قريب",
+      "categories": "فئات الطعام",
+      "recipe": "وصفة",
+      "nutrition": "معلومات غذائية",
+      "ingredients": "المكونات",
+      "steps": "خطوات التحضير",
+      "cookingTime": "وقت الطهي",
+      "difficulty": "الصعوبة",
+      "servings": "الحصص"
+    },
+    "health": {
+      "title": "إدارة الصحة",
+      "weight": "سجل الوزن",
+      "exercise": "سجل التمارين",
+      "sleep": "سجل النوم",
+      "water": "تذكير بشرب الماء",
+      "mood": "سجل المزاج",
+      "bmi": "مؤشر كتلة الجسم",
+      "healthTips": "نصائح صحية",
+      "dailyGoal": "الهدف اليومي",
+      "healthReport": "تقرير الصحة",
+      "addRecord": "إضافة سجل",
+      "currentWeight": "الوزن الحالي",
+      "targetWeight": "الوزن المستهدف",
+      "stepsCount": "الخطوات",
+      "calories": "السعرات الحرارية"
+    },
+    "schedule": {
+      "title": "إدارة المواعيد",
+      "today": "اليوم",
+      "tomorrow": "غداً",
+      "thisWeek": "هذا الأسبوع",
+      "thisMonth": "هذا الشهر",
+      "addEvent": "إضافة حدث",
+      "editEvent": "تعديل الحدث",
+      "eventTitle": "عنوان الحدث",
+      "location": "المكان",
+      "reminder": "تذكير",
+      "repeat": "تكرار",
+      "allDay": "طوال اليوم",
+      "noEvents": "لا توجد أحداث اليوم",
+      "upcoming": "قادمة",
+      "completed": "مكتملة",
+      "reminderOptions": {
+        "none": "بدون تذكير",
+        "atTime": "عند بدء الحدث",
+        "5min": "قبل 5 دقائق",
+        "15min": "قبل 15 دقيقة",
+        "30min": "قبل 30 دقيقة",
+        "1hour": "قبل ساعة",
+        "1day": "قبل يوم"
+      },
+      "repeatOptions": {
+        "none": "بدون تكرار",
+        "daily": "يومياً",
+        "weekly": "أسبوعياً",
+        "monthly": "شهرياً",
+        "yearly": "سنوياً"
+      }
+    },
+    "finance": {
+      "title": "دفتر الحسابات",
+      "income": "دخل",
+      "expense": "مصروف",
+      "balance": "الرصيد",
+      "addTransaction": "إضافة معاملة",
+      "totalIncome": "إجمالي الدخل",
+      "totalExpense": "إجمالي المصروفات",
+      "monthlyBudget": "الميزانية الشهرية",
+      "budgetRemaining": "الميزانية المتبقية",
+      "categories": {
+        "food": "طعام",
+        "transport": "مواصلات",
+        "shopping": "تسوق",
+        "entertainment": "ترفيه",
+        "housing": "سكن",
+        "medical": "صحة",
+        "education": "تعليم",
+        "salary": "راتب",
+        "bonus": "مكافأة",
+        "investment": "استثمار",
+        "other": "أخرى"
+      },
+      "statistics": "إحصائيات",
+      "trend": "الاتجاه",
+      "exportReport": "تصدير التقرير",
+      "budgetAlert": "تنبيه الميزانية"
+    },
+    "weather": {
+      "title": "الطقس",
+      "currentTemp": "درجة الحرارة الحالية",
+      "feelsLike": "الإحساس بالحرارة",
+      "humidity": "الرطوبة",
+      "wind": "الرياح",
+      "uvIndex": "مؤشر الأشعة فوق البنفسجية",
+      "visibility": "الرؤية",
+      "sunrise": "شروق الشمس",
+      "sunset": "غروب الشمس",
+      "forecast": "توقعات الطقس",
+      "todayForecast": "طقس اليوم",
+      "weeklyForecast": "توقعات الأسبوع",
+      "airQuality": "جودة الهواء",
+      "dressAdvice": "نصائح اللباس",
+      "addCity": "إضافة مدينة",
+      "searchCity": "البحث عن مدينة",
+      "weatherConditions": {
+        "sunny": "مشمس",
+        "cloudy": "غائم",
+        "overcast": "غائم تماماً",
+        "lightRain": "مطر خفيف",
+        "heavyRain": "مطر غزير",
+        "snow": "ثلج",
+        "fog": "ضباب",
+        "thunder": "عاصفة رعدية",
+        "windy": "عاصف"
+      }
+    },
+    "shopping": {
+      "title": "قائمة التسوق",
+      "add": "إضافة عنصر",
+      "edit": "تعديل العنصر",
+      "checked": "تم شراؤه",
+      "unchecked": "للشراء",
+      "clearChecked": "مسح المشتريات",
+      "shareList": "مشاركة القائمة",
+      "itemName": "اسم العنصر",
+      "estimatedPrice": "السعر المتوقع",
+      "total": "الإجمالي",
+      "sortOptions": {
+        "name": "حسب الاسم",
+        "price": "حسب السعر",
+        "date": "حسب تاريخ الإضافة",
+        "priority": "حسب الأولوية"
+      }
+    }
+  },
+  "work": {
+    "title": "مساعد العمل",
+    "subtitle": "عزز إنتاجيتك",
+    "document": {
+      "title": "كتابة المستندات",
+      "newDocument": "مستند جديد",
+      "templates": "القوالب",
+      "recentDocs": "المستندات الأخيرة",
+      "wordCount": "عدد الكلمات",
+      "aiWriting": "الكتابة بالذكاء الاصطناعي",
+      "outline": "المخطط",
+      "draft": "مسودة",
+      "finalVersion": "النسخة النهائية",
+      "revision": "مراجعة",
+      "documentTypes": {
+        "report": "تقرير",
+        "proposal": "اقتراح",
+        "summary": "ملخص",
+        "email": "بريد إلكتروني",
+        "article": "مقال",
+        "resume": "سيرة ذاتية",
+        "letter": "رسالة",
+        "plan": "خطة"
+      }
+    },
+    "data": {
+      "title": "تحليل البيانات",
+      "uploadData": "رفع البيانات",
+      "analyze": "بدء التحليل",
+      "chart": "رسم بياني",
+      "table": "جدول",
+      "summary": "نظرة عامة على البيانات",
+      "insights": "رؤى البيانات",
+      "exportChart": "تصدير الرسم البياني",
+      "dataSource": "مصدر البيانات",
+      "analysisType": {
+        "descriptive": "تحليل وصفي",
+        "comparative": "تحليل مقارن",
+        "trend": "تحليل الاتجاهات",
+        "distribution": "تحليل التوزيع",
+        "correlation": "تحليل الارتباط"
+      }
+    },
+    "brainstorm": {
+      "title": "عصف ذهني",
+      "newSession": "جلسة جديدة",
+      "ideas": "أفكار",
+      "addIdea": "إضافة فكرة",
+      "vote": "تصويت",
+      "group": "تجميع",
+      "mindMap": "خريطة ذهنية",
+      "randomPrompt": "إلهام عشوائي",
+      "aiSuggest": "اقتراحات الذكاء الاصطناعي",
+      "saveAs": "حفظ باسم"
+    },
+    "project": {
+      "title": "إدارة المشاريع",
+      "newProject": "مشروع جديد",
+      "projectName": "اسم المشروع",
+      "members": "الأعضاء",
+      "deadline": "الموعد النهائي",
+      "progress": "التقدم",
+      "tasks": "المهام",
+      "addTask": "إضافة مهمة",
+      "taskStatus": {
+        "todo": "قيد الانتظار",
+        "inProgress": "قيد التنفيذ",
+        "review": "قيد المراجعة",
+        "done": "مكتمل",
+        "blocked": "محظور"
+      },
+      "kanban": "كانبان",
+      "list": "قائمة",
+      "timeline": "الجدول الزمني",
+      "addMember": "إضافة عضو",
+      "assignee": "المسؤول",
+      "assignTo": "تعيين لـ"
+    },
+    "knowledge": {
+      "title": "البحث في المعرفة",
+      "searchPlaceholder": "ابحث في قاعدة المعرفة...",
+      "categories": "الفئات",
+      "recentSearches": "عمليات البحث الأخيرة",
+      "relatedResults": "نتائج ذات صلة",
+      "bookmark": "إشارة مرجعية",
+      "bookmarked": "معلّم",
+      "source": "المصدر",
+      "relevance": "الصلة"
+    },
+    "email_assistant": {
+      "title": "مساعد البريد",
+      "compose": "إنشاء",
+      "inbox": "صندوق الوارد",
+      "sent": "المرسلة",
+      "drafts": "المسودات",
+      "trash": "سلة المهملات",
+      "subject": "الموضوع",
+      "recipient": "المستلم",
+      "cc": "نسخة",
+      "bcc": "نسخة مخفية",
+      "attachment": "مرفق",
+      "addAttachment": "إضافة مرفق",
+      "aiReply": "اقتراح رد بالذكاء الاصطناعي",
+      "aiPolish": "تحسين بالذكاء الاصطناعي",
+      "markRead": "تحديد كمقروء",
+      "markUnread": "تحديد كغير مقروء",
+      "replyAll": "الرد على الكل",
+      "forward": "إعادة توجيه"
+    },
+    "meeting": {
+      "title": "محضر الاجتماع",
+      "newMeeting": "اجتماع جديد",
+      "meetingTitle": "عنوان الاجتماع",
+      "participants": "المشاركون",
+      "dateTime": "التاريخ والوقت",
+      "duration": "المدة",
+      "transcribe": "تفريغ",
+      "transcribing": "جاري التفريغ...",
+      "transcribeComplete": "اكتمل التفريغ",
+      "summary": "ملخص الاجتماع",
+      "actionItems": "إجراءات المتابعة",
+      "decisions": "القرارات",
+      "keyPoints": "النقاط الرئيسية",
+      "exportFormat": {
+        "text": "نص عادي",
+        "pdf": "مستند PDF",
+        "word": "مستند Word",
+        "markdown": "Markdown"
+      },
+      "aiSummary": "ملخص ذكي بالذكاء الاصطناعي",
+      "generateMinutes": "إنشاء المحضر",
+      "audioUpload": "رفع التسجيل الصوتي",
+      "realTimeNote": "ملاحظات فورية",
+      "meetingTemplates": {
+        "standup": "اجتماع وقوف",
+        "review": "مراجعة",
+        "planning": "تخطيط",
+        "retrospective": "استرجاع",
+        "oneOnOne": "لقاء فردي",
+        "general": "اجتماع عام"
+      }
+    }
+  },
+  "study": {
+    "title": "مساعد الدراسة",
+    "subtitle": "ادرس بذكاء أكبر",
+    "qa": {
+      "title": "أسئلة وأجوبة",
+      "askPlaceholder": "اكتب سؤالك...",
+      "relatedQuestions": "أسئلة ذات صلة",
+      "explanation": "شرح مفصل",
+      "examples": "أمثلة",
+      "source": "المراجع"
+    },
+    "reading": {
+      "title": "فهم المقروء",
+      "uploadText": "رفع نص",
+      "pasteText": "لصق نص",
+      "generateQuestions": "توليد أسئلة",
+      "readingLevel": "مستوى القراءة",
+      "wordCount": "عدد الكلمات",
+      "readingTime": "الوقت المتوقع للقراءة",
+      "highlight": "تمييز",
+      "annotation": "تعليق",
+      "comprehension": "مستوى الفهم",
+      "difficultyLevels": {
+        "easy": "سهل",
+        "medium": "متوسط",
+        "hard": "صعب",
+        "expert": "خبير"
+      }
+    },
+    "writing": {
+      "title": "مساعدة في الكتابة",
+      "topic": "موضوع الكتابة",
+      "outline": "توليد مخطط",
+      "draft": "مسودة",
+      "polish": "تنقيح",
+      "grammarCheck": "تدقيق نحوي",
+      "styleCheck": "فحص الأسلوب",
+      "plagiarismCheck": "كشف الانتحال",
+      "wordLimit": "حد الكلمات",
+      "writingTypes": {
+        "essay": "مقال",
+        "creative": "كتابة إبداعية",
+        "academic": "كتابة أكاديمية",
+        "business": "كتابة تجارية"
+      }
+    },
+    "flashcard": {
+      "title": "بطاقات الدراسة",
+      "newDeck": "مجموعة جديدة",
+      "deckName": "اسم المجموعة",
+      "addCard": "إضافة بطاقة",
+      "front": "الوجه الأمامي",
+      "back": "الوجه الخلفي",
+      "review": "مراجعة",
+      "shuffle": "خلط",
+      "dueCards": "بطاقات مستحقة",
+      "newCards": "بطاقات جديدة",
+      "learned": "تم تعلمها",
+      "spacedRepetition": "التكرار المتباعد",
+      "masteryLevel": "مستوى الإتقان"
+    },
+    "goals": {
+      "title": "إدارة الأهداف",
+      "newGoal": "هدف جديد",
+      "goalName": "اسم الهدف",
+      "deadline": "الموعد النهائي",
+      "milestones": "مراحل",
+      "addMilestone": "إضافة مرحلة",
+      "progress": "التقدم",
+      "streak": "أيام متتالية",
+      "completionRate": "معدل الإنجاز",
+      "goalTypes": {
+        "daily": "هدف يومي",
+        "weekly": "هدف أسبوعي",
+        "monthly": "هدف شهري",
+        "custom": "مخصص"
+      },
+      "motivationalQuotes": [
+        "المثابرة تقود إلى النصر!",
+        "تقدم صغير كل يوم",
+        "التعلم لا ينتهي",
+        "المعرفة قوة"
+      ]
+    }
+  },
+  "language": {
+    "title": "تدريب اللغات",
+    "subtitle": "أتقن لغة جديدة بسهولة",
+    "freeTalk": {
+      "title": "محادثة حرة",
+      "description": "تحدث بحرية مع الذكاء الاصطناعي لتدريب المحادثة",
+      "startConversation": "بدء المحادثة",
+      "topic": "موضوع المحادثة",
+      "difficulty": "الصعوبة"
+    },
+    "scenario": {
+      "title": "محاكاة المواقف",
+      "description": "تدرب على المحادثات في مواقف من الحياة الواقعية",
+      "scenarios": {
+        "restaurant": "الطلب في المطعم",
+        "airport": "إنهاء إجراءات المطار",
+        "businessMeeting": "اجتماع عمل",
+        "askingDirections": "السؤال عن الاتجاهات",
+        "hotelCheckIn": "تسجيل الفندق",
+        "bargaining": "المساومة",
+        "doctorVisit": "زيارة الطبيب",
+        "phoneAppointment": "حجز هاتف"
+      },
+      "scenarioDescription": {
+        "restaurant": "محاكاة الطلب في المطعم وتعلم التعبيرات المتعلقة بالطعام",
+        "airport": "محاكاة إجراءات المطار وتعلم عبارات السفر",
+        "businessMeeting": "محاكاة اجتماع عمل وتعلم لغة الأعمال",
+        "askingDirections": "محاكاة السؤال عن الاتجاهات وتعلم تعبيرات التوجيه",
+        "hotelCheckIn": "محاكاة تسجيل الفندق وتعلم عبارات الإقامة",
+        "bargaining": "محاكاة المساومة في المتجر وتعلم لغة التسوق",
+        "doctorVisit": "محاكاة زيارة الطبيب وتعلم المفردات الطبية",
+        "phoneAppointment": "محاكاة الحجز الهاتفي وتعلم مهارات التواصل الهاتفي"
+      },
+      "selectRole": "اختر الدور",
+      "yourRole": "دورك",
+      "aiRole": "دور الذكاء الاصطناعي",
+      "startScenario": "بدء الموقف",
+      "endScenario": "إنهاء الموقف"
+    },
+    "grammar": {
+      "title": "تصحيح القواعد",
+      "description": "أدخل النص ودع الذكاء الاصطناعي يصحح الأخطاء النحوية",
+      "inputPlaceholder": "أدخل أو الصق النص المراد فحصه...",
+      "checkGrammar": "فحص القواعد",
+      "errorsFound": "تم العثور على {n} خطأ(أخطاء) نحوية",
+      "noErrors": "ممتاز! لم يتم العثور على أخطاء نحوية",
+      "correction": "التصحيح",
+      "explanation": "الشرح",
+      "originalText": "النص الأصلي",
+      "correctedText": "النص المصحح"
+    },
+    "vocabulary": {
+      "title": "توسيع المفردات",
+      "description": "تعلم كلمات جديدة بشكل منهجي ووسّع مفرداتك",
+      "wordOfTheDay": "كلمة اليوم",
+      "wordList": "قائمة الكلمات",
+      "addWord": "إضافة كلمة",
+      "wordBook": "دفتر المفردات",
+      "wordMeaning": "المعنى",
+      "exampleSentence": "جملة مثال",
+      "synonyms": "المرادفات",
+      "antonyms": "المتضادات",
+      "pronunciation": "النطق",
+      "wordOrigin": "أصل الكلمة",
+      "wordFrequency": "تكرار الاستخدام",
+      "themes": {
+        "daily": "تعبيرات يومية",
+        "travel": "عبارات السفر",
+        "business": "لغة الأعمال",
+        "academic": "مصطلحات أكاديمية",
+        "technology": "مصطلحات تقنية",
+        "food": "مفردات الطعام",
+        "emotions": "تعبيرات المشاعر"
+      }
+    },
+    "level": {
+      "title": "تدريب حسب المستوى",
+      "description": "اختر المستوى المناسب لمستواك",
+      "levels": {
+        "beginner": "مبتدئ",
+        "intermediate": "متوسط",
+        "advanced": "متقدم"
+      },
+      "levelDescription": {
+        "beginner": "مفردات أساسية وجمل بسيطة للمبتدئين تماماً",
+        "intermediate": "محادثات يومية وتعبيرات شائعة للمت learners الذين لديهم أساس",
+        "advanced": "مناقشات مواضيع معقدة ومفردات مهنية للمتعلمين المتقدمين"
+      },
+      "selectLevel": "اختر المستوى",
+      "currentLevel": "المستوى الحالي",
+      "upgradeLevel": "ترقية المستوى"
+    },
+    "pronunciation": {
+      "title": "تدريب النطق",
+      "description": "تدرب على النطق الصحيح وحسّن مهارات التحدث",
+      "record": "تسجيل",
+      "playback": "تشغيل",
+      "compare": "مقارنة",
+      "standardPronunciation": "النطق القياسي",
+      "yourPronunciation": "نطقك",
+      "score": "درجة النطق",
+      "feedback": "ملاحظات",
+      "repeatCount": "عدد المحاولات",
+      "tongueTwister": "ألعاب اللسان",
+      "minimalPairs": "الأزواج الدنيا"
+    },
+    "achievement": {
+      "title": "إنجازات اللغة",
+      "streakDays": "سلسلة {n} يوم",
+      "wordsLearned": "تم تعلم {n} كلمة",
+      "scenariosCompleted": "تم إكمال {n} موقف",
+      "grammarAccuracy": "دقة القواعد: {n}%",
+      "pronunciationScore": "درجة النطق: {n}",
+      "badges": {
+        "firstWord": "الكلمة الأولى",
+        "firstConversation": "المحادثة الأولى",
+        "weekStreak": "أسبوع متواصل",
+        "monthStreak": "شهر متواصل",
+        "hundredWords": "مائة كلمة",
+        "fiveHundredWords": "خبير المفردات",
+        "thousandWords": "سيد المفردات",
+        "grammarMaster": "سيد القواعد",
+        "pronunciationPro": "محترف النطق",
+        "scenarioExplorer": "مستكشف المواقف",
+        "allScenarios": "إكمال جميع المواقف",
+        "polyglot": "متعدد اللغات"
+      }
+    },
+    "selectLanguage": "اختر اللغة",
+    "supportedLanguages": {
+      "en": "الإنجليزية",
+      "ja": "اليابانية",
+      "ko": "الكورية",
+      "fr": "الفرنسية",
+      "es": "الإسبانية",
+      "de": "الألمانية",
+      "ru": "الروسية",
+      "ar": "العربية",
+      "pt": "البرتغالية"
+    }
+  },
+  "library": {
+    "title": "المكتبة",
+    "subtitle": "إدارة جميع ملفاتك",
+    "upload": {
+      "title": "رفع الملفات",
+      "dragDrop": "اسحب وأفلت الملفات هنا، أو انقر للرفع",
+      "supportedFormats": "التنسيقات المدعومة: PDF، Word، Excel، PPT، صور، نصوص، إلخ.",
+      "maxSize": "الحد الأقصى لحجم الملف: {n} ميغابايت",
+      "uploading": "جاري الرفع {n}%",
+      "uploadComplete": "اكتمل الرفع",
+      "uploadFailed": "فشل الرفع",
+      "retryUpload": "إعادة الرفع"
+    },
+    "fileTypes": {
+      "document": "مستند",
+      "spreadsheet": "جدول بيانات",
+      "presentation": "عرض تقديمي",
+      "image": "صورة",
+      "pdf": "PDF",
+      "audio": "صوت",
+      "video": "فيديو",
+      "archive": "أرشيف",
+      "other": "أخرى"
+    },
+    "preview": {
+      "title": "معاينة الملف",
+      "fullScreen": "ملء الشاشة",
+      "zoomIn": "تكبير",
+      "zoomOut": "تصغير",
+      "rotate": "تدوير",
+      "download": "تحميل الأصلي",
+      "openInNewTab": "فتح في علامة تبويب جديدة",
+      "pageInfo": "صفحة {n} من {total}"
+    },
+    "management": {
+      "allFiles": "جميع الملفات",
+      "recentFiles": "الملفات الأخيرة",
+      "favoriteFiles": "المفضلة",
+      "sharedFiles": "ملفات مشتركة",
+      "trash": "سلة المهملات",
+      "storageUsed": "المساحة المستخدمة",
+      "storageTotal": "المساحة الإجمالية",
+      "sortBy": "ترتيب حسب",
+      "sortOptions": {
+        "nameAsc": "الاسم أ-ي",
+        "nameDesc": "الاسم ي-أ",
+        "dateDesc": "الأحدث أولاً",
+        "dateAsc": "الأقدم أولاً",
+        "sizeDesc": "الأكبر أولاً",
+        "sizeAsc": "الأصغر أولاً"
+      },
+      "newFolder": "مجلد جديد",
+      "moveTo": "نقل إلى",
+      "fileInfo": "معلومات الملف",
+      "fileSize": "حجم الملف",
+      "fileFormat": "تنسيق الملف",
+      "lastModified": "آخر تعديل",
+      "shareWith": "مشاركة مع"
+    }
+  },
+  "profile": {
+    "title": "صفحتي",
+    "subtitle": "تتبع مسيرة تطورك",
+    "statistics": {
+      "title": "إحصائيات الاستخدام",
+      "totalChats": "إجمالي المحادثات",
+      "totalFiles": "إجمالي الملفات",
+      "totalTasks": "إجمالي المهام",
+      "totalStudyTime": "إجمالي وقت الدراسة",
+      "wordsLearned": "كلمات تم تعلمها",
+      "daysActive": "أيام نشطة",
+      "thisWeek": "هذا الأسبوع",
+      "thisMonth": "هذا الشهر",
+      "allTime": "الكل"
+    },
+    "achievements": {
+      "title": "نظام الإنجازات",
+      "totalPoints": "إجمالي النقاط",
+      "currentLevel": "المستوى الحالي",
+      "nextLevel": "المستوى التالي",
+      "pointsToNext": "{n} نقطة للمستوى التالي",
+      "recentBadges": "الأوسمة الأخيرة",
+      "allBadges": "جميع الأوسمة",
+      "locked": "مقفل",
+      "unlocked": "مفتوح",
+      "badgeCategories": {
+        "usage": "استخدام",
+        "learning": "تعلم",
+        "language": "لغة",
+        "social": "اجتماعي",
+        "special": "خاص"
+      }
+    },
+    "growth": {
+      "title": "منحنى النمو",
+      "dailyActivity": "النشاط اليومي",
+      "weeklySummary": "ملخص أسبوعي",
+      "monthlyReport": "تقرير شهري",
+      "skillRadar": "رادار المهارات",
+      "learningTrend": "اتجاه التعلم",
+      "comparison": "مقارنة مع الفترة السابقة"
+    },
+    "settings": {
+      "title": "الإعدادات الشخصية",
+      "theme": {
+        "title": "السمة",
+        "light": "الوضع الفاتح",
+        "dark": "الوضع الداكن",
+        "system": "حسب النظام"
+      },
+      "language": {
+        "title": "لغة الواجهة",
+        "current": "اللغة الحالية"
+      },
+      "notifications": {
+        "title": "الإشعارات",
+        "pushNotifications": "إشعارات فورية",
+        "emailNotifications": "إشعارات بالبريد",
+        "scheduleReminder": "تذكيرات المواعيد",
+        "studyReminder": "تذكيرات الدراسة",
+        "healthReminder": "تذكيرات صحية",
+        "marketingEmails": "رسائل تسويقية"
+      },
+      "privacy": {
+        "title": "الخصوصية",
+        "dataCollection": "جمع البيانات",
+        "analytics": "تحليلات الاستخدام",
+        "personalizedRecommendations": "توصيات مخصصة"
+      },
+      "account": {
+        "title": "إعدادات الحساب",
+        "changePassword": "تغيير كلمة المرور",
+        "twoFactorAuth": "التحقق بخطوتين",
+        "linkedAccounts": "الحسابات المرتبطة",
+        "deleteAccount": "حذف الحساب",
+        "exportData": "تصدير البيانات"
+      },
+      "appearance": {
+        "title": "المظهر",
+        "fontSize": "حجم الخط",
+        "fontFamily": "نمط الخط",
+        "language": "اللغة",
+        "density": "كثافة العرض",
+        "densityOptions": {
+          "compact": "مضغوط",
+          "default": "افتراضي",
+          "comfortable": "مريح"
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "محادثة الذكاء الاصطناعي",
+    "newChat": "محادثة جديدة",
+    "history": "سجل المحادثات",
+    "thinking": "الذكاء الاصطناعي يفكر...",
+    "emptyState": {
+      "title": "ابدأ محادثة جديدة",
+      "subtitle": "اسألني أي شيء أو جرب هذه الأمثلة",
+      "examples": [
+        "ساعدني في وضع خطة لإنقاص الوزن",
+        "حاكي طلب الطعام في مطعم بالإنجليزية",
+        "ساعدني في كتابة بريد إلكتروني تجاري",
+        "اشرح الحوسبة الكمية"
+      ]
+    },
+    "actions": {
+      "copy": "نسخ",
+      "read": "قراءة بصوت عالٍ",
+      "regenerate": "إعادة التوليد",
+      "stop": "إيقاف"
+    },
+    "input": {
+      "placeholder": "اكتب رسالة... (Enter للإرسال، Shift+Enter لسطر جديد)",
+      "voice": "إدخال صوتي",
+      "voiceListening": "جارٍ الاستماع...",
+      "voiceStop": "انقر للإيقاف"
+    },
+    "corrections": {
+      "title": "تصحيح القواعد",
+      "error": "خطأ",
+      "correct": "صحيح",
+      "explanation": "شرح"
+    },
+    "modes": {
+      "general": "محادثة عامة",
+      "language": "ممارسة اللغة",
+      "life": "مساعد الحياة",
+      "work": "مساعد العمل",
+      "study": "مساعد الدراسة"
+    },
+    "deleteConfirm": "هل أنت متأكد من حذف هذه المحادثة؟",
+    "noHistory": "لا يوجد سجل محادثات"
+  },
+  "smartLibrary": {
+    "title": "المكتبة الذكية",
+    "subtitle": "الذكاء الاصطناعي يصنف وينظم ملفاتك تلقائياً",
+    "upload": {
+      "title": "رفع ملفات",
+      "dragDrop": "اسحب الملفات هنا أو انقر للاختيار",
+      "supportedFormats": "مدعوم: مستندات، صور، فيديوهات، صوت، نص",
+      "pasteText": "لصق محتوى نصي",
+      "uploading": "جاري الرفع...",
+      "classifying": "الذكاء الاصطناعي يحلل ويصنف...",
+      "complete": "اكتمل الرفع",
+      "failed": "فشل الرفع"
+    },
+    "directory": {
+      "newFolder": "مجلد جديد",
+      "rename": "إعادة تسمية",
+      "delete": "حذف",
+      "moveTo": "نقل إلى",
+      "rootDirectory": "الدليل الجذر",
+      "uncategorized": "غير مصنف",
+      "allFiles": "جميع الملفات"
+    },
+    "file": {
+      "preview": "معاينة",
+      "download": "تحميل",
+      "delete": "حذف",
+      "move": "نقل",
+      "rename": "إعادة تسمية",
+      "detail": "تفاصيل",
+      "tags": "علامات",
+      "addTag": "إضافة علامة",
+      "size": "الحجم",
+      "type": "النوع",
+      "created": "تاريخ الإنشاء",
+      "modified": "تاريخ التعديل",
+      "summary": "ملخص الذكاء الاصطناعي",
+      "noSummary": "لا يوجد ملخص"
+    },
+    "classify": {
+      "title": "تنظيم ذكي",
+      "start": "بدء التنظيم",
+      "analyzing": "جاري تحليل محتوى الملفات...",
+      "matching": "جاري مطابقة أفضل دليل...",
+      "complete": "اكتمل التنظيم",
+      "result": "تم تنظيم {count} ملف",
+      "autoClassify": "تصنيف تلقائي للملفات الجديدة",
+      "confirmClassification": "تأكيد"
+    },
+    "categories": {
+      "workDocs": "مستندات العمل",
+      "reports": "تقارير",
+      "proposals": "مقترحات",
+      "meetingMaterials": "مواد الاجتماعات",
+      "learning": "مواد تعليمية",
+      "courseNotes": "ملاحظات الدورات",
+      "papers": "أوراق بحثية",
+      "references": "مراجع",
+      "life": "مواد شخصية",
+      "photos": "صور",
+      "videos": "فيديوهات",
+      "documents": "مستندات",
+      "projects": "ملفات المشاريع",
+      "uncategorized": "غير مصنف"
+    },
+    "view": {
+      "grid": "عرض شبكي",
+      "list": "عرض قائمة",
+      "sortBy": "ترتيب",
+      "filterBy": "تصفية"
+    },
+    "search": {
+      "placeholder": "البحث في الملفات والعلامات والمحتوى...",
+      "noResults": "لم يتم العثور على ملفات",
+      "results": "تم العثور على {count} نتيجة"
+    },
+    "stats": {
+      "totalFiles": "{count} ملف إجمالاً",
+      "totalSize": "الحجم الإجمالي {size}",
+      "lastOrganized": "آخر تنظيم: {time}"
+    },
+    "deleteConfirm": "هل أنت متأكد من حذف {name}؟ لا يمكن التراجع عن هذا الإجراء.",
+    "emptyState": {
+      "title": "المكتبة فارغة",
+      "subtitle": "ارفع ملفات لبدء التنظيم",
+      "uploadButton": "رفع الملف الأول"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Add to Home Screen",
+      "subtitle": "Use like a native app, always quick to open",
+      "button": "Install Now",
+      "iosInstructions": "Tap the Share button in Safari, then choose 'Add to Home Screen'",
+      "installed": "Installed",
+      "dismiss": "Not Now"
+    },
+    "offline": {
+      "title": "Network Disconnected",
+      "subtitle": "Some features may be unavailable. Cached content is still accessible."
+    }
+  },
+  "integrations": {
+    "title": "App Integrations",
+    "subtitle": "Connect apps on your phone to make the assistant more powerful",
+    "system": "System",
+    "thirdParty": "Third-party Apps",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "needsPermission": "Permission Required",
+    "enable": "Enable",
+    "disable": "Disable",
+    "settings": "Settings"
+  },
+  "integration": {
+    "clipboard": {
+      "name": "Clipboard",
+      "desc": "Auto-detect copied content, smart classification"
+    },
+    "camera": {
+      "name": "Camera/QR",
+      "desc": "Photo recognition for text, products, plants"
+    },
+    "share": {
+      "name": "System Share",
+      "desc": "Share content from any app, AI auto-processes"
+    },
+    "notifications": {
+      "name": "Notifications",
+      "desc": "Schedule reminders, todo alerts, AI suggestions"
+    },
+    "contacts": {
+      "name": "Contacts",
+      "desc": "Quick contact search, AI helps write messages"
+    },
+    "calendar": {
+      "name": "Calendar",
+      "desc": "Sync schedule, smart reminders"
+    },
+    "maps": {
+      "name": "Maps",
+      "desc": "Jump to navigation for mentioned locations"
+    },
+    "music": {
+      "name": "Music",
+      "desc": "Play songs mentioned in conversations"
+    },
+    "translate": {
+      "name": "Translator",
+      "desc": "One-tap translation for foreign text"
+    },
+    "email": {
+      "name": "Email",
+      "desc": "AI writes emails, one-click send"
+    },
+    "notes": {
+      "name": "Notes",
+      "desc": "Auto-save important content to notes"
+    },
+    "health": {
+      "name": "Health Data",
+      "desc": "Read exercise/sleep data, AI health advice"
+    }
+  },
+  "clipboard": {
+    "detected": "Content Detected",
+    "actions": {
+      "open": "Open",
+      "translate": "Translate",
+      "summarize": "Summarize",
+      "call": "Call",
+      "save": "Save",
+      "navigate": "Navigate",
+      "search": "Search",
+      "copy": "Copy"
+    }
+  },
+  "voice": {
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "tapToSpeak": "Tap to speak",
+    "fullscreen": {
+      "title": "Voice Assistant"
+    },
+    "commands": {
+      "call": "Call",
+      "translate": "Translate",
+      "remind": "Remind me",
+      "open": "Open",
+      "search": "Search"
+    }
+  },
+  "share": {
+    "title": "Shared Content Received",
+    "processing": "AI is analyzing...",
+    "noContent": "Share content from other apps here",
+    "suggestedActions": "AI Suggestions",
+    "actions": {
+      "summarize": "Summarize",
+      "saveToLibrary": "Save to Library",
+      "translate": "Translate",
+      "openLink": "Open Link",
+      "chatAbout": "Discuss with AI",
+      "bookmark": "Bookmark"
+    }
+  },
+  "notifications": {
+    "permission": "Allow notifications to receive reminders",
+    "enable": "Enable Notifications",
+    "types": {
+      "schedule": "Schedule",
+      "todo": "Todo",
+      "practice": "Practice",
+      "suggestions": "AI Suggestions"
+    }
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "newChat": "New Chat",
+    "call": "Call",
+    "camera": "Camera",
+    "voice": "Voice",
+    "clipboard": "Clipboard",
+    "search": "Search"
+  },
+  "camera": {
+    "photoMode": "Recognize",
+    "scanMode": "Scan",
+    "permissionDenied": "Please allow camera access",
+    "notFound": "No camera device found",
+    "error": "Camera failed to start",
+    "processing": "AI recognizing...",
+    "recognitionResult": "Recognition Result",
+    "resultSample": "Recognition complete! AI will analyze text, objects, scenes in the image.",
+    "askAI": "Ask AI",
+    "retake": "Retake"
+  },
+  "device": {
+    "online": "Online",
+    "offline": "Offline",
+    "battery": "Battery"
+  }
+}
